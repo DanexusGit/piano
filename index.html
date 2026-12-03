@@ -89,8 +89,6 @@ mauricio_pinguim@hotmail.com
     <script src="2_6_6_0/_scripts/main.js"></script>
     <script src="2_6_6_0/_scripts/edit.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/jet2jet/js-synthesizer@master/externals/libfluidsynth-2.4.6.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/js-synthesizer@1.13.0/dist/js-synthesizer.js"></script>
 
     <link rel="shortcut icon" href="_images/favicon.ico" type="image/x-icon" />
     
@@ -176,6 +174,7 @@ mauricio_pinguim@hotmail.com
             </div>
         </section>
         <div class="extra-tools" aria-label="Ferramentas do piano">
+          <button type="button" id="score-open">♫ Criar partitura</button>
           <details>
             <summary title="Gravador de notas">● Gravador</summary>
             <div id="recorder-controls" class="tool-panel">
@@ -276,20 +275,6 @@ mauricio_pinguim@hotmail.com
                     <div id="chord-panelm7" class="chord-key"><div class="chord-key-area"><span class="chord-key-name"><span class="kbd">shift + A</span></span></div><div class="chord-key-text">Menor com 7ª</div></div>
                 </div>
             </div>
-        <div id="musescore-panel" style="box-sizing:border-box; width:340px; flex:0 0 340px; align-self:flex-start; margin:21px 0 0 20px; padding:12px; border:1px solid #aaa; border-radius:8px; background:#f8f8f8; color:#222; font:14px sans-serif;">
-  <strong>Partituras do MuseScore</strong>
-  <p style="margin:8px 0">Abra o MuseScore em outra janela para ouvir a partitura e tocar junto no piano.</p>
-  <form id="ms-search" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px">
-    <input id="ms-query" aria-label="Pesquisar partituras" placeholder="Nome da música ou compositor" style="flex:1; min-width:0; width:100%; padding:7px">
-    <button type="submit">Pesquisar no MuseScore ↗</button>
-  </form>
-  <div style="display:flex; flex-wrap:wrap; gap:6px">
-    <input id="ms-url" aria-label="Link da partitura do MuseScore" placeholder="Ou cole o link da partitura" style="flex:1; min-width:0; width:100%; padding:7px">
-    <button id="ms-load" type="button">Abrir partitura ↗</button>
-  </div>
-  <div id="ms-status" role="status" aria-live="polite" style="margin-top:8px"></div>
-  <small>Se o navegador bloquear a janela, permita pop-ups. Você pode ajustar as duas janelas lado a lado. O MuseScore reproduz a partitura separadamente; as teclas do piano não são destacadas automaticamente.</small>
-</div>
                     <div id="adsMiddle" class="halves-side ad-middle ">
                 <!-- Ezoic - piano_side - sidebar_middle -->
 <div id="ezoic-pub-ad-placeholder-147"></div>
@@ -343,7 +328,7 @@ mauricio_pinguim@hotmail.com
     <section id="contact" class="invisible info-page">
         <h2>Contato</h2>
         <h3>E-mail</h3>
-        <p>Para dúvidas, sugestões ou comentários sobre o <b>Piano Eletrônico</b>, entre em contato com o autor <b>Maurício Antunes Oliveira</b> pelo e-mail:<br/> <a href="/cdn-cgi/l/email-protection#2d404c585f444e4442725d44434a5844406d454259404c4441034e4240"><span class="email-emoji">📧</span> <span class="__cf_email__" data-cfemail="066b6773746f656f6959766f6861736f6b466e69726b676f6a2865696b">[email&#160;protected]</span></a></p>
+        <p>Para dúvidas, sugestões ou comentários sobre o <b>Piano Eletrônico</b>, entre em contato com o autor <b>Maurício Antunes Oliveira</b> pelo e-mail:<br/> <a href="/cdn-cgi/l/email-protection#0d606c787f646e6462527d64636a7864604d656279606c6461236e6260"><span class="email-emoji">📧</span> <span class="__cf_email__" data-cfemail="98f5f9edeaf1fbf1f7c7e8f1f6ffedf1f5d8f0f7ecf5f9f1f4b6fbf7f5">[email&#160;protected]</span></a></p>
         <h3>Redes Sociais</h3>
         <p>• YouTube: <a href="https://www.youtube.com/@MauricioPinguim" target="_blank" rel="noopener noreferrer">@MauricioPinguim</a></p>
         <p>• Twitter: <a href="https://twitter.com/MauricioPinguim" target="_blank" rel="noopener noreferrer">@MauricioPinguim</a></p>
@@ -378,7 +363,7 @@ mauricio_pinguim@hotmail.com
             <li>Não causar danos aos sistemas físicos (hardwares) e lógicos (softwares) do Piano Eletrônico, de seus fornecedores ou terceiros, para introduzir ou disseminar vírus informáticos ou quaisquer outros sistemas de hardware ou software que sejam capazes de causar danos aos anteriormente mencionados.</li>
         </ol>
         <h3>Mais informações</h3>
-        <p>Se tiver alguma dúvida ou preocupação sobre esta Política de Privacidade, entre em contato conosco pelo e-mail <a href="/cdn-cgi/l/email-protection#c1e1aca0b4b3a8a2a8ae9eb1a8afa6b4a8ac81a9aeb5aca0a8adefa2aeac" tabindex="-1"><span class="__cf_email__" data-cfemail="b6dbd7c3c4dfd5dfd9e9c6dfd8d1c3dfdbf6ded9c2dbd7dfda98d5d9db">[email&#160;protected]</span></a>.</p>
+        <p>Se tiver alguma dúvida ou preocupação sobre esta Política de Privacidade, entre em contato conosco pelo e-mail <a href="/cdn-cgi/l/email-protection#1b3b767a6e6972787274446b72757c6e72765b73746f767a727735787476" tabindex="-1"><span class="__cf_email__" data-cfemail="107d7165627973797f4f60797e7765797d50787f647d71797c3e737f7d">[email&#160;protected]</span></a>.</p>
         <h3>Vigência</h3>
         <p>Esta política é efetiva a partir de 05 de outubro de 2025.</p>
         <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
@@ -782,7 +767,7 @@ mauricio_pinguim@hotmail.com
       ac = new AC(); if (ac.state === 'suspended') ac.resume();
       say('Carregando piano…');
       var output = ac.createGain(); output.gain.value = 1.6; output.connect(ac.destination);
-      loading = Soundfont.instrument(ac, 'acoustic_grand_piano', {soundfont:'MusyngKite', format:'mp3', gain:0.9, destination:output}).then(function(p) { piano = p; say(''); return p; }).catch(function(e) { loading = null; say('Erro ao carregar o piano. Confira a internet e tente novamente.'); throw e; });
+      loading = Soundfont.instrument(ac, 'acoustic_grand_piano', {soundfont:'MusyngKite', format:'mp3', gain:0.9, release:0.45, destination:output}).then(function(p) { piano = p; say(''); return p; }).catch(function(e) { loading = null; say('Erro ao carregar o piano. Confira a internet e tente novamente.'); throw e; });
       return loading;
     } catch (e) { say(e.message); return Promise.reject(e); }
   }
@@ -825,11 +810,11 @@ mauricio_pinguim@hotmail.com
     var voice = currentPiano().play(midi, ac.currentTime, {gain:Math.max(0.05, Math.min(1, velocity/127))});
     eventRecord(true, midi, velocity);
     var el = document.getElementById('note'+n); if (el) el.classList.add('pressed');
-    return {voice:voice, note:n, midi:midi};
+    return {voice:voice, note:n, midi:midi, extended:!customSelected};
   }
   function off(v) {
     if (!v) return;
-    try { if (v.voice) v.voice.stop(ac.currentTime); } catch (_) {}
+    try { if (v.voice) { if (v.extended) setTimeout(function(){try{v.voice.stop(ac.currentTime);}catch(_){}},180); else v.voice.stop(ac.currentTime); } } catch (_) {}
     eventRecord(false, v.midi, 0);
     var el = document.getElementById('note'+v.note); if (el) el.classList.remove('pressed');
   }
@@ -891,7 +876,12 @@ mauricio_pinguim@hotmail.com
     if(kind===0x90 && v>0){if(playbackVoices[key])try{playbackVoices[key].stop(ac.currentTime);}catch(_){} playbackVoices[key]=player.play(n,ac.currentTime,{gain:Math.min(1,v/127)});}
     else if(kind===0x80 || (kind===0x90 && !v)){if(playbackVoices[key]){try{playbackVoices[key].stop(ac.currentTime);}catch(_){} delete playbackVoices[key];}}
   }}; }
-  window.SteinwayPiano = { isSelected:function(){return selected;}, instrumentId:function(){return customSelected ? 'independent-custom' : (oldSelected ? 'independent-old' : 'independent-grand');}, port:playbackPort('grand'), oldPort:playbackPort('old'), customPort:playbackPort('custom') };
+  function startRecordedVoice(instrument, note, velocity) {
+    var player=instrument==='independent-custom'?customPiano:(instrument==='independent-old'?oldPiano:piano);
+    if(!player || !ac) return null; if(ac.state==='suspended') ac.resume();
+    return player.play(note,ac.currentTime,{gain:Math.min(1,velocity/127)});
+  }
+  window.SteinwayPiano = { ensureReady:ensureCurrent, startRecordedVoice:startRecordedVoice, isSelected:function(){return selected;}, instrumentId:function(){return customSelected ? 'independent-custom' : (oldSelected ? 'independent-old' : 'independent-grand');}, port:playbackPort('grand'), oldPort:playbackPort('old'), customPort:playbackPort('custom') };
   document.addEventListener('DOMContentLoaded', function() {
     var panel = document.getElementById('selectInstrument');
     var msg = document.createElement('div'); msg.id='independent-load-status';msg.setAttribute('role','status');msg.style.cssText='font:14px sans-serif;margin:8px;color:#8c3900';panel.insertBefore(msg,document.getElementById('instrumentsSimple'));
@@ -1045,20 +1035,21 @@ mauricio_pinguim@hotmail.com
                     var key = channel + ':' + note;
                     if (kind === 0x90 && vel > 0) {
                         var old = pending.get(port); old = old && old.get(key);
-                        if (old) { try { old.send.call(old.port, 0x80 + channel, note, 0); } catch (_) {} pending.get(port).delete(key); }
+                        if (old) { try { if(window.recordSustainCapture)window.recordSustainCapture(0x80+channel,note,0); old.send.call(old.port, 0x80 + channel, note, 0); } catch (_) {} pending.get(port).delete(key); }
                     } else if (active()) {
                         var perPort = pending.get(port); if (!perPort) { perPort = new Map(); pending.set(port, perPort); }
                         perPort.set(key, {send:original, port:port, channel:channel, note:note});
                         return port;
                     }
                 }
+                if(live && typeof note==='number' && (kind===0x80 || kind===0x90) && window.recordSustainCapture) window.recordSustainCapture(status,note,vel);
                 return original.apply(this, arguments);
             };
             if (port.send !== original) wrappedPorts.add(port);
         } catch (_) {}
     }
     function flushNotes() {
-        pending.forEach(function (map) { map.forEach(function (entry) { try { entry.send.call(entry.port, 0x80 + entry.channel, entry.note, 0); } catch (_) {} }); });
+        pending.forEach(function (map) { map.forEach(function (entry) { try { if(window.recordSustainCapture)window.recordSustainCapture(0x80+entry.channel,entry.note,0); entry.send.call(entry.port, 0x80 + entry.channel, entry.note, 0); } catch (_) {} }); });
         pending.clear();
     }
     function makeReverb(ctx) {
@@ -1252,7 +1243,9 @@ mauricio_pinguim@hotmail.com
     // que é uma constante do site e não pode ser reatribuída.
     var hooked = new WeakSet();
     function capture(statusByte, note, velocity) {
-        if (!recording || typeof statusByte !== 'number' || typeof note !== 'number') return;
+        if (typeof statusByte !== 'number' || typeof note !== 'number') return;
+        if (window.scoreCapture) window.scoreCapture(statusByte,note,velocity);
+        if (!recording) return;
         var kind = statusByte & 0xf0, channel = statusByte & 0x0f;
         if (kind !== 0x90 && kind !== 0x80) return;
         var key = channel + ':' + note, isOn = kind === 0x90 && velocity > 0;
@@ -1266,18 +1259,17 @@ mauricio_pinguim@hotmail.com
             open[key].push(event);
         } else if (open[key] && open[key].length) {
             var started = open[key].shift();
-            started.duration = Math.max(20, timestamp() - started.time);
+            started.duration = Math.max(20, timestamp() - started.time) + ((started.program === 'independent-grand' || started.program === 'independent-old') ? 180 : 0);
         }
     }
     window.independentRecordCapture = capture;
+    window.recordSustainCapture = capture;
     function hookPort(port) {
         if (!port || typeof port.send !== 'function' || hooked.has(port)) return !!port;
         var previous = port.send;
         try {
             port.send = function () {
                 var first = arguments[0];
-                if (first && typeof first !== 'number' && typeof first.length === 'number') capture(first[0], first[1], first[2]);
-                else capture(arguments[0], arguments[1], arguments[2]);
                 return previous.apply(this, arguments);
             };
             if (port.send === previous) return false;
@@ -1293,7 +1285,7 @@ mauricio_pinguim@hotmail.com
     }
     function finishRecording() {
         var now = timestamp();
-        Object.keys(open).forEach(function (key) { open[key].forEach(function (e) { e.duration = Math.max(20, now - e.time); }); });
+        Object.keys(open).forEach(function (key) { open[key].forEach(function (e) { e.duration = Math.max(20, now - e.time) + ((e.program === 'independent-grand' || e.program === 'independent-old') ? 180 : 0); }); });
         open = Object.create(null); recording = false;
         ui(events.length ? 'Gravação pronta: ' + events.length + ' nota(s). Clique em Reproduzir e toque junto.' : 'Nenhuma nota gravada. Clique em Gravar para tentar novamente.');
     }
@@ -1301,7 +1293,7 @@ mauricio_pinguim@hotmail.com
         timers.forEach(clearTimeout); timers = [];
         Object.keys(voices).forEach(function (id) {
             var v = voices[id];
-            try { v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
+            try { if(v.handle) v.handle.stop(); else v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
         });
         voices = Object.create(null); playing = false;
         ui(message || 'Reprodução parada. Você pode reproduzir novamente.');
@@ -1316,6 +1308,7 @@ mauricio_pinguim@hotmail.com
         } catch (_) {}
         return null;
     }
+    window.scorePortForInstrument = engine;
     function startPlayback() {
         if (!events.length || recording || playing) return;
         var programs = [], setup = Object.create(null), assignments = Object.create(null);
@@ -1338,11 +1331,19 @@ mauricio_pinguim@hotmail.com
             end = Math.max(end, e.time + e.duration);
             timers.push(setTimeout(function () {
                 if (!playing) return;
-                try { a.port.send(0x90 + a.channel, e.note, e.velocity); voices[id] = {port:a.port, channel:a.channel, note:e.note}; } catch (_) {}
+                try {
+                  if(typeof e.program==='string' && window.SteinwayPiano) {
+                    var handle=window.SteinwayPiano.startRecordedVoice(e.program,e.note,e.velocity);
+                    if(handle) voices[id]={handle:handle};
+                  } else {
+                    Object.keys(voices).forEach(function(k){var v=voices[k]; if(!v.handle && v.port===a.port && v.channel===a.channel && v.note===e.note){v.port.send(0x80+v.channel,v.note,0);delete voices[k];}});
+                    a.port.send(0x90+a.channel,e.note,e.velocity);voices[id]={port:a.port,channel:a.channel,note:e.note};
+                  }
+                } catch (_) {}
             }, e.time));
             timers.push(setTimeout(function () {
                 var v = voices[id]; if (!v) return;
-                try { v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
+                try { if(v.handle) v.handle.stop(); else v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
                 delete voices[id];
             }, e.time + e.duration));
         });
@@ -1360,45 +1361,179 @@ mauricio_pinguim@hotmail.com
 })();
 </script>
 
+
+
+
+<style>
+#score-editor[hidden]{display:none} #score-editor{position:fixed;inset:0;z-index:99999;background:#171717;color:#eee;overflow:auto;font:14px Arial,sans-serif} #score-editor *{box-sizing:border-box} #score-editor header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 18px;background:#222;border-bottom:1px solid #444} #score-editor header strong{font-size:19px;flex:1} #score-editor button,#score-editor select,#score-editor input{background:#303030;color:#eee;border:1px solid #666;border-radius:4px;padding:7px;font:inherit} #score-editor button{cursor:pointer} #score-editor button:hover{background:#484848} #score-editor button.active{border-color:#edc25b;color:#ffe7a8} #score-editor main{max-width:1200px;margin:auto;padding:16px} #score-editor .score-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:end} #score-editor label{display:flex;flex-direction:column;gap:4px;color:#bbb;font-size:12px} #score-editor .group{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px} #score-editor .score-settings{margin:8px 0;border:1px solid #444;border-radius:4px;background:#222;padding:8px} #score-editor .score-settings summary{cursor:pointer;color:#ddd;font-weight:bold;padding:3px} #score-editor .score-settings[open] summary{margin-bottom:10px} #score-editor .score-paper{background:white;color:#111;min-height:220px;padding:20px;overflow:auto;border-radius:4px} #score-editor .score-title{text-align:center;font: bold 22px Georgia,serif;margin:0 0 8px} #score-editor .score-subtitle{text-align:center;font:14px Georgia,serif;margin:0} #score-canvas{min-width:700px} #score-canvas svg{display:block;max-width:none} #score-canvas .score-sounding-sol path{fill:#1684e8!important;stroke:#1684e8!important} #score-canvas .score-sounding-fa path{fill:#ec800c!important;stroke:#ec800c!important} #score-editor .score-help{color:#aaa;font-size:12px;line-height:1.5} #score-message{min-height:20px;color:#e4cb8b} #score-piano{display:flex;position:relative;height:135px;overflow-x:auto;align-items:flex-start;margin:12px 0} #score-piano .white{position:relative;flex:0 0 40px;height:126px;background:#f8f8f8;color:#333;border:1px solid #777;border-radius:0 0 4px 4px;padding:0;display:flex;align-items:end;justify-content:center;font-size:10px} #score-piano .black{position:relative;z-index:1;flex:0 0 25px;margin-left:-12.5px;margin-right:-12.5px;height:80px;background:#111;border:1px solid #555;border-radius:0 0 4px 4px;color:#bbb;padding:0;display:flex;align-items:end;justify-content:center;font-size:9px} #score-piano button:active{background:#e8bd5c!important} @media print{body>*:not(#score-editor){display:none!important} #score-editor{position:static;display:block!important;background:white;color:black;overflow:visible} #score-editor header,#score-editor .no-print{display:none!important} #score-editor main{max-width:none;padding:0} #score-editor .score-paper{overflow:visible;padding:0} #score-canvas{min-width:0} #score-canvas svg{max-width:100%;height:auto} }
+</style>
+<div id="score-editor" hidden role="dialog" aria-modal="true" aria-label="Criador de partituras">
+<header><strong>♫ Criador de partituras</strong><button id="sc-record-top-stop" type="button" hidden>■ Parar gravação e gerar</button><button id="score-close" type="button">✕ Fechar</button></header>
+<main>
+<div class="group no-print score-actions"><button id="sc-record">● Gravar</button><button id="sc-record-stop" disabled>■ Criar partitura</button><button id="sc-play">▶ Ouvir</button><button id="sc-stop">■ Parar</button><button id="sc-clear">🗑 Limpar</button></div>
+<details class="score-settings no-print"><summary>⚙ Configurações</summary>
+<div class="score-toolbar">
+<label>Título<input id="sc-title" value="Minha partitura" maxlength="100"></label>
+<label>Compositor<input id="sc-author" placeholder="Nome" maxlength="100"></label>
+<label>Clave<select id="sc-clef"><option value="auto">Piano (sol + fá automático)</option><option value="treble">Sol</option><option value="bass">Fá</option><option value="alto">Dó (alto)</option><option value="tenor">Dó (tenor)</option></select></label>
+<label>Compasso<select id="sc-time"><option>4/4</option><option>3/4</option><option>2/4</option><option>6/8</option><option>9/8</option><option>12/8</option><option>2/2</option><option>3/8</option><option>5/4</option><option>7/8</option></select></label>
+<label>Armadura<select id="sc-key"><option>C</option><option>G</option><option>D</option><option>A</option><option>E</option><option>B</option><option>F#</option><option>C#</option><option>F</option><option>Bb</option><option>Eb</option><option>Ab</option><option>Db</option><option>Gb</option><option>Cb</option><option>Am</option><option>Em</option><option>Bm</option><option>F#m</option><option>C#m</option><option>G#m</option><option>D#m</option><option>A#m</option><option>Dm</option><option>Gm</option><option>Cm</option><option>Fm</option><option>Bbm</option><option>Ebm</option><option>Abm</option></select></label>
+<label>Ritmo<select id="sc-resolution"><option value="2">Simples (colcheias)</option><option value="4" selected>Preciso (semicolcheias)</option><option value="8">Muito preciso (fusas)</option></select></label>
+<label>Tempo ♩/min<input id="sc-tempo" type="number" min="30" max="300" value="120" style="width:75px"></label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-auto-rhythm" checked> Estimar BPM e compasso</label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-simplify" checked> Ocultar pausas curtas</label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-long" checked> Simplificar durações</label>
+<button id="sc-regenerate">Regerar com BPM/compasso</button>
+</div><p class="score-help">A transcrição é aproximada. Simplificar durações e ocultar pausas alteram apenas a escrita; o áudio gravado não muda.</p></details>
+<details class="score-settings no-print"><summary>✎ Editar notas</summary>
+<div class="group" id="sc-durations"><button data-d="1">Semibreve</button><button data-d="2">Mínima</button><button data-d="4" class="active">Semínima</button><button data-d="8">Colcheia</button><button data-d="16">Semicolcheia</button><button data-d="32">Fusa</button><button id="sc-dot">Pontuada ·</button><button id="sc-chord">Acorde +</button><button id="sc-rest">Inserir pausa</button></div>
+<div class="group"><label>Acidente<select id="sc-acc"><option value="auto">Armadura</option><option value="n">Bequadro ♮</option><option value="#">Sustenido ♯</option><option value="b">Bemol ♭</option></select></label><button id="sc-apply">Aplicar duração à selecionada</button><button id="sc-delete">Apagar selecionada</button><button id="sc-undo">Desfazer última</button></div>
+</details>
+<p class="score-help no-print">Grave no piano e clique em Criar partitura. Para ajustar a pauta, abra as configurações ou clique nas notas.</p>
+<div id="score-message" class="no-print" role="status"></div>
+<div class="score-paper" id="sc-paper"><h2 class="score-title" id="sc-print-title"></h2><p class="score-subtitle" id="sc-print-author"></p><div id="score-canvas"></div></div>
+<div class="no-print"><div id="score-main-piano" style="overflow-x:auto;margin:12px 0"></div><details class="score-settings"><summary>💾 Salvar e exportar</summary><div class="group"><button id="sc-save">💾 Salvar no site</button><select id="sc-library" aria-label="Partituras salvas"><option value="">Partituras salvas</option></select><button id="sc-open-saved">Abrir salva</button><button id="sc-delete-saved">Excluir salva</button><button id="sc-json">Exportar projeto</button><button id="sc-import-btn">Importar projeto</button><input id="sc-import" type="file" accept=".json,application/json" hidden><button id="sc-midi">Exportar MIDI</button><button id="sc-print">Imprimir / PDF</button></div><p class="score-help">O salvamento no site fica neste navegador e dispositivo. Exporte o projeto para guardar uma cópia editável. O PDF é criado pela opção “Salvar como PDF” da impressão.</p></details></div>
+</main></div>
+<script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.5/build/cjs/vexflow.js"></script>
 <script>
-(function () {
-  document.addEventListener('DOMContentLoaded', function () {
-    var query = document.getElementById('ms-query'), input = document.getElementById('ms-url');
-    var info = document.getElementById('ms-status');
-    // Digitar na busca ou no link não deve chegar aos atalhos do piano.
-    [query, input].forEach(function (field) {
-      ['keydown', 'keyup', 'keypress'].forEach(function (type) {
-        field.addEventListener(type, function (event) { event.stopPropagation(); });
-      });
+(function(){
+ const $=id=>document.getElementById(id), editor=$('score-editor'), paper=$('score-canvas');
+ let notes=[], selected=-1, duration=4, dotted=false, chord=false, playing=[], renderRows=[], voice=null, cursorMap=[], cursorFrame=0, cursorLine=null, highlighted=[];
+ let pianoRoot=document.querySelector('.halves-main'), pianoParent=pianoRoot.parentNode, pianoMarker=document.createComment('posição do piano');pianoParent.insertBefore(pianoMarker,pianoRoot);
+ let recordingScore=false, recorded=[], held={}, firstTime=null, performanceTake=null;
+ const store='piano-partituras-v1', white=['c','d','e','f','g','a','b'], semis={c:0,d:2,e:4,f:5,g:7,a:9,b:11}, offsets=[0,2,4,5,7,9,11];
+ const keys={KeyA:0,KeyW:1,KeyS:2,KeyE:3,KeyD:4,KeyF:5,KeyT:6,KeyG:7,KeyY:8,KeyH:9,KeyU:10,KeyJ:11,KeyK:12,KeyO:13,KeyL:14};
+ function message(t){$('score-message').textContent=t||''}
+ function beat(n){return 4/n.d*(n.dot?1.5:1)}
+ function capacity(){let a=$('sc-time').value.split('/').map(Number);return a[0]*4/a[1]}
+ function measures(){let groups=[[]],used=0,cap=capacity();for(const n of notes){let b=beat(n);if(used+b>cap+0.00001){groups.push([]);used=0}groups[groups.length-1].push(n);used+=b;if(used>=cap-0.00001){groups.push([]);used=0}}if(groups.length>1&&!groups[groups.length-1].length)groups.pop();return groups}
+ function midiPitch(p){let m=/^([a-g])([#b]?)(\d)$/.exec(p);if(!m)return 60;return Math.max(0,Math.min(127,(+m[3]+1)*12+semis[m[1]]+(m[2]==='#'?1:m[2]==='b'?-1:0)))}
+ const sharpOrders=['f','c','g','d','a','e','b'],flatOrders=['b','e','a','d','g','c','f'];const signatures={C:0,G:1,D:2,A:3,E:4,B:5,'F#':6,'C#':7,F:-1,Bb:-2,Eb:-3,Ab:-4,Db:-5,Gb:-6,Cb:-7,Am:0,Em:1,Bm:2,'F#m':3,'C#m':4,'G#m':5,'D#m':6,'A#m':7,Dm:-1,Gm:-2,Cm:-3,Fm:-4,Bbm:-5,Ebm:-6,Abm:-7};
+ function pitch(letter,oct){let a=$('sc-acc').value;if(a==='auto'){let n=signatures[$('sc-key').value]||0;a=n>0&&sharpOrders.slice(0,n).includes(letter)?'#':n<0&&flatOrders.slice(0,-n).includes(letter)?'b':''}else if(a==='n')a='';return letter+a+oct}
+ function add(p,rest){performanceTake=null;if(chord&&!rest&&selected>=0&&!notes[selected].rest){if(!notes[selected].p.includes(p))notes[selected].p.push(p);render();return}let g=measures(), last=g[g.length-1], used=last.reduce((a,n)=>a+beat(n),0), b=4/duration*(dotted?1.5:1), cap=capacity();if(used>=cap-1e-8)used=0;if(b>cap||used+b>cap+1e-8){message('A figura não cabe no compasso. Complete-o com pausas ou escolha outra duração.');return}notes.push({p:rest?[]:[p],d:duration,dot:dotted,rest:!!rest});selected=notes.length-1;message('');render()}
+ function fromMidi(m){let oct=Math.floor(m/12)-1,pc=(m%12+12)%12,names=['c','c#','d','d#','e','f','f#','g','g#','a','a#','b'];return names[pc]+oct}
+ function sound(p){try{let api=window.SteinwayPiano, handle=api&&api.startRecordedVoice(api.isSelected()?api.instrumentId():'independent-grand',midiPitch(p),95);if(handle){setTimeout(()=>handle.stop(),Math.max(150,beat({d:duration,dot:dotted})*60000/(+$("sc-tempo").value||120)));return}}catch(e){} try{let AC=window.AudioContext||window.webkitAudioContext;let c=window.scorePreviewContext||(window.scorePreviewContext=new AC());c.resume();let o=c.createOscillator(),g=c.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(midiPitch(p)-69)/12);g.gain.setValueAtTime(.08,c.currentTime);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.35);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.36)}catch(e){}}
+
+ function resolvedClef(){let v=$('sc-clef').value;if(v!=='auto')return v;let pitches=[];notes.forEach(n=>{if(!n.rest)n.p.forEach(p=>{if(!(n.tied||[]).includes(p))pitches.push(midiPitch(p))})});if(!pitches.length)return 'treble';pitches.sort((a,b)=>a-b);let median=pitches[Math.floor((pitches.length-1)/2)];return median<60?'bass':'treble'}
+ function render(){
+  $('sc-print-title').textContent=$('sc-title').value||'Minha partitura';
+  $('sc-print-author').textContent=($('sc-author').value||'')+'  ·  ♩ = '+$('sc-tempo').value;
+  paper.textContent='';renderRows=[];cursorMap=[];highlighted=[];
+  if(!window.Vex){message('Não foi possível carregar a biblioteca da partitura. Verifique a conexão e recarregue.');return}
+  try{
+   let V=window.Vex.Flow||window.Vex,renderer=new V.Renderer(paper,V.Renderer.Backends.SVG),groups=measures();
+   let automatic=$('sc-clef').value==='auto',grand=automatic&&notes.some(n=>!n.rest&&n.p.some(p=>midiPitch(p)<60));
+   let height=grand?270:170,layouts=[],systems=[],current=[];
+   groups.forEach((g,i)=>{let demand=Math.min(1800,Math.max(300,220+g.length*28)),sum=current.reduce((a,v)=>a+v.demand,0);if(current.length&&(current.length>=3||sum+demand>940)){systems.push(current);current=[]}current.push({index:i,demand:demand})});if(current.length)systems.push(current);
+   let canvasWidth=960;systems.forEach((row,system)=>{let sum=row.reduce((a,v)=>a+v.demand,0),scale=sum>940?1:940/sum,x=10;row.forEach((entry,col)=>{let width=scale*entry.demand;layouts[entry.index]={system,col,x,width};x+=width});canvasWidth=Math.max(canvasWidth,x+10)});
+   renderer.resize(canvasWidth,Math.max(height,systems.length*height));let ctx=renderer.getContext(),globalBeat=0,drawn=[],index=0;
+   const figures=[{u:48,d:1,dot:true},{u:32,d:1,dot:false},{u:24,d:2,dot:true},{u:16,d:2,dot:false},{u:12,d:4,dot:true},{u:8,d:4,dot:false},{u:6,d:8,dot:true},{u:4,d:8,dot:false},{u:3,d:16,dot:true},{u:2,d:16,dot:false},{u:1,d:32,dot:false}];
+   let timeline=[],t=0;notes.forEach((n,i)=>{timeline.push({start:t,end:t+beat(n),index:i});t+=beat(n)});
+   function sourceIndex(time){let lo=0,hi=timeline.length-1;while(lo<=hi){let mid=(lo+hi)>>1,n=timeline[mid];if(time<n.start-0.0001)hi=mid-1;else if(time>=n.end-0.0001)lo=mid+1;else return n.index}return Math.max(0,notes.length-1)}
+   let pitches=playbackNotes();
+   if($('sc-long').checked){let durations=[.125,.25,.375,.5,.75,1,1.5,2,3,4,6];pitches=pitches.map(n=>({...n}));pitches.forEach(n=>{let len=n.end-n.start;if(durations.some(d=>Math.abs(d-len)<.0001))return;let target=durations.reduce((best,d)=>Math.abs(d-len)<Math.abs(best-len)?d:best,durations[0]);if(Math.abs(target-len)>.50001)return;let newEnd=n.start+target,staff=midiPitch(n.p)<60,next=pitches.reduce((at,o)=>o!==n&&(midiPitch(o.p)<60)===staff&&o.start>=n.end-.0001?Math.min(at,o.start):at,Infinity);if(newEnd<=next+.0001&&newEnd<=t+.0001)n.end=newEnd})}
+   function buildLanes(part){
+    let individual=pitches.filter(n=>part==='all'||(part==='upper'?midiPitch(n.p)>=60:midiPitch(n.p)<60));
+    individual.sort((a,b)=>a.start-b.start||a.end-b.end||midiPitch(a.p)-midiPitch(b.p));
+    let chords=[],byStart=new Map(),tolerance=$('sc-long').checked?1/(+$('sc-resolution').value||4):0;
+    individual.forEach(n=>{let key=Math.round(n.start*10000),candidates=byStart.get(key)||[],same=candidates.find(c=>{let extended=Math.max(c.end,n.end);if(Math.abs(c.end-n.end)>tolerance+.00001)return false;return !individual.some(x=>x.start>=n.start+.00001&&x.start<extended-.00001&&(x.p===n.p||c.pitches.includes(x.p))) });
+     if(same){same.pitches.push(n.p);same.end=Math.max(same.end,n.end)}else{same={start:n.start,end:n.end,pitches:[n.p]};candidates.push(same);byStart.set(key,candidates);chords.push(same)}});
+    let lanes=[];chords.forEach(c=>{let lane=lanes.find(l=>!l.length||l[l.length-1].end<=c.start+0.00001);if(!lane){lane=[];lanes.push(lane)}lane.push(c)});return lanes.length?lanes:[[]]
+   }
+   let laneData={all:buildLanes('all'),upper:buildLanes('upper'),lower:buildLanes('lower')};
+   groups.forEach((group,mi)=>{
+    let layout=layouts[mi],system=layout.system,col=layout.col,x=layout.x,measureWidth=layout.width,y=system*height+25,groupStart=globalBeat,groupEnd=groupStart+group.reduce((sum,n)=>sum+beat(n),0);
+    let defs=grand?[{clef:'treble',y:y,part:'upper'},{clef:'bass',y:y+100,part:'lower'}]:[{clef:automatic?'treble':$('sc-clef').value,y:y,part:'all'}];
+    let rows=defs.map(def=>{
+     let stave=new V.Stave(x,def.y,measureWidth);if(col===0){stave.addClef(def.clef).addKeySignature($('sc-key').value);if(mi===0)stave.addTimeSignature($('sc-time').value)}stave.setContext(ctx).draw();
+     let lanes=laneData[def.part],events=lanes.flat(),rendered=[],voices=[],beamsets=[],accidental={};
+     function gapPieces(a,b,laneIndex){
+      if(b<=a+0.00001)return [];let boundaries=[a,b];if(laneIndex===0)events.forEach(e=>{if(e.start>a&&e.start<b)boundaries.push(e.start);if(e.end>a&&e.end<b)boundaries.push(e.end)});boundaries=[...new Set(boundaries)].sort((x,y)=>x-y);let runs=[];
+      for(let i=0;i<boundaries.length-1;i++){let start=boundaries[i],end=boundaries[i+1],mid=(start+end)/2,ghost=laneIndex>0||events.some(e=>e.start<=mid&&e.end>mid),last=runs[runs.length-1];if(last&&last.ghost===ghost)last.end=end;else runs.push({start,end,pitches:[],ghost})}return runs
+     }
+     lanes.forEach((lane,laneIndex)=>{
+      let relevant=lane.filter(e=>e.start<groupEnd-0.00001&&e.end>groupStart+0.00001),runs=[],position=groupStart;
+      relevant.forEach(e=>{let a=Math.max(groupStart,e.start),b=Math.min(groupEnd,e.end);if(a>position)runs.push(...gapPieces(position,a,laneIndex));runs.push({start:a,end:b,pitches:e.pitches,event:e});position=b});if(position<groupEnd-0.00001)runs.push(...gapPieces(position,groupEnd,laneIndex));
+      // Opcional: esconder pequenas pausas somente na escrita, não na gravação.
+      if($('sc-simplify').checked)for(let i=1;i<runs.length-1;i++){let r=runs[i],before=runs[i-1],after=runs[i+1];if(!r.pitches.length&&!r.ghost&&r.end-r.start<=.500001&&before.pitches.length&&after.pitches.length&&figures.some(f=>Math.abs(f.u/8-(r.end-before.start))<.00001)){before.end=r.end;runs.splice(i,1);i--}}
+      let tickables=[],beamGroups=[],beamRun=[],beamBeat=null;
+      function flushBeam(){if(beamRun.length>1)beamGroups.push(beamRun);beamRun=[];beamBeat=null}
+      runs.forEach(run=>{let remaining=Math.round((run.end-run.start)*8),offset=0;while(remaining>0){let f=figures.find(c=>c.u<=remaining);if(!f)throw Error('Duração inválida');let sn,p=run.pitches,isRest=!p.length;
+       if(run.ghost)sn=new V.GhostNote({duration:String(f.d),dots:f.dot?1:0});else{let keys=isRest?[(def.clef==='bass'?'d/3':'b/4')]:p.map(q=>q.replace(/^(.*?)(\d)$/,'$1/$2'));let options={clef:def.clef,keys,duration:String(f.d)+(isRest?'r':'')};if(lanes.length>1&&!isRest)options.stem_direction=laneIndex%2===0?-1:1;sn=new V.StaveNote(options);if(f.dot)V.Dot.buildAndAttach([sn],{all:true});
+        p.forEach((pitch,i)=>{let m=/^([a-g])([#b]?)([0-8])$/.exec(pitch);if(!m)return;let letter=m[1],alter=m[2],id=letter+m[3],k=signatures[$('sc-key').value]||0,keyAlter=k>0&&sharpOrders.slice(0,k).includes(letter)?'#':k<0&&flatOrders.slice(0,-k).includes(letter)?'b':'',before=Object.prototype.hasOwnProperty.call(accidental,id)?accidental[id]:keyAlter;if(alter!==before){sn.addModifier(new V.Accidental(alter||'n'),i);accidental[id]=alter}});
+       }
+       let start=run.start+offset/8,end=run.start+(offset+f.u)/8,source=sourceIndex(start);
+       if(!run.ghost&&p.length&&lanes.length>1){let simultaneous=events.filter(e=>e.end>start+.00001&&Math.abs(Math.max(groupStart,e.start)-start)<.00001);if(simultaneous.length>1){let eventOrder=simultaneous.indexOf(run.event),close=simultaneous.some(e=>e!==run.event&&e.pitches.some(q=>p.some(note=>Math.abs(midiPitch(q)-midiPitch(note))<=2)));if(eventOrder>=0&&close)sn.setXShift(Math.max(-24,Math.min(24,(eventOrder-(simultaneous.length-1)/2)*-24)))}}
+       if(source===selected&&!run.ghost)sn.setStyle({fillStyle:'#c26400',strokeStyle:'#c26400'});tickables.push(sn);
+       // Nunca ligue barras através de pausas, notas invisíveis ou tempos diferentes.
+       let compound=['3/8','6/8','9/8','12/8'].includes($('sc-time').value),beatSize=compound?1.5:1,slot=Math.floor((start-groupStart+0.00001)/beatSize);if(run.ghost||isRest||f.d<8){flushBeam()}else{if(beamBeat!==null&&beamBeat!==slot)flushBeam();beamBeat=slot;beamRun.push(sn)}
+       if(!run.ghost)rendered.push({sn,index:source,pitches:p,start,end,tied:p.length&&(offset>0||run.start>run.event.start+0.00001)?p:[],lane:laneIndex});offset+=f.u;remaining-=f.u
+      }});
+      if(tickables.length){let voice=new V.Voice({num_beats:64,beat_value:4}).setStrict(false);voice.addTickables(tickables);voices.push(voice);flushBeam();beamGroups.forEach(group=>beamsets.push(V.Beam.generateBeams(group,{beam_rests:false,maintain_stem_directions:lanes.length>1})))}
+     });
+     return {stave,rendered,voices,beamsets,clef:def.clef,x,y:def.y,width:measureWidth,system,part:def.part};
     });
-    function openMuseScore(url) {
-      var width = Math.min(850, Math.max(480, Math.round(screen.availWidth * 0.48)));
-      var height = Math.min(900, screen.availHeight);
-      var left = Math.max(0, screen.availWidth - width);
-      var win = window.open(url, 'PianoMuseScore', 'popup=yes,width=' + width + ',height=' + height + ',left=' + left + ',top=0,resizable=yes,scrollbars=yes');
-      if (!win) { info.textContent = 'A janela foi bloqueada. Permita pop-ups neste navegador e tente novamente.'; return; }
-      try { win.focus(); } catch (_) {}
-      info.textContent = 'MuseScore aberto em outra janela. Ajuste as janelas lado a lado se necessário.';
-    }
-    document.getElementById('ms-search').addEventListener('submit', function (e) {
-      e.preventDefault(); var term = query.value.trim();
-      if (!term) { info.textContent = 'Digite o nome da música ou compositor.'; return; }
-      openMuseScore('https://musescore.com/sheetmusic?text=' + encodeURIComponent(term));
-    });
-    document.getElementById('ms-load').addEventListener('click', function () {
-      var value = input.value.trim();
-      try {
-        var u = new URL(value);
-        if (u.protocol !== 'https:' || (u.hostname !== 'musescore.com' && u.hostname !== 'www.musescore.com') || u.username || u.password || u.port || !/^\/user\/[^/]+\/scores\/\d+(?:\/embed)?\/?$/.test(u.pathname)) throw new Error('invalid');
-        u.pathname = u.pathname.replace(/\/embed\/?$/, '');
-        openMuseScore(u.href);
-      } catch (_) { info.textContent = 'Cole um link de partitura do MuseScore, começando com https://musescore.com/'; }
-    });
-  });
+    if(group.length){let voices=rows.flatMap(r=>r.voices),start=Math.max(...rows.map(r=>r.stave.getNoteStartX()-x));let formatter=new V.Formatter();rows.forEach(r=>formatter.joinVoices(r.voices));formatter.format(voices,Math.max(80,measureWidth-start-30));rows.forEach(r=>{r.voices.forEach(v=>v.draw(ctx,r.stave));r.beamsets.flat().forEach(b=>b.setContext(ctx).draw())})}
+    if(grand){new V.StaveConnector(rows[0].stave,rows[1].stave).setType(V.StaveConnector.type.SINGLE_LEFT).setContext(ctx).draw();if(col===0)new V.StaveConnector(rows[0].stave,rows[1].stave).setType(V.StaveConnector.type.BRACE).setContext(ctx).draw()}
+    rows.forEach(r=>{renderRows.push(r);r.rendered.forEach(n=>drawn.push({...n,system,part:r.part,row:r}))});index+=group.length;globalBeat=groupEnd;
+   });
+   for(let part of ['all','upper','lower']){let lanes=new Set(drawn.filter(n=>n.part===part).map(n=>n.lane));for(let lane of lanes){let line=drawn.filter(n=>n.part===part&&n.lane===lane).sort((a,b)=>a.start-b.start);for(let i=1;i<line.length;i++){let cur=line[i],prev=line[i-1];if(!cur.pitches.length||!prev.pitches.length||Math.abs(cur.start-prev.end)>.00001)continue;let first=[],last=[];cur.tied.forEach(p=>{let a=prev.pitches.indexOf(p),b=cur.pitches.indexOf(p);if(a>=0&&b>=0){first.push(a);last.push(b)}});if(!first.length)continue;if(prev.system===cur.system)new V.StaveTie({first_note:prev.sn,last_note:cur.sn,first_indices:first,last_indices:last}).setContext(ctx).draw();else{new V.StaveTie({first_note:prev.sn,last_note:null,first_indices:first,last_indices:first}).setContext(ctx).draw();new V.StaveTie({first_note:null,last_note:cur.sn,first_indices:last,last_indices:last}).setContext(ctx).draw()}}}}
+   cursorMap=drawn.filter(n=>n.pitches.length).map(n=>({sn:n.sn,pitches:n.pitches,start:n.start,end:n.end,part:n.part,system:n.system,row:n.row}));
+  }catch(e){message('Erro ao desenhar a partitura: '+e.message);console.error(e)}
+ }
+
+ paper.addEventListener('click',function(e){let svg=paper.querySelector('svg');if(!svg)return;let rect=svg.getBoundingClientRect(),x=(e.clientX-rect.left)*((svg.viewBox.baseVal.width||960)/rect.width),y=(e.clientY-rect.top)*(svg.viewBox.baseVal.height/rect.height||1),row=renderRows.filter(r=>x>=r.x&&x<r.x+r.width&&Math.abs(y-(r.y+40))<85).sort((a,b)=>Math.abs(y-(a.y+40))-Math.abs(y-(b.y+40)))[0];if(!row)return;let hit=row.rendered.find(r=>Math.abs(r.sn.getAbsoluteX()-x)<11);if(hit){selected=hit.index;message('Nota selecionada.');render();return}let clef=row.clef, bottom={treble:30,bass:18,alto:24,tenor:22}[clef],steps=Math.round((row.stave.getYForLine(4)-y)/5),di=bottom+steps,oct=Math.floor(di/7),letter=white[((di%7)+7)%7];if(oct<0||oct>8)return;let p=pitch(letter,oct);sound(p);add(p,false)});
+ function state(){return {version:1,title:$('sc-title').value,author:$('sc-author').value,clef:$('sc-clef').value,time:$('sc-time').value,key:$('sc-key').value,tempo:+$('sc-tempo').value,resolution:$('sc-resolution').value,simplify:$('sc-simplify').checked,simplifyDurations:$('sc-long').checked,notes:notes,performance:performanceTake}}
+ function apply(d){if(!d||d.version!==1||!Array.isArray(d.notes)||d.notes.length>2000||!d.notes.every(n=>n&&[1,2,4,8,16,32].includes(n.d)&&typeof n.rest==='boolean'&&Array.isArray(n.p)&&n.p.length<=12&&n.p.every(p=>typeof p==='string'&&/^[a-g][#b]?[0-8]$/.test(p))&&(n.rest||n.p.length)))throw Error('Arquivo de projeto inválido.');for(let [id,v] of [['sc-title',d.title],['sc-author',d.author],['sc-clef',d.clef],['sc-time',d.time],['sc-key',d.key],['sc-tempo',d.tempo],['sc-resolution',d.resolution]])if(v!==undefined)$(id).value=v;if(typeof d.simplify==='boolean')$('sc-simplify').checked=d.simplify;if(typeof d.simplifyDurations==='boolean')$('sc-long').checked=d.simplifyDurations;notes=JSON.parse(JSON.stringify(d.notes));performanceTake=(d.performance&&Array.isArray(d.performance.events)&&d.performance.events.length<=4000&&d.performance.events.every(e=>Number.isInteger(e.note)&&e.note>=0&&e.note<=127&&Number.isFinite(e.start)&&Number.isFinite(e.end)&&e.start>=0&&e.end>e.start&&e.end<1800000&&(typeof e.program==='number'||['independent-grand','independent-old','independent-custom'].includes(e.program))))?d.performance:null;selected=-1;render()}
+ function library(){try{return JSON.parse(localStorage.getItem(store)||'{}')}catch(e){return {}}} function updateLib(){let box=$('sc-library'),old=box.value;box.textContent='';let blank=document.createElement('option');blank.value='';blank.textContent='Partituras salvas';box.appendChild(blank);Object.keys(library()).sort().forEach(n=>{let o=document.createElement('option');o.value=n;o.textContent=n;box.appendChild(o)});box.value=old}
+ function download(data,name,type){let url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ function varint(n){let b=[n&127];while((n>>=7))b.unshift((n&127)|128);return b}
+ function playbackNotes(){let out=[],active=new Map(),time=0;notes.forEach(n=>{let len=beat(n), next=new Map(),tied=Array.isArray(n.tied)?n.tied:(n.tie?n.p:[]);if(!n.rest)n.p.forEach(p=>{let previous=active.get(p);if(previous&&tied.includes(p)){previous.end=time+len;next.set(p,previous)}else{let item={p,start:time,end:time+len};out.push(item);next.set(p,item)}});active=next;time+=len});return out}
+ function toMidi(){let tempo=Math.max(30,Math.min(300,+$('sc-tempo').value||120)),us=Math.round(60000000/tempo),time=$('sc-time').value.split('/').map(Number),ev=[{t:0,b:[255,81,3,(us>>16)&255,(us>>8)&255,us&255]},{t:0,b:[255,88,4,time[0],Math.round(Math.log2(time[1])),24,8]}];if(performanceTake){let mult=(performanceTake.tempo||120)*480/60000;performanceTake.events.forEach(n=>ev.push({t:Math.round(n.start*mult),b:[144,n.note,Math.max(1,Math.min(127,n.velocity||96))]},{t:Math.round(n.end*mult),b:[128,n.note,0]}))}else playbackNotes().forEach(n=>{let v=midiPitch(n.p);ev.push({t:Math.round(n.start*480),b:[144,v,96]},{t:Math.round(n.end*480),b:[128,v,0]})});ev.sort((a,b)=>a.t-b.t||((a.b[0]===128?0:1)-(b.b[0]===128?0:1)));let data=[],prev=0;for(let e of ev){data.push(...varint(e.t-prev),...e.b);prev=e.t}data.push(0,255,47,0);let size=data.length;return new Uint8Array([77,84,104,100,0,0,0,6,0,0,0,1,1,224,77,84,114,107,(size>>>24)&255,(size>>>16)&255,(size>>>8)&255,size&255,...data])}
+ function stop(){if(cursorFrame)cancelAnimationFrame(cursorFrame);cursorFrame=0;clearHighlights();playing.forEach(clearTimeout);playing=[];if(voice){voice.forEach(h=>{try{h.stop()}catch(e){}});voice=null}}
+ function clearHighlights(){highlighted.forEach(e=>{e.classList.remove('score-sounding-sol','score-sounding-fa')});highlighted=[]}
+ function startCursor(totalMs,beatMs,sequence){
+  if(!cursorMap.length||!totalMs)return;let start=performance.now(),lastSystem=-1;
+  function draw(now){let elapsed=Math.max(0,now-start);if(elapsed>totalMs+20){clearHighlights();cursorFrame=0;return}clearHighlights();let pos=elapsed/beatMs,active=sequence.filter(e=>e.start<=elapsed&&e.end>elapsed),chosenSystem=null;
+   active.forEach(e=>{let matches=cursorMap.filter(n=>n.pitches.some(p=>midiPitch(p)===e.note));if(!matches.length)return;let best=matches.reduce((a,b)=>{let dist=n=>pos<n.start?n.start-pos:pos>=n.end?pos-n.end:0;return dist(b)<dist(a)?b:a});if(chosenSystem===null)chosenSystem=best.system;
+    best.pitches.forEach((p,i)=>{if(midiPitch(p)!==e.note)return;let head=best.sn.noteHeads&&best.sn.noteHeads[i],id=head&&head.getAttribute('id'),el=id&&document.getElementById('vf-'+id);if(!el){let noteId=best.sn.getAttribute('id');el=document.getElementById('vf-'+noteId)}if(el){el.classList.add(best.part==='lower'||best.row.clef==='bass'?'score-sounding-fa':'score-sounding-sol');highlighted.push(el)}});
+   });
+   if(chosenSystem!==null&&chosenSystem!==lastSystem){lastSystem=chosenSystem;let match=cursorMap.find(n=>n.system===chosenSystem),svg=paper.querySelector('svg');if(match&&svg){let rect=svg.getBoundingClientRect(),scale=rect.height/(svg.viewBox.baseVal.height||rect.height),target=rect.top+(match.row.y+20)*scale,view=editor.getBoundingClientRect();if(target<view.top+65||target>view.bottom-120)editor.scrollBy({top:target-view.top-100,behavior:'smooth'})}}
+   cursorFrame=requestAnimationFrame(draw)
+  }cursorFrame=requestAnimationFrame(draw)
+ }
+ $('score-open').onclick=()=>{window.scoreEditorActive=true;editor.hidden=false;$('score-main-piano').appendChild(pianoRoot);updateLib();render()};$('score-close').onclick=()=>{if(recordingScore)finishCapture();stop();pianoMarker.parentNode.insertBefore(pianoRoot,pianoMarker.nextSibling);editor.hidden=true;window.scoreEditorActive=false};
+ $('sc-durations').addEventListener('click',e=>{let d=e.target.dataset.d;if(!d)return;duration=+d;document.querySelectorAll('#sc-durations [data-d]').forEach(b=>b.classList.toggle('active',+b.dataset.d===duration))});$('sc-dot').onclick=e=>{dotted=!dotted;e.currentTarget.classList.toggle('active',dotted)};$('sc-chord').onclick=e=>{chord=!chord;e.currentTarget.classList.toggle('active',chord)};$('sc-rest').onclick=()=>add(null,true);$('sc-apply').onclick=()=>{if(selected<0){message('Selecione uma nota na pauta.');return}let n=notes[selected],before={d:n.d,dot:n.dot};n.d=duration;n.dot=dotted;if(beat(n)>capacity()){n.d=before.d;n.dot=before.dot;message('A duração não cabe no compasso.');return}performanceTake=null;message('Duração atualizada.');render()};$('sc-delete').onclick=()=>{if(selected>=0){notes.splice(selected,1);performanceTake=null;selected=-1;render()}};$('sc-undo').onclick=()=>{notes.pop();performanceTake=null;selected=notes.length-1;render()};$('sc-clear').onclick=()=>{if(notes.length&&!confirm('Limpar todas as notas da partitura atual?'))return;stop();notes=[];performanceTake=null;selected=-1;render();message('Partitura limpa.')};
+ for(let id of ['sc-title','sc-author','sc-clef','sc-time','sc-key','sc-tempo','sc-simplify','sc-long'])$(id).addEventListener('input',render);
+ $('sc-save').onclick=()=>{let name=$('sc-title').value.trim()||'Minha partitura';try{let db=library();db[name]=state();localStorage.setItem(store,JSON.stringify(db));updateLib();$('sc-library').value=name;message('Partitura salva neste navegador.')}catch(e){message('Não foi possível salvar neste navegador.')}};$('sc-open-saved').onclick=()=>{let d=library()[$('sc-library').value];if(d)try{apply(d);message('Partitura carregada.')}catch(e){message(e.message)}};$('sc-delete-saved').onclick=()=>{let n=$('sc-library').value;if(!n||!confirm('Excluir a partitura salva “'+n+'”?'))return;let db=library();delete db[n];localStorage.setItem(store,JSON.stringify(db));updateLib();message('Partitura salva excluída.')};
+ $('sc-json').onclick=()=>download(JSON.stringify(state(),null,2),'partitura.json','application/json');$('sc-import-btn').onclick=()=>$('sc-import').click();$('sc-import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;apply(JSON.parse(await f.text()));message('Projeto importado.')}catch(err){message('Não foi possível importar: '+err.message)}e.target.value=''};$('sc-midi').onclick=()=>download(toMidi(),'partitura.mid','audio/midi');$('sc-print').onclick=()=>window.print();
+ $('sc-play').onclick=()=>{stop();let ms=60000/(+$('sc-tempo').value||120),slots=[3,4,5,6,7,8,10,11].map(ch=>({ch:ch,handle:null}));voice=[];
+ let sequence=performanceTake?performanceTake.events.map(e=>({note:e.note,start:e.start*(performanceTake.tempo/(+$('sc-tempo').value||120)),end:e.end*(performanceTake.tempo/(+$('sc-tempo').value||120)),velocity:e.velocity,program:e.program})):playbackNotes().map(n=>({note:midiPitch(n.p),start:n.start*ms,end:n.end*ms,velocity:96,program:window.SteinwayPiano&&window.SteinwayPiano.isSelected()?window.SteinwayPiano.instrumentId():0}));
+ let playbackEnd=sequence.reduce((end,n)=>Math.max(end,n.end),0);startCursor(playbackEnd,ms,sequence);
+ sequence.forEach(n=>{let handle=null;playing.push(setTimeout(()=>{try{if(typeof n.program==='string'){handle=window.SteinwayPiano.startRecordedVoice(n.program,n.note,n.velocity)}else{let port=window.scorePortForInstrument&&window.scorePortForInstrument(n.program),slot=slots.find(s=>!s.handle);if(port&&slot){port.send(0xc0+slot.ch,n.program);port.send(0x90+slot.ch,n.note,n.velocity);let done=false;handle={stop(){if(done)return;done=true;port.send(0x80+slot.ch,n.note,0);slot.handle=null}};slot.handle=handle}}if(handle)voice.push(handle);else message('Instrumento indisponível ou limite de notas simultâneas atingido.')}catch(e){message('Não foi possível reproduzir uma nota.')}},n.start));playing.push(setTimeout(()=>{if(!handle)return;try{handle.stop()}catch(e){}let i=voice&&voice.indexOf(handle);if(i>=0)voice.splice(i,1);handle=null},n.end))})};$('sc-stop').onclick=stop;
+
+ function estimateRhythm(events){
+   let hits=[];events.slice().sort((a,b)=>a.start-b.start).forEach(e=>{let last=hits[hits.length-1];if(last&&e.start-last.t<55){last.velocity=Math.max(last.velocity,e.velocity||0)}else hits.push({t:e.start,velocity:e.velocity||0})});
+   let result={bpm:null,meter:null};if(hits.length<4)return result;
+   let start=hits[0].t,reference=+$('sc-tempo').value||120,best=null;
+   for(let bpm=60;bpm<=200;bpm++){let beat=60000/bpm,positions=hits.map(h=>(h.t-start)/beat*4),errors=positions.map(x=>Math.abs(x-Math.round(x))).sort((a,b)=>a-b);let count=Math.max(3,Math.ceil(errors.length*.9)),error=errors.slice(0,count).reduce((a,b)=>a+b,0)/count;let odd=positions.reduce((a,x)=>a+(Math.abs(Math.round(x)%2)===1?1:0),0)/positions.length;let prior=.035*Math.abs(Math.log2(bpm/reference));let score=error+prior+odd*.045;if(!best||score<best.score)best={bpm,score,error}}
+   if(!best||best.error>.20)return result;result.bpm=best.bpm;
+   // O compasso só é sugerido quando existe um padrão de acentos suficientemente forte.
+   let velocities=hits.map(h=>h.velocity),spread=Math.max(...velocities)-Math.min(...velocities);
+   if(hits.length>=9&&spread>=16){let beat=60000/result.bpm,bin=new Map();hits.forEach(h=>{let b=Math.round((h.t-start)/beat);if(Math.abs((h.t-start)/beat-b)<.18)bin.set(b,Math.max(bin.get(b)||0,h.velocity))});let candidates=[];[3,4].forEach(m=>{for(let phase=0;phase<m;phase++){let strong=[],weak=[];bin.forEach((v,i)=>((i-phase+m*1000)%m===0?strong:weak).push(v));if(strong.length>=3&&weak.length>=4){let avg=a=>a.reduce((x,y)=>x+y,0)/a.length;candidates.push({meter:m,score:avg(strong)-avg(weak)})}}});candidates.sort((a,b)=>b.score-a.score);if(candidates[0]&&candidates[0].score>=12&&(!candidates[1]||candidates[0].meter===candidates[1].meter||candidates[0].score-candidates[1].score>=4))result.meter=candidates[0].meter+'/4'}
+   return result;
+ }
+ function units(){let v=(+$('sc-tempo').value||120);return 60000/Math.max(30,Math.min(300,v))/(+$('sc-resolution').value||2)}
+ window.scoreCapture=function(st,n,v){if(!recordingScore)return;let kind=st&240,ch=st&15;if(ch>=3&&ch<=11)return;let t=performance.now(),key=ch+':'+n;if(kind===144&&v>0){if(firstTime===null)firstTime=t;if(held[key]){held[key].end=t;recorded.push(held[key])}let api=window.SteinwayPiano,id=api&&api.isSelected()?api.instrumentId():null;try{if(id===null)id=channels[ch].program}catch(e){id=0}held[key]={note:n,start:t,end:null,velocity:v,program:id,tail:(id==='independent-grand'||id==='independent-old')?180:0}}else if((kind===128||(kind===144&&!v))&&held[key]){held[key].end=t;recorded.push(held[key]);delete held[key]}};
+ function finishCapture(){if(!recordingScore)return;let now=performance.now();Object.keys(held).forEach(k=>{held[k].end=now;recorded.push(held[k])});held={};recordingScore=false;$('sc-record').disabled=false;$('sc-record-stop').disabled=true;$('sc-record-top-stop').hidden=true;if(!recorded.length){message('Nenhuma nota gravada.');return}let estimate=$('sc-auto-rhythm').checked?estimateRhythm(recorded):null;if(estimate&&estimate.bpm)$('sc-tempo').value=estimate.bpm;if(estimate&&estimate.meter)$('sc-time').value=estimate.meter;let step=units(),max=0,sorted=recorded.slice().sort((a,b)=>a.start-b.start),clusterTime=null,clusterNotes=new Set();let items=sorted.map((r,idx)=>{if(clusterTime===null||r.start-clusterTime>Math.min(30,step*.32)||clusterNotes.has(r.note)){clusterTime=r.start;clusterNotes=new Set()}clusterNotes.add(r.note);let adjustedEnd=r.end,staff=r.note<60;for(let j=idx+1;j<sorted.length;j++){let candidate=sorted[j];if(candidate.start>=r.end)break;if(candidate.start<=r.start+Math.min(45,step*.4))continue;if((candidate.note<60)!==staff||candidate.note===r.note)continue;let overlap=r.end-candidate.start;if(overlap<=Math.min(55,step*.45)){adjustedEnd=candidate.start;break}}let start=Math.max(0,Math.round((clusterTime-firstTime)/step)),end=Math.max(start+1,Math.round((adjustedEnd-firstTime)/step));max=Math.max(max,end);return {start,end,n:r.note}});if(max>4096){message('Gravação longa demais. Tente um trecho menor.');return}let frames=Array.from({length:max},()=>[]);items.forEach(r=>{for(let i=r.start;i<r.end;i++)if(!frames[i].includes(r.n))frames[i].push(r.n)});frames.forEach(a=>a.sort((a,b)=>a-b));let subdivision=+$('sc-resolution').value||2,totalMeasure=Math.round(capacity()*subdivision), choices=[{v:6*subdivision,d:1,dot:true},{v:4*subdivision,d:1,dot:false},{v:3*subdivision,d:2,dot:true},{v:2*subdivision,d:2,dot:false},{v:1.5*subdivision,d:4,dot:true},{v:subdivision,d:4,dot:false},{v:.75*subdivision,d:8,dot:true},{v:.5*subdivision,d:8,dot:false},{v:.375*subdivision,d:16,dot:true},{v:.25*subdivision,d:16,dot:false},{v:.125*subdivision,d:32,dot:false}].filter(c=>Number.isInteger(c.v));let result=[],i=0,attacks=new Set(items.map(r=>r.start)),attackPitches=new Map();items.forEach(r=>{if(!attackPitches.has(r.start))attackPitches.set(r.start,new Set());attackPitches.get(r.start).add(fromMidi(r.n))});while(i<max){let label=frames[i].join(','),j=i+1;while(j<max&&!attacks.has(j)&&frames[j].join(',')===label)j++;let remain=j-i;while(remain>0){let room=totalMeasure-(i%totalMeasure),allowed=Math.min(remain,room),figure=choices.find(c=>c.v<=allowed);if(!figure){message('Não foi possível representar este compasso.');return}let pitches=frames[i].map(fromMidi),prior=result.length?result[result.length-1].p:[],newAttacks=attackPitches.get(i)||new Set(),tied=pitches.filter(p=>prior.includes(p)&&!newAttacks.has(p));result.push({p:pitches,d:figure.d,dot:figure.dot,rest:!pitches.length,tied:tied});i+=figure.v;remain-=figure.v}}notes=result;performanceTake={tempo:+$('sc-tempo').value||120,events:recorded.map(r=>({note:r.note,start:Math.max(0,r.start-firstTime),end:Math.max(0,r.end-firstTime+(r.tail||0)),notationEnd:Math.max(0,r.end-firstTime),velocity:r.velocity||96,program:r.program}))};selected=-1;render();message('Partitura criada. '+(estimate?(estimate.bpm?'BPM estimado: '+estimate.bpm+'. ':'BPM mantido: amostra insuficiente. ')+(estimate.meter?'Compasso sugerido: '+estimate.meter+'. ':'Compasso mantido: não foi possível identificá-lo com confiança. '):'BPM e compasso escolhidos manualmente. ')+'Confira e ajuste se necessário.')}
+ $('sc-record').onclick=()=>{if(notes.length&&!confirm('Substituir a partitura atual pela nova gravação?'))return;stop();recorded=[];held={};firstTime=null;recordingScore=true;$('sc-record').disabled=true;$('sc-record-stop').disabled=false;$('sc-record-top-stop').hidden=false;message('Gravando… toque no piano. Clique em Parar gravação e gerar (ou aperte Esc).');try{let api=window.SteinwayPiano;if(api&&api.isSelected())api.ensureReady().catch(()=>message('Instrumento não carregado. Verifique a internet. Você ainda pode parar a gravação.'))}catch(e){}};
+ $('sc-regenerate').onclick=()=>{if(!performanceTake||!performanceTake.events.length){message('Grave uma execução antes de regerar a partitura.');return}let take=performanceTake,auto=$('sc-auto-rhythm').checked;recorded=take.events.map(e=>({note:e.note,start:e.start,end:Number.isFinite(e.notationEnd)?e.notationEnd:Math.max(e.start+1,e.end-(['independent-grand','independent-old'].includes(e.program)?180:0)),velocity:e.velocity,program:e.program,tail:['independent-grand','independent-old'].includes(e.program)?180:0}));firstTime=0;held={};recordingScore=true;$('sc-auto-rhythm').checked=false;try{finishCapture()}finally{$('sc-auto-rhythm').checked=auto}};
+ $('sc-record-stop').onclick=finishCapture;$('sc-record-top-stop').onclick=finishCapture;
+ window.addEventListener('keydown',function(e){if(recordingScore&&e.code==='Escape'){e.preventDefault();e.stopImmediatePropagation();finishCapture()}},true);
+
 })();
 </script>
 
-
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a64498400ab5e7d5',t:'MTc5NjMyMjEyNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a64498400ab5e7d5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
