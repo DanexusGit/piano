@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- 
+Piano Eletrônico - Teclado virtual online 2.6.6.0 - pianoeletronico.com.br
+Desenvolvido por Mauricio Antunes Oliveira
+@MauricioPinguim
+mauricio_pinguim@hotmail.com
+-->
+<head>
+    <title>Piano Eletrônico - Teclado virtual online</title>
+    <script src="https://cmp.gatekeeperconsent.com/min.js" data-cfasync="false"></script>
+    <script src="https://the.gatekeeperconsent.com/cmp.min.js" data-cfasync="false"></script>
+    <script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <link rel="canonical" href="https://pianoeletronico.com.br/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://pianoeletronico.com.br/" />
+    <link rel="alternate" hreflang="en" href="https://pianoeletronico.com.br/en" />
+    <link rel="alternate" hreflang="es" href="https://pianoeletronico.com.br/es" />
+    <link rel="alternate" hreflang="fr" href="https://pianoeletronico.com.br/fr" />
+    <link rel="alternate" hreflang="it" href="https://pianoeletronico.com.br/it" />
+    <link rel="alternate" hreflang="x-default" href="https://pianoeletronico.com.br/en" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-41266ZQSG2"></script>
+     <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+     gtag('config', 'G-41266ZQSG2');
+     </script>
+    <meta name="robots" content="index,follow" />
+    <meta charset="utf-8" />
+    <meta name="description" content="Aprenda a tocar 40 músicas conhecidas num Piano virtual online pelo teclado do computador ou celular. Modo Kids, som realista de Piano e Violão, e Acordes" />
+    <meta name="keywords" content="piano eletronico online virtual teclado musical digital eletrico pc web instrumento simulador tocar musica notas acordes violao kids educacao educacional gratuito gratis sintetizador midi" />
+    <meta name="author" content="Maurício Antunes Oliveira (Pinguim)" />
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pianoeletronico.com.br/">
+    <meta property="og:title" content="Piano Eletrônico - Teclado virtual online">
+    <meta property="og:description" content="Aprenda a tocar 40 músicas conhecidas num Piano virtual online pelo teclado do computador ou celular. Modo Kids, som realista de Piano e Violão, e Acordes">
+    <meta property="og:site_name" content="Piano Eletrônico" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://pianoeletronico.com.br/_images/piano-eletronico-web-screenshot.png">
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="840" />
+    <meta property="og:image" content="https://pianoeletronico.com.br/_images/piano-eletronico-web.png">
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Piano Eletrônico - Teclado virtual online" />
+    <meta name="twitter:description" content="Aprenda a tocar 40 músicas conhecidas num Piano virtual online pelo teclado do computador ou celular. Modo Kids, som realista de Piano e Violão, e Acordes" />
+    <meta name="twitter:image" content="https://pianoeletronico.com.br/_images/piano-eletronico-web.png" />
+    <meta name="twitter:site" content="@MauricioPinguim">
+    <meta name="viewport" content="width=device-width, initial-scale=0.5">
+    <script type="application/ld+json">
+        {
+            "@context": "http://schema.org/",
+            "@type": "WebApplication",
+            "name": "Piano Eletrônico",
+            "description": "Aprenda a tocar 40 músicas conhecidas num Piano virtual online pelo teclado do computador ou celular. Modo Kids, som realista de Piano e Violão, e Acordes",
+            "url": "https://pianoeletronico.com.br/",
+            "image": "https://pianoeletronico.com.br/_images/piano-eletronico-web-screenshot.png",
+            "screenshot": [
+                "https://pianoeletronico.com.br/_images/piano-eletronico-web-screenshot.png"
+            ],
+            "applicationCategory": "MultimediaApplication",
+            "author": {
+                "@type": "Person",
+                "name": "Maurício Antunes Oliveira",
+                "url": "https://twitter.com/MauricioPinguim"
+            },
+            "offers": {
+                "@type": "Offer",
+                "price": 0,
+                "category": "free"
+            }
+        }
+    </script>
+    <link href="2_6_6_0/_css/styles.css" rel="stylesheet" />
+    <link href="2_6_6_0/_css/styles_notes.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.slim.min.js" integrity="sha512-sNylduh9fqpYUK5OYXWcBleGzbZInWj8yCJAU57r1dpSK9tP2ghf/SRYCMj+KsslFkCOt3TvJrX2AV/Gc3wOqA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jzz"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jzz-synth-tiny"></script>
+    <script src="2_6_6_0/_scripts/_lib/MIDI_patched.js"></script>
+    <script src="2_6_6_0/_scripts/_lib/JZZ.synth.MIDIjs_patched.js"></script>
+    <script src="2_6_6_0/_scripts/util.js"></script>
+    <script src="2_6_6_0/_scripts/songs.js"></script>
+    <script src="2_6_6_0/_scripts/core.js"></script>
+    <script src="2_6_6_0/_scripts/main.js"></script>
+    <script src="2_6_6_0/_scripts/edit.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/soundfont-player@0.12.0/dist/soundfont-player.js"></script>
+
+    <link rel="shortcut icon" href="_images/favicon.ico" type="image/x-icon" />
+    
+
+    <style>
+      .extra-tools{display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px;margin:10px 0;color:#ddd;font:14px Arial,sans-serif}
+      .extra-tools details,.extra-tools #custom-key-controls{position:relative}
+      .extra-tools summary,.extra-tools button,.extra-tools .file-label{display:inline-flex;align-items:center;gap:5px;min-height:34px;box-sizing:border-box;padding:7px 10px;border:1px solid #666;border-radius:2px;background:#282828;color:#ddd;font:14px Arial,sans-serif;cursor:pointer;list-style:none}
+      .extra-tools summary::-webkit-details-marker{display:none}
+      .extra-tools summary:hover,.extra-tools button:hover,.extra-tools .file-label:hover{background:#333;border-color:#ddd}
+      .extra-tools button:disabled{opacity:.4;cursor:default}
+      .extra-tools .tool-panel{position:absolute;top:39px;left:0;z-index:50;width:max-content;max-width:min(90vw,390px);padding:10px;background:#292929;border:1px solid #666;box-shadow:0 5px 16px #0009}
+      .extra-tools .tool-panel[hidden]{display:none}
+      .extra-tools .tool-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+      .extra-tools select{max-width:235px;padding:7px;border:1px solid #666;background:#222;color:#ddd;font:14px Arial,sans-serif}
+      .extra-tools .tool-status{max-width:360px;margin-top:7px;color:#bbb;font-size:12px;line-height:1.35}
+      .extra-tools .tool-status:empty{display:none}
+      .extra-tools .file-label input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+      .extra-tools .file-label:focus-within{outline:2px solid #ddd;outline-offset:2px}
+      #piano-sustain-status{align-self:center;margin:0 4px;color:#aaa;font-size:12px}
+      #piano-loading-status:empty{display:none}
+      #piano-loading-status{font-size:12px!important;margin:4px 0!important;color:#ddd!important}
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/" class="titulo-secao" tabindex="-1">
+            <img src="_images/piano-eletronico-logo.png" alt="Logo do Piano Eletrônico" class="logo-site" />
+            <h1><span class="titulo-site">Piano<span class="titulo-site-space"> </span>Eletronico</span></h1>
+            <span class="titulo-complemento">.com.br</span>
+        </a>
+        <div id="modes">
+            <button id="simple" class="mode-button radio checked" onclick="selectPlayMode(0);">Simples</button>
+            <button id="full" class="mode-button radio" onclick="selectPlayMode(1);">Completo</button>
+            <button id="kids" class="mode-button radio" onclick="selectPlayMode(2)">Modo Kids</button>
+        </div>
+        <!-- Ezoic - piano_top - top_of_page -->
+<div id="ezoic-pub-ad-placeholder-136"></div>
+<!-- End Ezoic - piano_top - top_of_page -->
+    </header>
+    <section id="messageIntro">
+        <p>Piano virtual online para tocar Notas e Acordes pelo teclado do computador ou celular, com som realista de Piano e Violão, Modo Kids para facilitar o primeiro contato de crianças com a música, e função que ensina a tocar 40 músicas conhecidas.</p>
+    </section>
+    <main class="noselect">
+        <div class="adjustments">
+            <div class="adjustments-main">
+                <div id="adjustmentType" class="invisible">
+                    <span class="titulo-secao">Ajustes para</span>
+                    <button id="adjustMelody" class="radio checked" onclick="setAdjustmentMode(0);">Melodia</button>
+                    <button id="adjustChordKeyboard" class="radio chord-keyboard" onclick="setAdjustmentMode(1);">Acordes (Piano)</button>
+                    <button id="adjustChordGuitar" class="radio chord-guitar" onclick="setAdjustmentMode(2)">Acordes (Violão)</button>
+                </div>
+                <div id="settings">
+                    <!-- Ezoic - piano_title2 - sidebar_floating_2 -->
+<div id="ezoic-pub-ad-placeholder-141"></div>
+<!-- End Ezoic - piano_title2 - sidebar_floating_2 -->
+                    <div class="ajuste-linha">
+                        <label for="instrument"><span class="ajuste-campo ajuste-campo-titulo">Instrumento</span></label>
+                        <input id="instrument" type="range" class="instrument-simple" tabindex="-1" min="1" max="128" step="1" value="0" />
+                        <button id="instrumentValue" class="ajuste-campo ajuste-campo-valor">Acoustic Grand Piano</button>
+                    </div>
+                    <div id="adjustOctaveVolume" class="ajuste-linha">
+                        <label for="octave"><span class="ajuste-campo ajuste-campo-titulo">Oitava</span></label>
+                        <input id="octave" type="range" tabindex="-1" min="1" max="5" step="1" value="3" />
+                        <span id="octaveValue" class="ajuste-campo ajuste-campo-valor">3</span>
+                        <label for="volume"><span class="ajuste-campo ajuste-campo-titulo">Volume</span></label>
+                        <input id="volume" type="range" tabindex="-1" min="0" max="127" step="1" value="96" />
+                        <span id="volumeValue" class="ajuste-campo ajuste-campo-valor">96</span>
+                    </div>
+                </div>
+            </div>
+            <div id="adsTitle" class="adjustments-side ">
+                <!-- Ezoic - piano_title - under_page_title -->
+<div id="ezoic-pub-ad-placeholder-146"></div>
+<!-- End Ezoic - piano_title - under_page_title -->
+            </div>
+            
+        </div>
+        <section id="landscapeTipContainer" class="invisible">
+            <div id="landscapeTip">
+                <p>💡 Dica para uma melhor experiência:</p>
+                <p><b>Utilize o dispositivo Mobile na orientação de Paisagem</b> (deitado)</p>
+            </div>
+        </section>
+        <div class="extra-tools" aria-label="Ferramentas do piano">
+          <button type="button" id="score-open">♫ Criar partitura</button>
+          <details>
+            <summary title="Gravador de notas">● Gravador</summary>
+            <div id="recorder-controls" class="tool-panel">
+              <div class="tool-row">
+                <button type="button" id="rec-start" title="Gravar">● Gravar</button>
+                <button type="button" id="rec-stop" title="Parar gravação" disabled>■ Parar</button>
+                <button type="button" id="rec-play" title="Reproduzir" disabled>▶ Tocar</button>
+                <button type="button" id="rec-stop-play" title="Parar reprodução" disabled>■ Parar</button>
+              </div>
+              <div id="rec-status" class="tool-status" role="status" aria-live="polite"></div>
+            </div>
+          </details>
+          <div id="custom-key-controls">
+            <button type="button" id="custom-open">⌨ Teclas</button>
+            <div id="custom-panel" class="tool-panel" hidden>
+              <div id="custom-status" class="tool-status" role="status" aria-live="polite">Clique em uma nota.</div>
+              <div class="tool-row" style="margin-top:8px">
+                <button type="button" id="custom-remove" title="Remover teclas da nota selecionada">Remover</button>
+                <button type="button" id="custom-reset">Restaurar</button>
+                <button type="button" id="custom-save">Salvar</button>
+                <button type="button" id="custom-cancel">Cancelar</button>
+              </div>
+            </div>
+          </div>
+          <details>
+            <summary title="Carregar SoundFont">♫ SoundFont</summary>
+            <div class="tool-panel">
+              <div class="tool-row">
+                <label class="file-label" title="Escolher arquivo SF2">Abrir .sf2<input type="file" id="sf2-file" accept=".sf2,audio/x-soundfont" aria-label="Escolher SoundFont SF2"></label>
+                <select id="sf2-preset" aria-label="Instrumento da SoundFont" disabled><option>Instrumento</option></select>
+                <button type="button" id="sf2-use" disabled>Usar</button>
+              </div>
+              <div id="sf2-message" class="tool-status" role="status" aria-live="polite"></div>
+            </div>
+          </details>
+          <span id="piano-sustain-status" title="Segure Shift para sustain">Sustain · Shift</span>
+        </div>
+        <div class="halves">
+            <div class="halves-main">
+                <div class="half">
+                    <div id="top-keys" class="key-group kids-name">
+                        <div id="note17" class="key w"><div id="nnk17" class="nn nnk"><span class="nnkv nnk-f nnko-1">Fá</span><span class="nckv nck-f nnko-1">F</span></div><div id="kt17" class="kt">Q</div></div><div id="note18" class="key b"><div id="kt18" class="kt">2</div></div><div id="note19" class="key w after-b"><div id="nnk19" class="nn nnk"><span class="nnkv nnk-g nnko-1">Sol</span><span class="nckv nck-g nnko-1">G</span></div><div id="kt19" class="kt">W</div></div><div id="note20" class="key b"><div id="kt20" class="kt">3</div></div><div id="note21" class="key w after-b"><div id="nnk21" class="nn nnk"><span class="nnkv nnk-a nnko-1">Lá</span><span class="nckv nck-a nnko-1">A</span></div><div id="kt21" class="kt">E</div></div><div id="note22" class="key b"><div id="kt22" class="kt">4</div></div><div id="note23" class="key w after-b"><div id="nnk23" class="nn nnk"><span class="nnkv nnk-b nnko-1">Si</span><span class="nckv nck-b nnko-1">B</span></div><div id="kt23" class="kt">R</div></div><div id="note24" class="key w octave-start"><div id="nnk24" class="nn nnk"><span class="nnkv nnk-c nnko-2">Dó</span><span class="nckv nck-c nnko-2">C</span></div><div id="kt24" class="kt">T</div></div><div id="note25" class="key b"><div id="kt25" class="kt">6</div></div><div id="note26" class="key w after-b"><div id="nnk26" class="nn nnk"><span class="nnkv nnk-d nnko-2">Ré</span><span class="nckv nck-d nnko-2">D</span></div><div id="kt26" class="kt">Y</div></div><div id="note27" class="key b"><div id="kt27" class="kt">7</div></div><div id="note28" class="key w after-b"><div id="nnk28" class="nn nnk"><span class="nnkv nnk-e nnko-2">Mi</span><span class="nckv nck-e nnko-2">E</span></div><div id="kt28" class="kt">U</div></div><div id="note29" class="key w"><div id="nnk29" class="nn nnk"><span class="nnkv nnk-f nnko-2">Fá</span><span class="nckv nck-f nnko-2">F</span></div><div id="kt29" class="kt">I</div></div><div id="note30" class="key b"><div id="kt30" class="kt">9</div></div><div id="note31" class="key w after-b"><div id="nnk31" class="nn nnk"><span class="nnkv nnk-g nnko-2">Sol</span><span class="nckv nck-g nnko-2">G</span></div><div id="kt31" class="kt">O</div></div><div id="note32" class="key b"><div id="kt32" class="kt">0</div></div><div id="note33" class="key w after-b"><div id="nnk33" class="nn nnk"><span class="nnkv nnk-a nnko-2">Lá</span><span class="nckv nck-a nnko-2">A</span></div><div id="kt33" class="kt">P</div></div><div id="note34" class="key b"><div id="kt34" class="kt">-</div></div><div id="note35" class="key w after-b"><div id="nnk35" class="nn nnk"><span class="nnkv nnk-b nnko-2">Si</span><span class="nckv nck-b nnko-2">B</span></div><div id="kt35" class="kt pending-layout">[</div></div><div id="note36" class="key w octave-start"><div id="nnk36" class="nn nnk"><span class="nnkv nnk-c nnko-3">Dó</span><span class="nckv nck-c nnko-3">C</span></div><div id="kt36" class="kt pending-layout">]</div></div><div id="note37" class="key b"><div id="kt37" class="kt">←</div></div><div id="note38" class="key w after-b"><div id="nnk38" class="nn nnk"><span class="nnkv nnk-d nnko-3">Ré</span><span class="nckv nck-d nnko-3">D</span></div><div id="kt38" class="kt kt-small">Enter</div></div><div id="note39" class="key b"><div id="kt39" class="kt kt-small">Ins</div></div><div id="note40" class="key w after-b"><div id="nnk40" class="nn nnk"><span class="nnkv nnk-e nnko-3">Mi</span><span class="nckv nck-e nnko-3">E</span></div><div id="kt40" class="kt kt-small">Delete</div></div><div id="note41" class="key w"><div id="nnk41" class="nn nnk"><span class="nnkv nnk-f nnko-3">Fá</span><span class="nckv nck-f nnko-3">F</span></div><div id="kt41" class="kt kt-small">End</div></div><div id="note42" class="key b"><div id="kt42" class="kt kt-small">Page<br>&nbsp;Up</div></div><div id="note43" class="key w after-b"><div id="nnk43" class="nn nnk"><span class="nnkv nnk-g nnko-3">Sol</span><span class="nckv nck-g nnko-3">G</span></div><div id="kt43" class="kt kt-small">P.Down</div></div>
+                    </div>
+                </div>
+                <div class="half">
+                    <div id="bottom-keys" class="key-group kids-name">
+                        <div id="note0" class="key w octave-start"><div id="nn0" class="nn cn">C</div><div id="nnk0" class="nn nnk"><span class="nnkv nnk-c nnko-0">Dó</span><span class="nckv nck-c nnko-0">C</span></div><div id="kt0" class="kt">Z</div></div><div id="note1" class="key b"><div id="nn1" class="nn cn">C#</div><div id="kt1" class="kt">S</div></div><div id="note2" class="key w after-b"><div id="nn2" class="nn cn">D</div><div id="nnk2" class="nn nnk"><span class="nnkv nnk-d nnko-0">Ré</span><span class="nckv nck-d nnko-0">D</span></div><div id="kt2" class="kt">X</div></div><div id="note3" class="key b"><div id="nn3" class="nn cn">D#</div><div id="kt3" class="kt">D</div></div><div id="note4" class="key w after-b"><div id="nn4" class="nn cn">E</div><div id="nnk4" class="nn nnk"><span class="nnkv nnk-e nnko-0">Mi</span><span class="nckv nck-e nnko-0">E</span></div><div id="kt4" class="kt">C</div></div><div id="note5" class="key w"><div id="nn5" class="nn cn">F</div><div id="nnk5" class="nn nnk"><span class="nnkv nnk-f nnko-0">Fá</span><span class="nckv nck-f nnko-0">F</span></div><div id="kt5" class="kt">V</div></div><div id="note6" class="key b"><div id="nn6" class="nn cn">F#</div><div id="kt6" class="kt">G</div></div><div id="note7" class="key w after-b"><div id="nn7" class="nn cn">G</div><div id="nnk7" class="nn nnk"><span class="nnkv nnk-g nnko-0">Sol</span><span class="nckv nck-g nnko-0">G</span></div><div id="kt7" class="kt">B</div></div><div id="note8" class="key b"><div id="nn8" class="nn cn">G#</div><div id="kt8" class="kt">H</div></div><div id="note9" class="key w after-b"><div id="nn9" class="nn cn">A</div><div id="nnk9" class="nn nnk"><span class="nnkv nnk-a nnko-0">Lá</span><span class="nckv nck-a nnko-0">A</span></div><div id="kt9" class="kt">N</div></div><div id="note10" class="key b"><div id="nn10" class="nn cn">A#</div><div id="kt10" class="kt">J</div></div><div id="note11" class="key w after-b"><div id="nn11" class="nn cn">B</div><div id="nnk11" class="nn nnk"><span class="nnkv nnk-b nnko-0">Si</span><span class="nckv nck-b nnko-0">B</span></div><div id="kt11" class="kt">M</div></div><div id="note12" class="key w octave-start"><div id="nnk12" class="nn nnk"><span class="nnkv nnk-c nnko-1">Dó</span><span class="nckv nck-c nnko-1">C</span></div><div id="kt12" class="kt">,</div></div><div id="note13" class="key b"><div id="kt13" class="kt">L</div></div><div id="note14" class="key w after-b"><div id="nnk14" class="nn nnk"><span class="nnkv nnk-d nnko-1">Ré</span><span class="nckv nck-d nnko-1">D</span></div><div id="kt14" class="kt">.</div></div><div id="note15" class="key b"><div id="kt15" class="kt pending-layout">;</div></div><div id="note16" class="key w after-b"><div id="nnk16" class="nn nnk"><span class="nnkv nnk-e nnko-1">Mi</span><span class="nckv nck-e nnko-1">E</span></div><div id="kt16" class="kt pending-layout">/</div></div>
+                    </div>
+                    <div id="sideMain" class="sideMenu">
+                        <button id="confirmSong" class="invisible" onclick="confirmSong();">
+                            🎹 Começar a tocar
+                            <div id="confirmSongTitle"></div>
+                        </button>
+                        <button id="selectSong1" onclick="selectSong()">☝️ Escolher Música para aprender</button>
+                        <div class="songButtons">
+                            <button id="selectSong3" class="invisible" onclick="selectSong()">☝️ Escolher outra Música</button>
+                            <button id="cancelConfirmSong" class="invisible" onclick="cancelConfirmSong()">Cancelar</button>
+                        </div>
+                        <!--  -->
+                    </div>
+                    <div id="sideLearn" class="sideMenu invisible">
+                        <div id="songTitleArea"><span id="songTitle"></span></div>
+                        <div id="songKeys">
+                            <div id="songKey1" class="songKey"></div>
+                            <div id="songKey2" class="songKey"></div>
+                            <div id="songKey3" class="songKey"></div>
+                            <div id="songKey4" class="songKey"></div>
+                            <div id="songKey5" class="songKey"></div>
+                            <div id="songKey6" class="songKey"></div>
+                        </div>
+                        <div id="songLyrics">
+                            <div id="lyrics1" class="lyrics"></div>
+                            <div id="lyrics2" class="lyrics"></div>
+                            <div id="lyrics3" class="lyrics"></div>
+                            <div id="lyrics4" class="lyrics"></div>
+                            <div id="lyrics5" class="lyrics"></div>
+                            <div id="lyrics6" class="lyrics"></div>
+                        </div>
+                        <div id="songChords">
+                            <div id="songChord1" class="songChord"></div>
+                            <div id="songChord2" class="songChord"></div>
+                            <div id="songChord3" class="songChord"></div>
+                            <div id="songChord4" class="songChord"></div>
+                            <div id="songChord5" class="songChord"></div>
+                            <div id="songChord6" class="songChord"></div>
+                        </div>
+                        <div class="songButtons">
+                            <button id="selectSong2"  onclick="selectSong()">☝️ Escolher Música</button>
+                            
+                            <button id="closeSong" class="" onclick="closeSong()">🎹 Voltar</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="chords-panel" class="ck invisible">
+                    <div id="chord-panel" class="chord-key first pressed"><div class="chord-key-area"><span class="chord-key-name"></span></div><div class="chord-key-text">Acorde Maior</div></div>
+                    <div id="chord-panelm" class="chord-key"><div class="chord-key-area"><span class="chord-key-name"><span class="kbd">shift</span></span></div><div class="chord-key-text">Acorde Menor</div></div>
+                    <div id="chord-panel7" class="chord-key third"><div class="chord-key-area"><span class="chord-key-name"><span class="kbd">A</span></span></div><div class="chord-key-text">Maior com 7ª</div></div>
+                    <div id="chord-panelm7" class="chord-key"><div class="chord-key-area"><span class="chord-key-name"><span class="kbd">shift + A</span></span></div><div class="chord-key-text">Menor com 7ª</div></div>
+                </div>
+            </div>
+                    <div id="adsMiddle" class="halves-side ad-middle ">
+                <!-- Ezoic - piano_side - sidebar_middle -->
+<div id="ezoic-pub-ad-placeholder-147"></div>
+<!-- End Ezoic - piano_side - sidebar_middle -->
+            </div>
+        </div>
+
+        <div id="adsBottom" class="">
+            <!-- Ezoic - piano_bottom - bottom_of_page -->
+<div id="ezoic-pub-ad-placeholder-145"></div>
+<!-- End Ezoic - piano_bottom - bottom_of_page -->
+            
+        </div>
+
+        <section id="offers" >
+            <span id="recommendations">Veja<br/>também:</span>
+            <a href="https://pianoeletronico.com.br/piadinhas/" tabindex="-1" target="_blank" rel="noopener noreferrer"><button onclick="return;"><img src="_images/offers/piadinhas.png" alt="Logo do site Piadinhas">Site de<br/>Piadas rápidas</button></a>
+            <a href="https://pianoeletronico.com.br/desafiowordle/" tabindex="-1" target="_blank" rel="noopener noreferrer"><button onclick="return;"><img src="_images/offers/desafio_wordle.png"  alt="Logo do site Desafio Wordle +Kids">Desafio Wordle<br/>🪁 +Kids</button></a>
+            <a href="https://github.com/MauricioPinguim/comics2video/blob/master/README.pt.md" tabindex="-1" target="_blank" rel="noopener noreferrer"><button onclick="return;"><img src="_images/offers/comics2video.jpg"  alt="Logo do projeto Comics2Video"> Conversor de HQ<br/>para Vídeo</button></a>
+        </section>
+    </main>
+
+    <section id="selectInstrument" class="invisible noselect">
+        <p class="titulo-secao">Selecionar Instrumento Musical</p>
+        <button id="closeSelectInstrument" class="back" onclick="closeSelectInstrument();">Voltar <span class="kbd">ESC</span></button>
+        <div class="device">
+            <span>Device: </span>
+            <span id="deviceName"></span>
+        </div>
+        <div id="instrumentsSimple"></div>
+        <div id="instrumentsFull" class="invisible"></div>
+        <div id="instrumentsKids" class="invisible"></div>
+    </section>
+
+    <section id="about" class="invisible info-page">
+        <h2>Sobre o Piano Eletrônico</h2>
+        <h3>Definição</h3>
+        <p>O Piano Eletrônico é um <b>site gratuito</b> que permite tocar música em um <b>Teclado Virtual</b>, diretamente pelo navegador.</p>
+        <h3>Funcionamento</h3>
+        <p>As teclas brancas e pretas do piano aparecem na tela com a indicação de uma letra, número ou símbolo. Elas podem ser tocadas pelo <b>teclado do computador</b>, ou pelo toque na tela de <b>celulares e tablets</b>.</p>
+        <h3>Recursos</h3>
+        <p>• Seleção de <b>Volume</b>, <b>Oitava</b> e Instrumento Musical - com <b>sons realistas de Piano e Violão</b>, além de outros <b>126</b> instrumentos sintetizados.</p>
+        <p>• <b>Modo Kids</b>, com tela simples e colorida, para facilitar o <b>primeiro contato das crianças com a música</b>.</p>
+        <p>• No <b>Modo Completo</b>, é possível tocar <b>Acordes</b> pressionando apenas uma tecla, seja no formato de <b>Teclado</b> (3 ou 4 notas simultâneas), ou <b>Violão</b> (6 cordas em sequência).</p>
+        <p>• Função interativa que <b>ensina a tocar</b> 40 músicas conhecidas.</p>
+        <h3>Objetivo principal</h3>
+        <p>Proporcionar música como lazer: não exige instalação, configuração ou cadastro. Basta <b>acessar e começar a tocar!</b></p>
+        <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+    </section>
+
+    <section id="contact" class="invisible info-page">
+        <h2>Contato</h2>
+        <h3>E-mail</h3>
+        <p>Para dúvidas, sugestões ou comentários sobre o <b>Piano Eletrônico</b>, entre em contato com o autor <b>Maurício Antunes Oliveira</b> pelo e-mail:<br/> <a href="mailto:mauricio_pinguim@hotmail.com"><span class="email-emoji">📧</span> mauricio_pinguim@hotmail.com</a></p>
+        <h3>Redes Sociais</h3>
+        <p>• YouTube: <a href="https://www.youtube.com/@MauricioPinguim" target="_blank" rel="noopener noreferrer">@MauricioPinguim</a></p>
+        <p>• Twitter: <a href="https://twitter.com/MauricioPinguim" target="_blank" rel="noopener noreferrer">@MauricioPinguim</a></p>
+        <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+    </section>
+
+    <section id="privacy" class="invisible info-page">
+        <h2>Política de Privacidade</h2>
+        <p>É política do Piano Eletrônico respeitar a sua privacidade em relação a qualquer informação sua que possa ser coletada no site pianoeletronico.com.br . O nosso site pode ter links para sites externos que não são operados por nós. Esteja ciente de que não temos controle sobre o conteúdo e práticas desses sites e não podemos aceitar responsabilidade por suas respectivas políticas de privacidade.</p>
+        <p>O uso continuado de nosso site será considerado como aceitação de nossas práticas em torno de privacidade e informações pessoais.</p>
+        <p>Para as funcionalidades principais a qual este site se propõe, que é permitir que o usuário toque música por meio de um teclado virtual, o site Piano Eletrônico não coleta nem armazena nenhuma informação do usuário, pois o mesmo opera sem a necessidade e/ou possibilidade de login ou cadastro, e também não possui áreas nas quais o usuário teria a possibilidade de inserir dados, sejam pessoais ou não.</p>
+        <p>Por outro lado, pode ocorrer a coleta de dados automática no contexto do funcionamento de algumas plataformas relacionadas, conforme descrito mais adiante nas sessões Google AdSense, Google Analytics, The Moneytizer, e Ezoic.</p>
+        <h3>Google AdSense</h3>
+        <p>Este site pode utilizar o serviço Google AdSense para veicular publicidade, o qual usa um cookie DoubleClick para veicular anúncios mais relevantes em toda a Web e limitar o número de vezes que um determinado anúncio é exibido para você.</p>
+        <p>Utilizamos anúncios para compensar os custos de funcionamento deste site e fornecer financiamento para futuros desenvolvimentos. Os cookies de publicidade comportamental usados por este site foram projetados para garantir que você visualize os anúncios mais relevantes sempre que possível, rastreando anonimamente seus interesses e apresentando coisas semelhantes que possam ser do seu interesse.</p>
+        <p>Vários parceiros anunciam em nosso nome e os cookies de rastreamento de afiliados simplesmente nos permitem ver se nossos usuários acessaram o site através de um dos sites de nossos parceiros, para que possamos creditá-los adequadamente e, quando aplicável, permitir que nossos parceiros afiliados ofereçam qualquer promoção que pode fornecê-lo para fazer uma compra.</p>
+        <p>Para mais informações sobre o Google AdSense, consulte as FAQs oficiais na central de ajuda do Google por meio <a href="https://policies.google.com/privacy?hl=pt-BR&gl=pt" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+        <h3>Google Analytics</h3>
+        <p>Podemos usar o Google Analytics para monitorizar a audiência do nosso site e para adequar o nosso conteúdo. Nenhuma informação pessoal é recolhida pelo Google Analytics.</p>
+        <p>Para mais informações sobre o Google Analytics, consulte as FAQs oficiais na central de ajuda do Google por meio <a href="https://policies.google.com/privacy?hl=pt-BR&gl=pt" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+		<h3>The Moneytizer</h3>
+        <p>Este site pode utilizar o serviço The Moneytizer para veicular publicidade. Conforme descrito por tal empresa, a The Moneytizer se compromete a proteger a privacidade de seus usuários. Em particular, ela se compromete a não distribuir informações pessoais a terceiros para fins comerciais e se opõe sistematicamente a qualquer solicitação nesse sentido referente ao acesso aos arquivos de seus usuários.</p>
+		<p>Para mais informações sobre a The Moneytizer, consulte a documentação oficial por meio <a href="https://pt.themoneytizer.com/cgv" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+		<h3>Ezoic</h3>
+        <p>Este site pode utilizar o serviço Ezoic para veicular publicidade. Conforme descrito por tal empresa, a Ezoic se compromete a proteger a privacidade de seus usuários. Em particular, ela se compromete a não distribuir informações pessoais a terceiros para fins comerciais e se opõe sistematicamente a qualquer solicitação nesse sentido referente ao acesso aos arquivos de seus usuários.</p>
+		<p>Para mais informações sobre a Ezoic, consulte a documentação oficial por meio <a href="https://www.ezoic.com/privacy-policy" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+        <h3>Compromisso do Usuário</h3>
+        <p>O usuário se compromete a fazer uso adequado dos conteúdos e funcionalidades que o site Piano Eletrônico oferece e, com caráter enunciativo mas não limitativo, a:</p>
+        <ol type="A">
+            <li>Não se envolver em atividades que sejam ilegais ou contrárias à boa fé e à ordem pública;</li>
+            <li>Não difundir propaganda ou conteúdo de natureza racista, xenofóbica, ou azar, qualquer tipo de pornografia ilegal, de apologia ao terrorismo ou contra os direitos humanos;</li>
+            <li>Não causar danos aos sistemas físicos (hardwares) e lógicos (softwares) do Piano Eletrônico, de seus fornecedores ou terceiros, para introduzir ou disseminar vírus informáticos ou quaisquer outros sistemas de hardware ou software que sejam capazes de causar danos aos anteriormente mencionados.</li>
+        </ol>
+        <h3>Mais informações</h3>
+        <p>Se tiver alguma dúvida ou preocupação sobre esta Política de Privacidade, entre em contato conosco pelo e-mail <a href="mailto: mauricio_pinguim@hotmail.com" tabindex="-1">mauricio_pinguim@hotmail.com</a>.</p>
+        <h3>Vigência</h3>
+        <p>Esta política é efetiva a partir de 05 de outubro de 2025.</p>
+        <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+    </section>
+
+    <section id="terms" class="invisible info-page">
+        	<h2>Termos de Uso</h2>
+        <h3>1. Termos</h3>
+        <p>Ao acessar o site Piano Eletrônico, você concorda em cumprir estes termos de serviço, todas as leis e regulamentos aplicáveis e concorda que é responsável pelo cumprimento de todas as leis locais aplicáveis. Se você não concordar com algum desses termos, está proibido de usar ou acessar este site. Os materiais contidos neste site são protegidos pelas leis de direitos autorais e marcas comerciais aplicáveis.</p>
+        <h3>2. Uso de Licença</h3>
+        <p>É concedida permissão para acesso via internet do endereço público do site Piano Eletrônico, apenas para visualização transitória pessoal e não comercial. Esta é a concessão de uma licença, não uma transferência de título e, sob esta licença, você não pode:&nbsp;</p>
+        <ol>
+            <li>modificar ou copiar os materiais;&nbsp;</li>
+            <li>usar os materiais para qualquer finalidade comercial ou para exibição pública (comercial ou não comercial);</li>
+            <li>tentar descompilar ou fazer engenharia reversa de qualquer software contido no site Piano Eletrônico;</li>
+            <li>remover quaisquer direitos autorais ou outras notações de propriedade dos materiais; ou;</li>
+            <li>transferir os materiais para outra pessoa ou 'espelhe' os materiais em qualquer outro servidor.</li>
+        </ol>
+        <p>Esta licença será automaticamente rescindida se você violar alguma dessas restrições e poderá ser rescindida por Piano Eletrônico a qualquer momento. Ao encerrar a visualização desses materiais ou após o término desta licença, você deve apagar todos os materiais baixados em sua posse, seja em formato eletrônico ou impresso.</p>
+        <h3>3. Isenção de responsabilidade</h3>
+        <ol>
+            <li>Os materiais no site do Piano Eletrônico são fornecidos 'como estão'. Piano Eletrônico não oferece garantias, expressas ou implícitas, e, por este meio, isenta e nega todas as outras garantias, incluindo, sem limitação, garantias implícitas ou condições de comercialização, adequação a um fim específico ou não violação de propriedade intelectual ou outra violação de direitos.</li>
+            <li>Além disso, o Piano Eletrônico não garante ou faz qualquer representação relativa à precisão, aos resultados prováveis ou à confiabilidade do uso dos materiais em seu site ou de outra forma relacionado a esses materiais ou em sites vinculados a este site.</li>
+        </ol>
+        <h3>4. Limitações</h3>
+        <p>Em nenhum caso o Piano Eletrônico ou seus fornecedores serão responsáveis por quaisquer danos (incluindo, sem limitação, danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de usar os materiais em Piano Eletrônico, mesmo que Piano Eletrônico ou um representante autorizado do mesmo tenha sido notificado oralmente ou por escrito da possibilidade de tais danos. Como algumas jurisdições não permitem limitações em garantias implícitas, ou limitações de responsabilidade por danos consequentes ou incidentais, essas limitações podem não se aplicar a você.</p>
+        <h3>5. Precisão dos materiais</h3>
+        <p>Os materiais exibidos no site do Piano Eletrônico podem incluir erros técnicos, tipográficos ou fotográficos. O Piano Eletrônico não garante que qualquer material em seu site seja preciso, completo ou atual. O Piano Eletrônico pode fazer alterações nos materiais contidos em seu site a qualquer momento, sem aviso prévio. No entanto, o Piano Eletrônico não se compromete a atualizar os materiais.</p>
+        <h3>6. Links</h3>
+        <p>O Piano Eletrônico não analisou todos os sites vinculados ao seu site e não é responsável pelo conteúdo de nenhum site vinculado. A inclusão de qualquer link não implica endosso por Piano Eletrônico do site. O uso de qualquer site vinculado é por conta e risco do usuário.</p>
+        <h3>7. Modificações</h3>
+        <p>O Piano Eletrônico pode revisar estes termos de serviço do site a qualquer momento, sem aviso prévio. Ao usar este site, você concorda em ficar vinculado à versão atual desses termos de serviço.</p>
+        <h3>8. Vigência</h3>
+        <p>Estes Termos de Uso são efetivos a partir de 5 de outubro de 2025.</p>
+        <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+    </section>
+
+    <section id="cookies" class="invisible info-page">
+        <h2>Política de Cookies</h2>
+        <h3>O que são cookies?</h3>
+        <p>Como é prática comum em quase todos os sites profissionais, este site usa cookies, que são pequenos arquivos baixados no seu computador, para melhorar sua experiência. Esta página descreve quais informações eles coletam, como as usamos e por que às vezes precisamos armazenar esses cookies. Também compartilharemos como você pode impedir que esses cookies sejam armazenados, no entanto, isso pode fazer o downgrade ou "quebrar" certos elementos da funcionalidade do site.</p>
+        <h3>Como usamos os cookies?</h3>
+        <p>Utilizamos cookies por vários motivos, detalhados abaixo. Infelizmente, na maioria dos casos, não existem opções padrão do setor para desativar os cookies sem o risco de comprometer a plena funcionalidade e os recursos que eles adicionam a este site. É recomendável que você deixe todos os cookies se não tiver certeza se precisa ou não deles, caso sejam usados para fornecer um serviço que você usa.</p>
+        <h3>Desativar cookies</h3>
+        <p>Você pode impedir a utilização de cookies ajustando as configurações do seu navegador (consulte a Ajuda do navegador para saber como fazer isso). Esteja ciente de que a desativação de cookies afetará a funcionalidade deste e de muitos outros sites que você visita. A desativação de cookies geralmente resultará na desativação de determinadas funcionalidades e recursos deste site. Portanto, é recomendável que você não desative os cookies.</p>
+        <h3>Cookies que definimos</h3>
+        <p>Para as funcionalidades principais a qual este site se propõe, que é permitir que o usuário toque música por meio de um teclado virtual, não há utilização de cookies, pois o mesmo opera sem a necessidade e/ou possibilidade de login ou cadastro, e também não há informações que tenham que ser guardadas e resgatadas em futuras sessões.</p>
+        <p>Por outro lado, poderá haver o uso de cookies no contexto do funcionamento de plataformas relacionadas, conforme descrito mais adiante nas sessões Google AdSense, Google Analytics, The Moneytizer e Ezoic.</p>
+        <h3>Cookies de Terceiros</h3>
+        <p>Em alguns casos especiais, pode ocorrer o uso de cookies fornecidos por terceiros confiáveis, para que os mesmos possam operar em sua plena capacidade, conforme descrito a seguir:</p>
+        <h4>Google AdSense</h4>
+        <p>Este site pode utilizar o serviço Google AdSense para veicular publicidade, o qual usa um cookie DoubleClick para veicular anúncios mais relevantes em toda a Web e limitar o número de vezes que um determinado anúncio é exibido para você.<p>
+        <p>Utilizamos anúncios para compensar os custos de funcionamento deste site e fornecer financiamento para futuros desenvolvimentos. Os cookies de publicidade comportamental usados por este site foram projetados para garantir que você visualize os anúncios mais relevantes sempre que possível, rastreando anonimamente seus interesses e apresentando coisas semelhantes que possam ser do seu interesse.</p>
+        <p>Para mais informações sobre o Google AdSense, consulte as FAQs oficiais na central de ajuda do Google por meio <a href="https://policies.google.com/privacy?hl=pt-BR&gl=pt" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+        <h4>Google Analytics</h4>
+        <p>Este site pode usar o Google Analytics, que é uma das soluções de análise mais difundidas e confiáveis da Web, para nos ajudar a entender como você usa o site e como podemos melhorar sua experiência. Esses cookies podem rastrear itens como quanto tempo você gasta no site e as páginas visitadas, para que possamos continuar produzindo conteúdo atraente.</p>
+        <p>Para mais informações sobre o Google Analytics, consulte as FAQs oficiais na central de ajuda do Google por meio <a href="https://policies.google.com/privacy?hl=pt-BR&gl=pt" tabindex="-1" target="_blank" rel="noopener noreferrer nofollow">deste link</a>.</p>
+        <h4>The Moneytizer</h4>
+        <p>Este site pode utilizar o serviço The Moneytizer para veicular publicidade. Como parte de sua própria Política de Cookies, a The Moneytizer exige que os editores (neste contexto, o site Piano Eletrônico) façam a instalação e ativação de um "Banner de Consentimento" do tipo CMP (Consent Management Platform), o que é hoje uma ferramenta indispensável para todos os editores que desejam cumprir com a LGPD. Conforme ferramenta de validação da própria The Moneytizer, o Piano Eletrônico opera com o script controlador do Banner de Consentimento ativo, estando o mesmo pronto para ser disparado quando as condições necessárias se fizerem presentes.</p>
+		<h4>Ezoic</h4>
+        <p>Este site pode utilizar o serviço Ezoic para veicular publicidade. Como parte de sua própria Política de Cookies, a Ezoic exige que os editores (neste contexto, o site Piano Eletrônico) façam a instalação e ativação de um "Banner de Consentimento" do tipo CPM (Consent Management Platform), o que é hoje uma ferramenta indispensável para todos os editores que desejam cumprir com a LGPD. Conforme ferramenta de validação da própria Ezoic, o Piano Eletrônico opera com o script controlador do Banner de Consentimento ativo, estando o mesmo pronto para ser disparado quando as condições necessárias se fizerem presentes.</p>
+	<h3>Vigência</h3>
+        <p>Esta Política de Cookies é efetiva a partir de 5 de outubro de 2025.</p>
+        <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+    </section>
+
+    <section id="selectSong" class="invisible info-page">
+        <div id="selectSongTitle">
+            <div>
+                <h2 id="selectSongCaption">Escolha uma Música para aprender a tocar</h2>
+                <div id="selectSongSubtitle">Trechos de músicas conhecidas, com acordes automáticos</div>
+            </div>
+            <button onclick="closePanel();">Voltar ao Teclado Virtual</button>
+        </div>
+    </section>
+
+    <section id="inAppWarning" class="invisible info-page">
+        <h2>Acesso ao site PianoEletronico.com.br 🎹</h2>
+        <p id="inAppName">O site foi aberto no celular pelo 📱<b>App do Instagram</b>, que utiliza um navegador próprio com limitações que afetam o funcionamento do Piano Eletrônico.</p>
+        <h3>💡Para abrir o site você pode:</h3>
+        <p>🌐 Acessar <b><span id="inAppLink1">PianoEletronico.com.br</span><span id="inAppLink2" class="invisible">PianoEletronico.com.br</span></b> no navegador do celular, ou o primeiro resultado da busca por <b>Piano Eletrônico</b> no <b>Google</b> 🔍</p>
+        <p>- ou -</p>
+        <p>No canto superior direito↗️ desta tela, clicar no ícone de  <b>⫶</b>  e no comando para <b>Abrir no Navegador</b> (opção recomendada✔️)</p>
+    </section>
+
+    <footer>
+        <div class="language_area">
+            <a href="/en" lang="en" tabindex="-1"><button onclick="return;">English</button></a>
+            <a href="/es" lang="es" tabindex="-1"><button onclick="return;">Español</button></a>
+            <a href="fr" lang="fr" tabindex="-1"><button onclick="return;">Français</button></a>
+			<a href="/it" lang="it" tabindex="-1"><button onclick="return;">Italiano</button></a>
+            <button disabled lang="pt-BR">Português</button>
+        </div>
+        <button onclick="showPanel('about');">Sobre o <br/>Piano Eletrônico</button>
+        <button onclick="showPanel('contact');">Contato</button>
+        <button onclick="showPanel('privacy');">Política de<br/>  Privacidade</button>
+        <button onclick="showPanel('terms');">Termos<br/> de Uso</button>
+        <button onclick="showPanel('cookies');">Política <br/>de Cookies</button>
+        <section id="tips">
+            <p>Piano Eletrônico — Teclado virtual online e gratuito</p>
+            <p>Dicas para melhor uso em celulares e tablets: mantenha o dispositivo na orientação paisagem (deitado), para que toda a fileira de teclas fique visível. Para ajustar o posicionamento e o tamanho do 🎹 teclado virtual, use os gestos de 👇 arrastar e 🤏 pinça em uma área vazia.</p>
+        </section>
+    </footer>
+    
+    <script type="text/javascript">
+        // Modo Simples/Padrão: disponibilizar também todos os instrumentos do Modo Completo
+        (function () {
+            try {
+                // Ampliar a lista do Modo Simples para os 128 instrumentos do Modo Completo (0-127)
+                if (typeof simpleInstruments !== 'undefined' && Array.isArray(simpleInstruments)) {
+                    simpleInstruments.length = 0;
+                    for (var i = 0; i < 128; i++) { simpleInstruments.push(i); }
+                }
+                if (typeof lastInstrumentByMode !== 'undefined' && Array.isArray(lastInstrumentByMode) && lastInstrumentByMode.length > 0) {
+                    lastInstrumentByMode[0] = 127;
+                }
+                // Navegação por grupos (±1 grupo de 8 instrumentos) no Modo Simples cobre todo o alcance do Modo Completo
+                if (typeof nextGroup === 'function') {
+                    var _nextGroup = nextGroup;
+                    nextGroup = function () {
+                        if (typeof learnMode !== 'undefined' && learnMode === 0 && playMode === 0) {
+                            var _pos = channels[currentChannel]['instrument'];
+                            var _next = (Math.floor(_pos / 8) + 1) * 8;
+                            if (_next < 128) { setInstrument(_next); } else { setInstrument(127); }
+                            return;
+                        }
+                        _nextGroup();
+                    };
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <script type="text/javascript">
+        // Som travando / travar instrumentos — reavaliar trilha de áudio (ambos os motores)
+        // e destravar notas penduradas (tecla presa guardando notas sem tecla de soltar)
+        (function () {
+            try {
+                // 1) Retoma o AudioContext de ambos os motores (Piano/Violão via MIDI.js WebAudio,
+                // demais instrumentos via JZZ.synth.Tiny)
+                function resumeEngineContext() {
+                    try {
+                        var c = (window.MIDI && MIDI.WebAudio && MIDI.WebAudio.getContext) ? MIDI.WebAudio.getContext() : null;
+                        if (c && c.state === 'suspended') { c.resume(); }
+                    } catch (e1) {}
+                    try {
+                        var j = (window.JZZ && JZZ.lib && JZZ.lib.getAudioContext) ? JZZ.lib.getAudioContext() : null;
+                        if (j && j.state === 'suspended') { j.resume(); }
+                    } catch (e2) {}
+                }
+
+                // 2) Destrava notas penduradas: solta notas que o estado "pressionado"
+                // ainda marca como presas, silencia os dois motores e limpa a visualização.
+                var pressedAt = {};
+                function unstickNotes(force) {
+                    var hasPressed = false;
+                    var code2;
+                    try {
+                        for (code2 in keyPressed) { if (keyPressed[code2]) { hasPressed = true; break; } }
+                    } catch (e1) {}
+                    var hasShift = false;
+                    try { if (typeof shift !== 'undefined' && (shift || keyA || chordShiftKeyboard)) hasShift = true; } catch (e2) {}
+                    if (!hasPressed && !hasShift && force !== true) return;
+                    try {
+                        if (hasPressed) {
+                            for (code2 in keyPressed) {
+                                if (keyPressed[code2]) {
+                                    try { var _kd = (typeof keyDefinitionNotes !== 'undefined' && Array.isArray(keyDefinitionNotes)) ? keyDefinitionNotes.find(function (k) { return k.code === code2; }) : null; if (_kd && typeof noteOff === 'function') noteOff(_kd.keyNumber); } catch (e3) {}
+                                    try { keyPressed[code2] = false; } catch (e4) {}
+                                }
+                            }
+                        }
+                    } catch (e5) {}
+                    try { if (typeof silenceAll === 'function') silenceAll(); } catch (e6) {}
+                    try {
+                        var sel = document.querySelectorAll('.pressed');
+                        for (var i = 0; i < sel.length; i++) sel[i].classList.remove('pressed');
+                    } catch (e7) {}
+                    try {
+                        if (typeof shift !== 'undefined') shift = false;
+                        if (typeof keyA !== 'undefined') keyA = false;
+                        if (typeof chordShiftKeyboard !== 'undefined') chordShiftKeyboard = false;
+                        if (typeof showKeyNames === 'function') showKeyNames();
+                    } catch (e8) {}
+                }
+
+                // 3) Retomar o áudio quando o usuário interage (grátis em qualquer navegador)
+                var evs = ['keydown', 'keyup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'pointerdown', 'click', 'focus'];
+                for (var i = 0; i < evs.length; i++) {
+                    try { document.addEventListener(evs[i], resumeEngineContext, { passive: true }); } catch (e8) {}
+                }
+                try { window.addEventListener('keydown', function (ev) { if (ev && ev.code) pressedAt[ev.code] = Date.now(); }, { passive: true }); } catch (e9) {}
+
+                // 4) Watchdog: contexto suspenso volta a tocar; notas travadas são destravadas
+                var _lastScreenMode = 0;
+                setInterval(function () {
+                    try { resumeEngineContext(); } catch (e11) {}
+                    try {
+                        if (typeof screenMode === 'undefined') return;
+                        var stuck = false;
+                        try { for (var code in keyPressed) { if (keyPressed[code] && pressedAt[code] && Date.now() - pressedAt[code] > 8000) { stuck = true; break; } } } catch (e12) {}
+                        var panelOpen = (screenMode !== 0);
+                        var panelJustClosed = (_lastScreenMode !== 0 && screenMode === 0);
+                        _lastScreenMode = screenMode;
+                        if (panelOpen || panelJustClosed || stuck) unstickNotes();
+                    } catch (e13) {}
+                }, 250);
+
+                // 5) Ao sair da janela/foco, destrava tudo pendente
+                try { window.addEventListener('blur', function () { unstickNotes(true); }, { passive: true }); } catch (e14) {}
+                try { document.addEventListener('visibilitychange', function () { if (document.hidden) unstickNotes(true); }, { passive: true }); } catch (e15) {}
+                try { window.addEventListener('pagehide', function () { unstickNotes(true); }, { passive: true }); } catch (e16) {}
+
+                // 6) O silenceAll original não alcança Piano/Violão (JZZ.synth.MIDIjs ignora ALL_SOUND_OFF).
+                // Ao trocar de modo/tela, as notas contínuas dessas fontes ficam penduradas.
+                // Este wrapper emite NOTE_OFF para todas as notas/canais do engine MIDI.js —
+                // best-effort, sem alterar o comportamento de TODOS os outros modos.
+                try {
+                    if (typeof silenceAll === 'function') {
+                        var _origSilenceAll = silenceAll;
+                        silenceAll = function () {
+                            try { _origSilenceAll(); } catch (e17) {}
+                            try {
+                                if (window.MIDI && typeof MIDI.noteOff === 'function') {
+                                    for (var ch = 0; ch < 16; ch++) {
+                                        for (var n = 0; n < 128; n++) {
+                                            MIDI.noteOff(ch, n);
+                                        }
+                                    }
+                                }
+                            } catch (e18) {}
+                        };
+                    }
+                } catch (e19) {}
+            } catch (e0) {}
+        })();
+    </script>
+    <script type="text/javascript">
+        // Destravar notas na soltura — o app às vezes nunca envia NOTE_OFF (ex.: Piano/Violão
+        // e demais instrumentos que NÃO fazem "sustain" por design — ex.: Piano, Violão,
+        // percussivos, sintetizadores de baixo), deixando o som pendurado para sempre e
+        // minutos depois fazendo o app travar/travado. Este bloco garante que, ao soltar a
+        // tecla (teclado/mouse/toque), NOTE_OFF seja enviado direto ao engine — correção mínima.
+        (function () {
+            try {
+                var _held = {};   // code -> true  (teclas seguradas neste modo)
+                var _heldMouse = {}; // index -> true (notas presas via mouse/toque)
+
+                function getMelodyChannel() {
+                    try { return typeof currentChannelMelody !== 'undefined' ? currentChannelMelody : 0; } catch (e) { return 0; }
+                }
+                function getMelodyOctave() {
+                    try {
+                        var ch = getMelodyChannel();
+                        var c = channels[ch];
+                        return c ? c.octave : 4;
+                    } catch (e) { return 4; }
+                }
+                function getPort() {
+                    try {
+                        var ch = getMelodyChannel();
+                        var prog = channels[ch] ? channels[ch].program : 0;
+                        var useMidi = (typeof pianoMIDIjsEnabled !== 'undefined' && pianoMIDIjsEnabled && prog === 0x0) ||
+                                      (typeof pianoMIDIjsGuitarLoaded !== 'undefined' && pianoMIDIjsGuitarLoaded && prog === 0x18);
+                        if (useMidi && typeof pianoMIDIjsOutput !== 'undefined' && pianoMIDIjsOutput) return { port: pianoMIDIjsOutput, ch: ch };
+                        if (typeof jzzMIDIOutput !== 'undefined' && jzzMIDIOutput) return { port: jzzMIDIOutput, ch: ch };
+                    } catch (e) {}
+                    return null;
+                }
+
+                // Envia NOTE_OFF (mesmo formato do app: cmd 0x80 + canal, sustentação nota, vel 0)
+                function sendNoteOff(note) {
+                    try {
+                        if (note === null || note === undefined || isNaN(note)) return;
+                        var info = getPort();
+                        if (!info) return;
+                        info.port.send(0x80 + info.ch, note, 0);
+                    } catch (e) {}
+                }
+
+                function releaseKey(code) {
+                    try {
+                        var kd = (typeof keyDefinitionNotes !== 'undefined' && Array.isArray(keyDefinitionNotes)) ? keyDefinitionNotes.find(function (k) { return k.code === code; }) : null;
+                        if (!kd) return;
+                        sendNoteOff(kd.keyNumber + getMelodyOctave() * 0xc);
+                    } catch (e) {}
+                }
+
+                function releaseIndex(i) {
+                    try {
+                        var kd = (typeof keyDefinitionNotes !== 'undefined' && Array.isArray(keyDefinitionNotes)) ? keyDefinitionNotes[i] : null;
+                        if (!kd) return;
+                        sendNoteOff(kd.keyNumber + getMelodyOctave() * 0xc);
+                    } catch (e) {}
+                }
+
+                function noteIndexFromTarget(t) {
+                    try {
+                        if (!t) return null;
+                        var el = t;
+                        if (el.closest) el = el.closest('[id^="note"]') || el;
+                        if (!el || !el.id) return null;
+                        var m = el.id.match(/^note(\d+)$/);
+                        return m ? parseInt(m[1], 10) : null;
+                    } catch (e) { return null; }
+                }
+
+                // Teclado
+                document.addEventListener('keydown', function (ev) {
+    try {
+      if (!ev || !ev.code) return;
+      if (ev.type === 'keydown' && ev.target && (ev.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName))) return;
+      if (ev.code === 'Escape') return;
+      if (ev.code === 'ShiftLeft' || ev.code === 'ShiftRight' || ev.code === 'KeyA') return;
+      var kd = (typeof keyDefinitionNotes !== 'undefined' && Array.isArray(keyDefinitionNotes)) ? keyDefinitionNotes.find(function (k) { return k.code === ev.code; }) : null;
+      if (!kd) return;
+      if (!_held[ev.code]) _held[ev.code] = true;
+    } catch (e) {}
+  }, true);
+
+                document.addEventListener('keyup', function (ev) {
+    try {
+      if (!ev || !ev.code) return;
+      if (_held[ev.code]) {
+        delete _held[ev.code];
+        releaseKey(ev.code);
+      }
+    } catch (e) {}
+  }, true);
+
+                // Mouse/toque
+                function mouseDown(ev) {
+                    try {
+                        var i = noteIndexFromTarget(ev.target);
+                        if (i !== null) _heldMouse['m' + i] = true;
+                    } catch (e) {}
+                }
+                function touchDown(ev) {
+                    try {
+                        if (!ev.touches || !ev.touches.length) return;
+                        var i = noteIndexFromTarget(ev.touches[0]);
+                        if (i !== null) _heldMouse['t' + i] = true;
+                    } catch (e) {}
+                }
+                function releaseMouse() {
+                    try {
+                        for (var k in _heldMouse) {
+                            if (k.indexOf('m') === 0 && k.length > 1) {
+                                delete _heldMouse[k];
+                                releaseIndex(parseInt(k.slice(1), 10));
+                            }
+                        }
+                    } catch (e) {}
+                }
+                function releaseTouch() {
+                    try {
+                        for (var k in _heldMouse) {
+                            if (k.indexOf('t') === 0 && k.length > 1) {
+                                delete _heldMouse[k];
+                                releaseIndex(parseInt(k.slice(1), 10));
+                            }
+                        }
+                    } catch (e) {}
+                }
+                document.addEventListener('mousedown', mouseDown, true);
+                document.addEventListener('touchstart', touchDown, true);
+                document.addEventListener('mouseup', releaseMouse, true);
+                document.addEventListener('touchend', releaseTouch, true);
+            } catch (e0) {}
+        })();
+    </script>
+    <script type="text/javascript">
+        $("document").ready(function () {
+            if (isInApp()) { return; }
+            
+            if (jQuery.browser.mobile) {
+                window.ezstandalone.cmd.push(function () {
+                    ezstandalone.showAds(136, 141, 145);
+                });
+            } else {
+                window.ezstandalone.cmd.push(function () {
+                    ezstandalone.showAds(146, 147, 145);
+                });
+            }
+            
+            lang = 'pt';
+            start();
+        });
+    </script>
+
+<script>
+// Piano independente: MusyngKite Acoustic Grand, banco diferente do motor original.
+(function () {
+  var ac, piano, loading, oldPiano, oldLoading, customPiano, customSelected = false, customPresets = [], oldSelected = false, selected = true, down = Object.create(null), pending = Object.create(null), pedal = Object.create(null), screen = null;
+  function status(text) { var x = document.getElementById('independent-piano-status'); if (x) x.textContent = text; }
+  function say(text) { ['independent-load-status','piano-loading-status'].forEach(function(id){ var x=document.getElementById(id); if(x) x.textContent=text; }); }
+  function load() {
+    if (loading) { if (ac && ac.state === 'suspended') ac.resume(); return loading; }
+    try {
+      if (!window.Soundfont) throw new Error('A biblioteca de áudio não carregou. Verifique a conexão.');
+      var AC = window.AudioContext || window.webkitAudioContext;
+      ac = new AC(); if (ac.state === 'suspended') ac.resume();
+      say('Carregando piano…');
+      var output = ac.createGain(); output.gain.value = 1.6; output.connect(ac.destination);
+      loading = Soundfont.instrument(ac, 'acoustic_grand_piano', {soundfont:'MusyngKite', format:'mp3', gain:0.9, release:0.45, destination:output}).then(function(p) { piano = p; say(''); return p; }).catch(function(e) { loading = null; say('Erro ao carregar o piano. Confira a internet e tente novamente.'); throw e; });
+      return loading;
+    } catch (e) { say(e.message); return Promise.reject(e); }
+  }
+  function loadOld() {
+    if (oldPiano) { if (ac && ac.state === 'suspended') ac.resume(); return Promise.resolve(oldPiano); }
+    if (oldLoading) { if (ac && ac.state === 'suspended') ac.resume(); return oldLoading; }
+    // Compartilha o contexto de áudio do piano padrão, mas carrega amostras independentes.
+    var ensure = ac ? Promise.resolve() : load().then(function () {});
+    say('Carregando Old Piano…');
+    oldLoading = ensure.then(function () {
+      // Indigo Upright: amostras de um piano Rosler antigo e desafinado, gravadas por Softy107.
+      var notes = [21,24,27,30,34,36,39,42,45,48,51,54,57,60,63,66,69,72,75,78,81,84,87,90,93,96,99,102,105];
+      var base = 'https://raw.githubusercontent.com/Softy107/The-Indigo-Upright-Piano/main/Samples/iupn';
+      var buffers = new Map();
+      return Promise.all(notes.map(function (n) {
+        return fetch(base+n+'.wav').then(function (r) {if (!r.ok) throw new Error('Amostra indisponível');return r.arrayBuffer();}).then(function (data) { return ac.decodeAudioData(data); }).then(function (buf) { buffers.set(n,buf); });
+      })).then(function () {
+        return {play:function(note, time, options){
+          var nearest=notes.reduce(function(a,b){return Math.abs(b-note)<Math.abs(a-note)?b:a;});
+          var source=ac.createBufferSource(), gain=ac.createGain();source.buffer=buffers.get(nearest);
+          source.playbackRate.value=Math.pow(2,(note-nearest)/12);gain.gain.value=Math.max(0.05,(options && options.gain)||0.75)*1.3;
+          source.connect(gain);gain.connect(ac.destination);source.start();var stopped=false;
+          source.onended=function(){try{source.disconnect();gain.disconnect();}catch(_){}};
+          return {stop:function(){if(stopped)return;stopped=true;var at=ac.currentTime;try{gain.gain.cancelScheduledValues(at);gain.gain.setValueAtTime(Math.max(0.0001,gain.gain.value),at);gain.gain.exponentialRampToValueAtTime(0.0001,at+0.22);source.stop(at+0.24);}catch(_){}}};
+        }};
+      });
+    }).then(function (p) { oldPiano=p; say(''); return p; }).catch(function (e) {
+      oldLoading=null; say('Não foi possível carregar Old Piano. Verifique a internet e tente novamente.'); throw e;
+    });
+    return oldLoading;
+  }
+  function currentPiano() { return customSelected ? customPiano : (oldSelected ? oldPiano : piano); }
+  function ensureCurrent() { return customSelected ? Promise.resolve(customPiano) : (oldSelected ? loadOld() : load()); }
+  function eventRecord(on, midi, velocity) { if (typeof window.independentRecordCapture === 'function') window.independentRecordCapture(on ? 0x90 : 0x80, midi, on ? velocity : 0); }
+  function play(n) {
+    var midi, velocity=96;
+    try { var c = channels[currentChannelMelody]; midi = n + c.octave*12; velocity = c.volume; } catch (_) { return null; }
+    if (midi < 0 || midi > 127 || !currentPiano()) return null;
+    if (ac.state === 'suspended') ac.resume();
+    var voice = currentPiano().play(midi, ac.currentTime, {gain:Math.max(0.05, Math.min(1, velocity/127))});
+    eventRecord(true, midi, velocity);
+    var el = document.getElementById('note'+n); if (el) el.classList.add('pressed');
+    return {voice:voice, note:n, midi:midi, extended:!customSelected};
+  }
+  function off(v) {
+    if (!v) return;
+    try { if (v.voice) { if (v.extended) setTimeout(function(){try{v.voice.stop(ac.currentTime);}catch(_){}},180); else v.voice.stop(ac.currentTime); } } catch (_) {}
+    eventRecord(false, v.midi, 0);
+    var el = document.getElementById('note'+v.note); if (el) el.classList.remove('pressed');
+  }
+  function pedalOn() { return !!(pedal.ShiftLeft || pedal.ShiftRight); }
+  function release(code) { var v = down[code]; if (!v) return; delete down[code]; if (pedalOn()) pending[code] = v; else off(v); }
+  function flush() { Object.keys(pending).forEach(function(k){off(pending[k]); delete pending[k];}); }
+  function releaseAll() { Object.keys(down).forEach(function(k){off(down[k]); delete down[k];}); flush(); pedal = Object.create(null); }
+  function customNote(code) {
+    try { var data = JSON.parse(localStorage.getItem('piano-personalizacao-teclas-v1') || '{}'); if (data[code] && Number.isInteger(data[code].note)) return data[code].note; } catch (_) {}
+    try { var kd = keyDefinitionNotes.find(function(x){return x.code===code;}); return kd ? kd.keyNumber : null; } catch (_) { return null; }
+  }
+  function isEditing(ev) { var t=ev.target; return t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)); }
+  function configuring() { var p=document.getElementById('custom-panel'); return p && !p.hidden; }
+  function stopEvent(e) { if(e.cancelable) e.preventDefault(); e.stopImmediatePropagation(); }
+  window.addEventListener('keydown', function(e) {
+    if (!selected || isEditing(e) || configuring() || (typeof screenMode !== 'undefined' && screenMode !== 0)) return;
+    var isShift = e.code === 'ShiftLeft' || e.code === 'ShiftRight';
+    if (isShift) pedal[e.code] = true;
+    if (!currentPiano()) ensureCurrent().catch(function(){});
+    var n = customNote(e.code);
+    if (n === null && !isShift) return;
+    stopEvent(e);
+    if (n === null || e.repeat || down[e.code]) return;
+    if (pending[e.code]) { off(pending[e.code]); delete pending[e.code]; }
+    down[e.code] = play(n);
+  }, true);
+  window.addEventListener('keyup', function(e) {
+    if (!selected) return;
+    var shiftKey = e.code === 'ShiftLeft' || e.code === 'ShiftRight';
+    if (!down[e.code] && !shiftKey) return;
+    stopEvent(e);
+    if (shiftKey) { delete pedal[e.code]; if (!pedalOn()) flush(); }
+    release(e.code);
+  }, true);
+  window.addEventListener('blur', function(){ if(selected) releaseAll(); });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden && selected) releaseAll(); });
+  function noteFrom(t) { var el=t && t.closest && t.closest('[id^="note"]'), m=el && /^note(\d+)$/.exec(el.id); return m && +m[1]<44 ? +m[1] : null; }
+  window.addEventListener('mousedown', function(e) {
+    if (!selected || configuring() || e.button !== 0) return;
+    var n = noteFrom(e.target); if(n === null) return;
+    if (!currentPiano()) ensureCurrent().catch(function(){});
+    stopEvent(e); if (down.mouse) release('mouse'); down.mouse = play(n);
+  }, true);
+  window.addEventListener('mouseup', function(e){ if(selected && down.mouse){stopEvent(e);release('mouse');} }, true);
+  window.addEventListener('touchstart', function(e) {
+    if (!selected || configuring()) return;
+    if (!currentPiano()) ensureCurrent().catch(function(){});
+    var hit = false;
+    Array.from(e.changedTouches).forEach(function(t){ var n=noteFrom(t.target); if(n!==null) { hit=true; down['touch'+t.identifier]=play(n); } });
+    if(hit) stopEvent(e);
+  }, {capture:true,passive:false});
+  function endTouch(e){ if(!selected)return; var hit=false; Array.from(e.changedTouches).forEach(function(t){var k='touch'+t.identifier;if(down[k]){hit=true;release(k);}}); if(hit)stopEvent(e); }
+  window.addEventListener('touchend',endTouch,{capture:true,passive:false}); window.addEventListener('touchcancel',endTouch,{capture:true,passive:false});
+  // O gravador usa uma porta própria, independente do estado atual da seleção.
+  var playbackVoices = Object.create(null);
+  function playbackPort(instrument) { return {send:function(st,n,v){
+    var player = instrument === 'custom' ? customPiano : (instrument === 'old' ? oldPiano : piano); if(!player)return; var key=instrument+':'+(st&15)+':'+n, kind=st&0xf0;
+    if(ac.state==='suspended')ac.resume();
+    if(kind===0x90 && v>0){if(playbackVoices[key])try{playbackVoices[key].stop(ac.currentTime);}catch(_){} playbackVoices[key]=player.play(n,ac.currentTime,{gain:Math.min(1,v/127)});}
+    else if(kind===0x80 || (kind===0x90 && !v)){if(playbackVoices[key]){try{playbackVoices[key].stop(ac.currentTime);}catch(_){} delete playbackVoices[key];}}
+  }}; }
+  function startRecordedVoice(instrument, note, velocity) {
+    var player=instrument==='independent-custom'?customPiano:(instrument==='independent-old'?oldPiano:piano);
+    if(!player || !ac) return null; if(ac.state==='suspended') ac.resume();
+    return player.play(note,ac.currentTime,{gain:Math.min(1,velocity/127)});
+  }
+  window.SteinwayPiano = { ensureReady:ensureCurrent, startRecordedVoice:startRecordedVoice, isSelected:function(){return selected;}, instrumentId:function(){return customSelected ? 'independent-custom' : (oldSelected ? 'independent-old' : 'independent-grand');}, port:playbackPort('grand'), oldPort:playbackPort('old'), customPort:playbackPort('custom') };
+  document.addEventListener('DOMContentLoaded', function() {
+    var panel = document.getElementById('selectInstrument');
+    var msg = document.createElement('div'); msg.id='independent-load-status';msg.setAttribute('role','status');msg.style.cssText='font:14px sans-serif;margin:8px;color:#8c3900';panel.insertBefore(msg,document.getElementById('instrumentsSimple'));
+    var display = document.createElement('div');display.id='piano-loading-status';display.setAttribute('role','status');display.style.cssText='font:14px sans-serif;margin:6px 0;color:#8c3900';document.getElementById('piano-sustain-status').after(display);
+    var instrumentDisplay = document.getElementById('instrumentValue');
+    function updateName() { var name=customSelected ? ('SF2 · ' + ((customPresets[+document.getElementById('sf2-preset').value] || {}).name || 'Instrumento')) : (oldSelected?'Old Piano':'Piano'); if (selected && instrumentDisplay && instrumentDisplay.textContent !== name) instrumentDisplay.textContent=name; }
+    new MutationObserver(updateName).observe(instrumentDisplay,{childList:true,subtree:true,characterData:true}); updateName();
+    function addChoices(){ ['is0','if0','ik0'].forEach(function(id){var first=document.getElementById(id);if(!first || document.getElementById('independent-'+id))return;
+      first.style.display='none'; var el=document.createElement('div');el.id='independent-'+id;el.className=first.className.replace(/\bcurrent-i\b/g,'').trim();el.textContent='Piano';el.setAttribute('role','button');el.tabIndex=0;
+      function choose(e){e.preventDefault();e.stopPropagation();load().then(function(){selectInstrument(0);oldSelected=false;selected=true;customSelected=false;updateName();}).catch(function(){});}
+      el.addEventListener('click',choose);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')choose(e)});first.insertAdjacentElement('afterend',el);
+      var old=document.createElement('div');old.id='old-'+id;old.className=el.className;old.textContent='Old Piano';old.setAttribute('role','button');old.tabIndex=0;
+      function chooseOld(e) { e.preventDefault();e.stopPropagation();loadOld().then(function(){selectInstrument(0);selected=true;customSelected=false;oldSelected=true;updateName();}).catch(function(){}); }
+      old.addEventListener('click',chooseOld);old.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')chooseOld(e)});el.insertAdjacentElement('afterend',old);
+    }); }
+    new MutationObserver(addChoices).observe(panel,{childList:true,subtree:true});addChoices();
+    function disable(){ if(selected){releaseAll();selected=false;oldSelected=false;customSelected=false;status('');} }
+    panel.addEventListener('click',function(e){if(e.target.closest && e.target.closest('.i') && !e.target.closest('[id^=independent-]') && !e.target.closest('[id^=old-]'))disable();},true);
+    function syncInstrument() {
+      try { var c=channels[currentChannelMelody]; if (c && c.program === 0) { selected=true; updateName(); } else disable(); } catch (_) {}
+    }
+    var slider=document.getElementById('instrument');if(slider)slider.addEventListener('input',function(){setTimeout(syncInstrument,0);});
+    if(typeof setInstrument==='function'){var original=setInstrument;setInstrument=function(){disable();var result=original.apply(this,arguments);syncInstrument();return result;};}
+    window.addEventListener('keydown', function(e) {
+      if (e.repeat || isEditing(e) || configuring() || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || (typeof screenMode !== 'undefined' && screenMode !== 0) || (typeof playMode !== 'undefined' && playMode !== 0) || (typeof learnMode !== 'undefined' && learnMode !== 0)) return;
+      if (e.code !== 'ArrowLeft' && e.code !== 'ArrowRight') return;
+      var current; try { current=channels[currentChannelMelody].instrument; } catch (_) { return; }
+      if (e.code === 'ArrowRight' && selected && !oldSelected && !customSelected && current === 0) {
+        stopEvent(e); releaseAll(); oldSelected=true; updateName(); loadOld().catch(function(){});
+      } else if (e.code === 'ArrowLeft' && selected && oldSelected) {
+        stopEvent(e); releaseAll(); oldSelected=false; updateName(); load().catch(function(){});
+      } else if (e.code === 'ArrowRight' && selected && oldSelected) {
+        stopEvent(e); setInstrument(1);
+      } else if (e.code === 'ArrowLeft' && !selected && current === 1) {
+        stopEvent(e); setInstrument(0); selected=true; oldSelected=true; updateName(); loadOld().catch(function(){});
+      }
+    }, true);
+    ['keydown','pointerdown','touchstart'].forEach(function(type){window.addEventListener(type,function(){if(selected&&!currentPiano())ensureCurrent().catch(function(){});},true);});
+    // Leitura local de SF2 e seleção explícita de qualquer preset do arquivo.
+    var fileInput=document.getElementById('sf2-file'), presetInput=document.getElementById('sf2-preset');
+    var use=document.getElementById('sf2-use'), msgSf=document.getElementById('sf2-message');
+    var customBank=null, loadVersion=0, spessaModule, spessaWorklet;
+    function loadSpessa() {
+      if (!spessaModule) spessaModule=import('https://esm.sh/spessasynth_lib@4.4.10');
+      if (!spessaWorklet) spessaWorklet=ac.audioWorklet.addModule('https://cdn.jsdelivr.net/npm/spessasynth_lib@4.4.10/dist/spessasynth_processor.min.js');
+      return Promise.all([spessaModule,spessaWorklet]);
+    }
+    function disposeBank(b) {
+      if (!b || b.disposed) return; b.disposed=true;
+      try { b.node.disconnect(); b.output.disconnect(); } catch (_) {}
+      try { b.synth.destroy(); } catch (_) {}
+    }
+    function parsePresets(bytes) {
+      var view=new DataView(bytes), arr=new Uint8Array(bytes);
+      function four(p) { return String.fromCharCode(arr[p],arr[p+1],arr[p+2],arr[p+3]); }
+      if(bytes.byteLength < 12 || four(0)!=='RIFF' || four(8)!=='sfbk') throw new Error('Arquivo inválido: escolha uma SoundFont SF2.');
+      var result=[];
+      function chunks(start,end) {
+        for(var p=start;p+8<=end;) {
+          var id=four(p), size=view.getUint32(p+4,true), next=p+8+size+(size%2);
+          if(next>end+1 || next<=p) throw new Error('SoundFont inválida ou incompleta.');
+          if(id==='LIST' && size>=4) chunks(p+12,p+8+size);
+          if(id==='phdr') for(var q=p+8;q+38<=p+8+size;q+=38) {
+            var name='';for(var j=0;j<20 && arr[q+j];j++)name+=String.fromCharCode(arr[q+j]);
+            var program=view.getUint16(q+20,true),bank=view.getUint16(q+22,true);
+            if(name!=='EOP' && bank<128 && program<128)result.push({name:name || 'Instrumento',bank:bank,program:program});
+          }
+          p=next;
+        }
+      }
+      chunks(12,Math.min(bytes.byteLength,view.getUint32(4,true)+8));
+      if(!result.length)throw new Error('Nenhum instrumento melódico encontrado neste arquivo.');
+      // Arquivos SF2 não precisam armazenar os presets em ordem.
+      // O programa zero é normalmente o instrumento principal, não o primeiro registro.
+      result.sort(function(a,b){return a.bank-b.bank || a.program-b.program;});
+      return result;
+    }
+    fileInput.addEventListener('change',function(){
+      var file=fileInput.files && fileInput.files[0];if(!file)return;
+      fileInput.value=''; var version=++loadVersion;
+      if(customSelected) disable(); use.disabled=true; presetInput.disabled=true; msgSf.textContent='Carregando '+file.name+'…';
+      (ac ? Promise.resolve() : load().then(function(){})).then(function(){
+        return Promise.all([loadSpessa(),file.arrayBuffer()]);
+      }).then(async function(res){
+        if(version!==loadVersion) return null;
+        var presets=parsePresets(res[1]), Synth=res[0][0].WorkletSynthesizer;
+        var synth=new Synth(ac), output=ac.createGain(); output.gain.value=1.3;
+        synth.connect(output); output.connect(ac.destination);
+        var bank={synth:synth,node:output,output:output,presets:presets};
+        try { await synth.soundBankManager.addSoundBank(res[1], 'custom'); await synth.isReady; }
+        catch(e) { disposeBank(bank); throw e; }
+        return bank;
+      }).then(function(bank){
+        if(!bank)return;
+        if(version!==loadVersion){disposeBank(bank);return;}
+        disposeBank(customBank); customBank=bank;
+        customPresets=bank.presets;var sequence=0, gens=Array(16).fill(0), active=Array(16).fill(null);
+        customPiano={play:function(note,time,options){if(bank.disposed)return {stop:function(){}};
+          var ch=sequence++%15; if(ch>=9)ch++; var gen=++gens[ch], p=customPresets[+presetInput.value]||customPresets[0];
+          if(active[ch]!==null)bank.synth.noteOff(ch,active[ch]);
+          bank.synth.controllerChange(ch,0,(p.bank>>7)&127); bank.synth.controllerChange(ch,32,p.bank&127);
+          bank.synth.programChange(ch,p.program); active[ch]=Math.round(note);
+          bank.synth.noteOn(ch,active[ch],Math.max(1,Math.min(127,Math.round(((options&&options.gain)||0.75)*127))));
+          return {stop:function(){if(!bank.disposed && gens[ch]===gen && active[ch]!==null){bank.synth.noteOff(ch,active[ch]);active[ch]=null;}}};
+        }};
+        presetInput.textContent='';customPresets.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p.name+' (banco '+p.bank+', programa '+p.program+')';presetInput.appendChild(o);});
+        presetInput.disabled=false;use.disabled=false; activateCustom(); msgSf.textContent='Carregada: '+file.name+' · '+customPresets[0].name;
+      }).catch(function(e){if(version===loadVersion)msgSf.textContent='Não foi possível abrir esta SoundFont: '+(e.message||'erro desconhecido');});
+    });
+    function activateCustom() {
+      if(!customPiano)return;
+      setInstrument(0);selected=true;oldSelected=false;customSelected=true;updateName();
+      if(ac.state==='suspended')ac.resume().catch(function(){});
+    }
+    use.addEventListener('click',function(){try{activateCustom(); var p=customPresets[+presetInput.value]; msgSf.textContent=p?'Selecionado: '+p.name:'';}catch(e){msgSf.textContent='Não foi possível selecionar a SoundFont.';}});
+    presetInput.addEventListener('change',function(){ if(customSelected){releaseAll(); updateName(); var p=customPresets[+presetInput.value]; msgSf.textContent=p?'Selecionado: '+p.name:'';} });
+    setTimeout(syncInstrument,0);
+  });
+})();
+</script>
+
+
+
+<script>
+// Pedal de sustain para os dois motores e ambiência discreta para o piano MIDI.js.
+(function () {
+    var shifts = Object.create(null), pending = new Map(), wrappedPorts = new WeakSet();
+    var midiWrapped = null, midiContext = null, reverb = null;
+    function active() { return !!(shifts.ShiftLeft || shifts.ShiftRight); }
+    function display() {
+        var el = document.getElementById('piano-sustain-status');
+        if (el) el.textContent = active() ? 'Sustain · ligado' : 'Sustain · Shift';
+    }
+    function editable(target) { return target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)); }
+    function flush() {
+        pending.forEach(function (entry) { try { entry.send.call(entry.port, 0x80 + entry.channel, entry.note, 0); } catch (_) {} });
+        pending.clear();
+    }
+    function setupPort(port) {
+        if (!port || typeof port.send !== 'function' || wrappedPorts.has(port)) return;
+        var original = port.send;
+        try {
+            port.send = function () {
+                var arg = arguments[0], status = typeof arg === 'number' ? arg : arg && arg[0];
+                var note = typeof arg === 'number' ? arguments[1] : arg && arg[1];
+                var vel = typeof arg === 'number' ? arguments[2] : arg && arg[2];
+                var kind = status & 0xf0, channel = status & 15;
+                // Canais 3–8 e 10–11 pertencem ao gravador, não ao teclado ao vivo.
+                var live = channel === 0 || channel === 1 || channel === 2 || channel >= 13;
+                if (live && typeof note === 'number' && (kind === 0x80 || kind === 0x90)) {
+                    var key = channel + ':' + note;
+                    if (kind === 0x90 && vel > 0) {
+                        var old = pending.get(port); old = old && old.get(key);
+                        if (old) { try { if(window.recordSustainCapture)window.recordSustainCapture(0x80+channel,note,0); old.send.call(old.port, 0x80 + channel, note, 0); } catch (_) {} pending.get(port).delete(key); }
+                    } else if (active()) {
+                        var perPort = pending.get(port); if (!perPort) { perPort = new Map(); pending.set(port, perPort); }
+                        perPort.set(key, {send:original, port:port, channel:channel, note:note});
+                        return port;
+                    }
+                }
+                if(live && typeof note==='number' && (kind===0x80 || kind===0x90) && window.recordSustainCapture) window.recordSustainCapture(status,note,vel);
+                return original.apply(this, arguments);
+            };
+            if (port.send !== original) wrappedPorts.add(port);
+        } catch (_) {}
+    }
+    function flushNotes() {
+        pending.forEach(function (map) { map.forEach(function (entry) { try { if(window.recordSustainCapture)window.recordSustainCapture(0x80+entry.channel,entry.note,0); entry.send.call(entry.port, 0x80 + entry.channel, entry.note, 0); } catch (_) {} }); });
+        pending.clear();
+    }
+    function makeReverb(ctx) {
+        var convolver = ctx.createConvolver(), gain = ctx.createGain(), duration = 1.15;
+        var buffer = ctx.createBuffer(2, Math.floor(ctx.sampleRate * duration), ctx.sampleRate);
+        for (var c = 0; c < 2; c++) {
+            var data = buffer.getChannelData(c);
+            for (var i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / data.length, 3.4);
+        }
+        convolver.buffer = buffer; gain.gain.value = 0.12;
+        convolver.connect(gain); gain.connect(ctx.destination);
+        return convolver;
+    }
+    function setupPiano() {
+        try {
+            if (!window.MIDI || !MIDI.WebAudio || MIDI.api !== 'webaudio' || typeof MIDI.noteOn !== 'function') return;
+            if (MIDI.noteOn === midiWrapped) return;
+            var original = MIDI.noteOn;
+            midiWrapped = function (channel, note, velocity, delay) {
+                var source = original.apply(this, arguments);
+                try {
+                    if (!MIDI.channels[channel] || MIDI.channels[channel].instrument !== 0 || !source || typeof source.connect !== 'function') return source;
+                    var ctx = MIDI.WebAudio.getContext();
+                    if (!ctx) return source;
+                    if (midiContext !== ctx || !reverb) { midiContext = ctx; reverb = makeReverb(ctx); }
+                    // O caminho original permanece intacto; adicionamos apenas uma sala suave.
+                    if (source.gainNode) source.gainNode.connect(reverb); else source.connect(reverb);
+                } catch (_) {}
+                return source;
+            };
+            MIDI.noteOn = midiWrapped;
+        } catch (_) {}
+    }
+    function setup() {
+        try { if (typeof pianoMIDIjsOutput !== 'undefined') setupPort(pianoMIDIjsOutput); } catch (_) {}
+        try { if (typeof jzzMIDIOutput !== 'undefined') setupPort(jzzMIDIOutput); } catch (_) {}
+        setupPiano();
+    }
+    // É instalado antes do personalizador, inclusive para Shift mapeado como nota.
+    window.addEventListener('keydown', function (ev) {
+        setup();
+        if ((ev.code === 'ShiftLeft' || ev.code === 'ShiftRight') && !editable(ev.target)) { shifts[ev.code] = true; display(); }
+    }, true);
+    window.addEventListener('keyup', function (ev) {
+        if (ev.code === 'ShiftLeft' || ev.code === 'ShiftRight') {
+            delete shifts[ev.code]; if (!active()) flushNotes(); display();
+        }
+    }, true);
+    ['mousedown','touchstart','pointerdown'].forEach(function(type) { window.addEventListener(type, setup, true); });
+    window.addEventListener('blur', function () { shifts = Object.create(null); flushNotes(); display(); });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) { shifts = Object.create(null); flushNotes(); display(); } });
+    setup();
+})();
+</script>
+
+<script>
+// Personalização: associa códigos físicos diretamente ao número da nota, sem simular teclas.
+(function () {
+    var storageKey = 'piano-personalizacao-teclas-v1';
+    var saved = {}, draft = {}, active = false, selected = null, awaiting = false;
+    var held = Object.create(null), defaults = {}, captured = Object.create(null);
+    function copy(x) { return JSON.parse(JSON.stringify(x)); }
+    function read() {
+        try {
+            var raw = JSON.parse(localStorage.getItem(storageKey) || '{}'), out = {};
+            Object.keys(raw).forEach(function (code) {
+                var x = raw[code];
+                if (x && Number.isInteger(x.note) && x.note >= 0 && x.note < 44 && typeof x.label === 'string') out[code] = { note:x.note, label:x.label.slice(0,30) };
+            });
+            return out;
+        } catch (_) { return {}; }
+    }
+    saved = read();
+    function status(text) { document.getElementById('custom-status').textContent = text; }
+    function label(ev) {
+        if (ev.code === 'ShiftLeft') return 'Shift esquerdo';
+        if (ev.code === 'ShiftRight') return 'Shift direito';
+        if (ev.code === 'Space') return 'Espaço';
+        return ev.key && ev.key.length === 1 ? ev.key.toUpperCase() : (ev.key && ev.key !== 'Unidentified' ? ev.key : ev.code);
+    }
+    function render() {
+        var mapping = active ? draft : saved;
+        for (var i = 0; i < 44; i++) {
+            var el = document.getElementById('kt' + i), noteEl = document.getElementById('note' + i);
+            if (!el) continue;
+            if (!(i in defaults)) defaults[i] = el.textContent;
+            var names = [];
+            Object.keys(mapping).forEach(function (code) { if (mapping[code].note === i) names.push(mapping[code].label); });
+            el.textContent = defaults[i] + (names.length ? ' / ' + names.join(' / ') : '');
+            if (noteEl) { noteEl.style.outline = active && selected === i ? '3px solid #e88a00' : ''; noteEl.style.outlineOffset = '-3px'; }
+        }
+    }
+    function stop(ev) { if (ev.cancelable) ev.preventDefault(); ev.stopImmediatePropagation(); }
+    function releaseAll() {
+        Object.keys(held).forEach(function(code) { release(code); });
+    }
+    function release(code) {
+        var item = held[code]; if (!item) return; delete held[code];
+        try { if (typeof releaseNote === 'function') releaseNote(item.note); } catch (_) {}
+        try { if (item.port) item.port.send(0x80 + item.channel, item.midi, 0); } catch (_) {}
+    }
+    // Window capture acontece antes dos handlers do site, inclusive para Shift, A e Escape.
+    window.addEventListener('keydown', function (ev) {
+        if (active) {
+            if (awaiting && !ev.repeat && ev.code && ev.code !== 'Unidentified') {
+                stop(ev);
+                captured[ev.code] = true;
+                draft[ev.code] = {note:selected, label:label(ev)};
+                awaiting = false;
+                status('Tecla identificada: ' + label(ev) + ' (' + ev.code + '). Associada à nota ' + (selected + 1) + '. Escolha outra nota ou salve.');
+                render();
+            } else if (document.activeElement === document.body || awaiting) stop(ev);
+            return;
+        }
+        if (!Object.prototype.hasOwnProperty.call(saved, ev.code)) return;
+        var target = ev.target;
+        if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
+        if (typeof screenMode !== 'undefined' && screenMode !== 0) return;
+        stop(ev);
+        if (ev.repeat || held[ev.code]) return;
+        var n = saved[ev.code].note, ch = 0, port = null, midi = null;
+        try {
+            ch = typeof currentChannelMelody !== 'undefined' ? currentChannelMelody : 0;
+            var channel = channels[ch], prog = channel.program;
+            midi = n + channel.octave * 12;
+            var useMidi = (typeof pianoMIDIjsEnabled !== 'undefined' && pianoMIDIjsEnabled && prog === 0) || (typeof pianoMIDIjsGuitarLoaded !== 'undefined' && pianoMIDIjsGuitarLoaded && prog === 24);
+            port = useMidi ? pianoMIDIjsOutput : jzzMIDIOutput;
+        } catch (_) {}
+        held[ev.code] = {note:n, channel:ch, port:port, midi:midi};
+        try { if (typeof pressNote === 'function') pressNote(n); } catch (_) { delete held[ev.code]; }
+    }, true);
+    window.addEventListener('keyup', function (ev) {
+        if (captured[ev.code]) { delete captured[ev.code]; stop(ev); return; }
+        if (active) { if (document.activeElement === document.body || awaiting) stop(ev); return; }
+        if (!held[ev.code]) return;
+        stop(ev); release(ev.code);
+    }, true);
+    window.addEventListener('blur', releaseAll);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) releaseAll(); });
+    document.addEventListener('DOMContentLoaded', function () {
+        var panel = document.getElementById('custom-panel'), open = document.getElementById('custom-open');
+        function end() { active = false; awaiting = false; selected = null; panel.hidden = true; open.hidden = false; render(); }
+        open.addEventListener('click', function () {
+            releaseAll(); draft = copy(saved); active = true; selected = null; awaiting = false;
+            panel.hidden = false; open.hidden = true; status('Clique em uma nota.'); render();
+        });
+        document.getElementById('custom-save').addEventListener('click', function () {
+            try { localStorage.setItem(storageKey, JSON.stringify(draft)); saved = copy(draft); end(); }
+            catch (_) { status('Não foi possível salvar no navegador. Verifique se o armazenamento está disponível.'); }
+        });
+        document.getElementById('custom-cancel').addEventListener('click', end);
+        document.getElementById('custom-reset').addEventListener('click', function () { draft = {}; awaiting = false; status('Padrão restaurado. Clique em Salvar e sair para confirmar.'); render(); });
+        document.getElementById('custom-remove').addEventListener('click', function () {
+            if (selected === null) { status('Escolha uma nota primeiro.'); return; }
+            Object.keys(draft).forEach(function(code) { if (draft[code].note === selected) delete draft[code]; });
+            awaiting = false; status('Teclas personalizadas removidas da nota ' + (selected + 1) + '.'); render();
+        });
+        function pick(ev) {
+            if (!active) return;
+            var el = ev.target.closest && ev.target.closest('[id^="note"]');
+            var m = el && /^note(\d+)$/.exec(el.id);
+            if (!m || +m[1] >= 44) return;
+            stop(ev); selected = +m[1]; awaiting = true;
+            status('Nota ' + (selected + 1) + ': pressione uma tecla.'); render();
+        }
+        document.addEventListener('mousedown', pick, true);
+        document.addEventListener('touchstart', pick, {capture:true, passive:false});
+        document.addEventListener('click', function(ev) { if (active && ev.target.closest && ev.target.closest('[id^="note"]')) stop(ev); }, true);
+        render();
+    });
+})();
+</script>
+
+
+<script>
+// Gravador de eventos musicais: usa um canal próprio na reprodução, sem bloquear o piano.
+(function () {
+    var recording = false, playing = false, startAt = 0, events = [], open = Object.create(null);
+    var timers = [], voices = Object.create(null), serial = 0, playChannels = [3,4,5,6,7,8,10,11];
+    var recStart, recStop, play, stopPlay, status;
+    function ui(message) {
+        if (!status) return;
+        status.textContent = message;
+        recStart.disabled = recording || playing;
+        recStop.disabled = !recording;
+        play.disabled = recording || playing || !events.length;
+        stopPlay.disabled = !playing;
+    }
+    function timestamp() { return Math.max(0, performance.now() - startAt); }
+    // Os motores recebem os eventos MIDI diretamente. Não substituímos sendCommand,
+    // que é uma constante do site e não pode ser reatribuída.
+    var hooked = new WeakSet();
+    function capture(statusByte, note, velocity) {
+        if (typeof statusByte !== 'number' || typeof note !== 'number') return;
+        if (window.scoreCapture) window.scoreCapture(statusByte,note,velocity);
+        if (!recording) return;
+        var kind = statusByte & 0xf0, channel = statusByte & 0x0f;
+        if (kind !== 0x90 && kind !== 0x80) return;
+        var key = channel + ':' + note, isOn = kind === 0x90 && velocity > 0;
+        if (isOn) {
+            var prog = 0;
+            try { prog = channels[channel].program; } catch (_) {}
+            if (channel < 3 && window.SteinwayPiano && window.SteinwayPiano.isSelected()) prog = window.SteinwayPiano.instrumentId();
+            var event = {time:timestamp(), duration:0, note:note, velocity:velocity, program:prog};
+            events.push(event);
+            if (!open[key]) open[key] = [];
+            open[key].push(event);
+        } else if (open[key] && open[key].length) {
+            var started = open[key].shift();
+            started.duration = Math.max(20, timestamp() - started.time) + ((started.program === 'independent-grand' || started.program === 'independent-old') ? 180 : 0);
+        }
+    }
+    window.independentRecordCapture = capture;
+    window.recordSustainCapture = capture;
+    function hookPort(port) {
+        if (!port || typeof port.send !== 'function' || hooked.has(port)) return !!port;
+        var previous = port.send;
+        try {
+            port.send = function () {
+                var first = arguments[0];
+                return previous.apply(this, arguments);
+            };
+            if (port.send === previous) return false;
+            hooked.add(port);
+            return true;
+        } catch (_) { return false; }
+    }
+    function hookEngines() {
+        var found = false, ok = true;
+        if (typeof pianoMIDIjsOutput !== 'undefined' && pianoMIDIjsOutput) { found = true; ok = hookPort(pianoMIDIjsOutput) && ok; }
+        if (typeof jzzMIDIOutput !== 'undefined' && jzzMIDIOutput) { found = true; ok = hookPort(jzzMIDIOutput) && ok; }
+        return found && ok;
+    }
+    function finishRecording() {
+        var now = timestamp();
+        Object.keys(open).forEach(function (key) { open[key].forEach(function (e) { e.duration = Math.max(20, now - e.time) + ((e.program === 'independent-grand' || e.program === 'independent-old') ? 180 : 0); }); });
+        open = Object.create(null); recording = false;
+        ui(events.length ? 'Gravação pronta: ' + events.length + ' nota(s). Clique em Reproduzir e toque junto.' : 'Nenhuma nota gravada. Clique em Gravar para tentar novamente.');
+    }
+    function stopPlayback(message) {
+        timers.forEach(clearTimeout); timers = [];
+        Object.keys(voices).forEach(function (id) {
+            var v = voices[id];
+            try { if(v.handle) v.handle.stop(); else v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
+        });
+        voices = Object.create(null); playing = false;
+        ui(message || 'Reprodução parada. Você pode reproduzir novamente.');
+    }
+    function engine(program) {
+        if (program === 'independent-grand') return window.SteinwayPiano && window.SteinwayPiano.port;
+        if (program === 'independent-old') return window.SteinwayPiano && window.SteinwayPiano.oldPort;
+        if (program === 'independent-custom') return window.SteinwayPiano && window.SteinwayPiano.customPort;
+        try {
+            if (((typeof pianoMIDIjsEnabled !== 'undefined' && pianoMIDIjsEnabled && program === 0) || (typeof pianoMIDIjsGuitarLoaded !== 'undefined' && pianoMIDIjsGuitarLoaded && program === 24)) && pianoMIDIjsOutput) return pianoMIDIjsOutput;
+            if (typeof jzzMIDIOutput !== 'undefined') return jzzMIDIOutput;
+        } catch (_) {}
+        return null;
+    }
+    window.scorePortForInstrument = engine;
+    function startPlayback() {
+        if (!events.length || recording || playing) return;
+        var programs = [], setup = Object.create(null), assignments = Object.create(null);
+        events.forEach(function (e) { if (programs.indexOf(e.program) < 0) programs.push(e.program); });
+        if (programs.length > playChannels.length) { ui('Esta gravação usa instrumentos demais para reproduzir ao mesmo tempo.'); return; }
+        for (var i=0; i<programs.length; i++) {
+            var port = engine(programs[i]);
+            if (!port) { ui('O instrumento ainda não está pronto. Aguarde e tente novamente.'); return; }
+            assignments[programs[i]] = {port:port, channel:playChannels[i]};
+        }
+        playing = true; ui('Reproduzindo…');
+        // Programas são configurados apenas nos canais reservados à reprodução.
+        programs.forEach(function (program) {
+            var a = assignments[program];
+            try { if (typeof program === 'number') a.port.send(0xC0 + a.channel, program); } catch (_) {}
+        });
+        var end = 0;
+        events.forEach(function (e) {
+            var a = assignments[e.program], id = ++serial;
+            end = Math.max(end, e.time + e.duration);
+            timers.push(setTimeout(function () {
+                if (!playing) return;
+                try {
+                  if(typeof e.program==='string' && window.SteinwayPiano) {
+                    var handle=window.SteinwayPiano.startRecordedVoice(e.program,e.note,e.velocity);
+                    if(handle) voices[id]={handle:handle};
+                  } else {
+                    Object.keys(voices).forEach(function(k){var v=voices[k]; if(!v.handle && v.port===a.port && v.channel===a.channel && v.note===e.note){v.port.send(0x80+v.channel,v.note,0);delete voices[k];}});
+                    a.port.send(0x90+a.channel,e.note,e.velocity);voices[id]={port:a.port,channel:a.channel,note:e.note};
+                  }
+                } catch (_) {}
+            }, e.time));
+            timers.push(setTimeout(function () {
+                var v = voices[id]; if (!v) return;
+                try { if(v.handle) v.handle.stop(); else v.port.send(0x80 + v.channel, v.note, 0); } catch (_) {}
+                delete voices[id];
+            }, e.time + e.duration));
+        });
+        timers.push(setTimeout(function () { stopPlayback('Reprodução concluída. Você pode reproduzir novamente.'); }, end + 30));
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        recStart = document.getElementById('rec-start'); recStop = document.getElementById('rec-stop');
+        play = document.getElementById('rec-play'); stopPlay = document.getElementById('rec-stop-play'); status = document.getElementById('rec-status');
+        recStart.addEventListener('click', function () { if (!hookEngines()) { ui('Os instrumentos ainda não estão prontos para gravar. Aguarde e tente novamente.'); return; } events = []; open = Object.create(null); startAt = performance.now(); recording = true; ui('Gravando…'); });
+        recStop.addEventListener('click', finishRecording);
+        play.addEventListener('click', startPlayback);
+        stopPlay.addEventListener('click', function () { stopPlayback(); });
+    });
+    window.addEventListener('pagehide', function () { if (playing) stopPlayback(); });
+})();
+</script>
+
+
+
+
+<style>
+#score-editor[hidden]{display:none} #score-editor{position:fixed;inset:0;z-index:99999;background:#171717;color:#eee;overflow:auto;font:14px Arial,sans-serif} #score-editor *{box-sizing:border-box} #score-editor header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 18px;background:#222;border-bottom:1px solid #444} #score-editor header strong{font-size:19px;flex:1} #score-editor button,#score-editor select,#score-editor input{background:#303030;color:#eee;border:1px solid #666;border-radius:4px;padding:7px;font:inherit} #score-editor button{cursor:pointer} #score-editor button:hover{background:#484848} #score-editor button.active{border-color:#edc25b;color:#ffe7a8} #score-editor main{max-width:1200px;margin:auto;padding:16px} #score-editor .score-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:end} #score-editor label{display:flex;flex-direction:column;gap:4px;color:#bbb;font-size:12px} #score-editor .group{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px} #score-editor .score-settings{margin:8px 0;border:1px solid #444;border-radius:4px;background:#222;padding:8px} #score-editor .score-settings summary{cursor:pointer;color:#ddd;font-weight:bold;padding:3px} #score-editor .score-settings[open] summary{margin-bottom:10px} #score-editor .score-paper{background:white;color:#111;min-height:220px;padding:20px;overflow:auto;border-radius:4px} #score-editor .score-title{text-align:center;font: bold 22px Georgia,serif;margin:0 0 8px} #score-editor .score-subtitle{text-align:center;font:14px Georgia,serif;margin:0} #score-canvas{min-width:700px} #score-canvas svg{display:block;max-width:none} #score-canvas .score-sounding-sol path{fill:#1684e8!important;stroke:#1684e8!important} #score-canvas .score-sounding-fa path{fill:#ec800c!important;stroke:#ec800c!important} #score-editor .score-help{color:#aaa;font-size:12px;line-height:1.5} #score-message{min-height:20px;color:#e4cb8b} #score-piano{display:flex;position:relative;height:135px;overflow-x:auto;align-items:flex-start;margin:12px 0} #score-piano .white{position:relative;flex:0 0 40px;height:126px;background:#f8f8f8;color:#333;border:1px solid #777;border-radius:0 0 4px 4px;padding:0;display:flex;align-items:end;justify-content:center;font-size:10px} #score-piano .black{position:relative;z-index:1;flex:0 0 25px;margin-left:-12.5px;margin-right:-12.5px;height:80px;background:#111;border:1px solid #555;border-radius:0 0 4px 4px;color:#bbb;padding:0;display:flex;align-items:end;justify-content:center;font-size:9px} #score-piano button:active{background:#e8bd5c!important} @media print{body>*:not(#score-editor){display:none!important} #score-editor{position:static;display:block!important;background:white;color:black;overflow:visible} #score-editor header,#score-editor .no-print{display:none!important} #score-editor main{max-width:none;padding:0} #score-editor .score-paper{overflow:visible;padding:0} #score-canvas{min-width:0} #score-canvas svg{max-width:100%;height:auto} }
+</style>
+<div id="score-editor" hidden role="dialog" aria-modal="true" aria-label="Criador de partituras">
+<header><strong>♫ Criador de partituras</strong><button id="sc-record-top-stop" type="button" hidden>■ Parar gravação e gerar</button><button id="score-close" type="button">✕ Fechar</button></header>
+<main>
+<div class="group no-print score-actions"><button id="sc-record">● Gravar</button><button id="sc-record-stop" disabled>■ Criar partitura</button><button id="sc-play">▶ Ouvir</button><button id="sc-stop">■ Parar</button><button id="sc-clear">🗑 Limpar</button></div>
+<details class="score-settings no-print"><summary>⚙ Configurações</summary>
+<div class="score-toolbar">
+<label>Título<input id="sc-title" value="Minha partitura" maxlength="100"></label>
+<label>Compositor<input id="sc-author" placeholder="Nome" maxlength="100"></label>
+<label>Clave<select id="sc-clef"><option value="auto">Piano (sol + fá automático)</option><option value="treble">Sol</option><option value="bass">Fá</option><option value="alto">Dó (alto)</option><option value="tenor">Dó (tenor)</option></select></label>
+<label>Compasso<select id="sc-time"><option>4/4</option><option>3/4</option><option>2/4</option><option>6/8</option><option>9/8</option><option>12/8</option><option>2/2</option><option>3/8</option><option>5/4</option><option>7/8</option></select></label>
+<label>Armadura<select id="sc-key"><option>C</option><option>G</option><option>D</option><option>A</option><option>E</option><option>B</option><option>F#</option><option>C#</option><option>F</option><option>Bb</option><option>Eb</option><option>Ab</option><option>Db</option><option>Gb</option><option>Cb</option><option>Am</option><option>Em</option><option>Bm</option><option>F#m</option><option>C#m</option><option>G#m</option><option>D#m</option><option>A#m</option><option>Dm</option><option>Gm</option><option>Cm</option><option>Fm</option><option>Bbm</option><option>Ebm</option><option>Abm</option></select></label>
+<input type="hidden" id="sc-resolution" value="8">
+<label>Tempo ♩/min<input id="sc-tempo" type="number" min="30" max="300" value="120" style="width:75px"></label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-auto-rhythm" checked> Estimar BPM e compasso</label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-simplify" checked> Ocultar pausas curtas</label>
+<label style="flex-direction:row;align-items:center;align-self:center"><input type="checkbox" id="sc-long" checked> Simplificar durações</label>
+<button id="sc-regenerate">Regerar com BPM/compasso</button>
+</div><p class="score-help">A transcrição é aproximada. Simplificar durações e ocultar pausas alteram apenas a escrita; o áudio gravado não muda.</p></details>
+<details class="score-settings no-print"><summary>✎ Editar notas</summary>
+<div class="group" id="sc-durations"><button data-d="1">Semibreve</button><button data-d="2">Mínima</button><button data-d="4" class="active">Semínima</button><button data-d="8">Colcheia</button><button data-d="16">Semicolcheia</button><button data-d="32">Fusa</button><button id="sc-dot">Pontuada ·</button><button id="sc-chord">Acorde +</button><button id="sc-rest">Inserir pausa</button></div>
+<div class="group"><label>Acidente<select id="sc-acc"><option value="auto">Armadura</option><option value="n">Bequadro ♮</option><option value="#">Sustenido ♯</option><option value="b">Bemol ♭</option></select></label><button id="sc-apply">Aplicar duração à selecionada</button><button id="sc-delete">Apagar selecionada</button><button id="sc-undo">Desfazer última</button></div>
+</details>
+<p class="score-help no-print">Grave no piano e clique em Criar partitura. Para ajustar a pauta, abra as configurações ou clique nas notas.</p>
+<div id="score-message" class="no-print" role="status"></div>
+<div class="score-paper" id="sc-paper"><h2 class="score-title" id="sc-print-title"></h2><p class="score-subtitle" id="sc-print-author"></p><div id="score-canvas"></div></div>
+<div class="no-print"><div id="score-main-piano" style="overflow-x:auto;margin:12px 0"></div><details class="score-settings"><summary>💾 Salvar e exportar</summary><div class="group"><button id="sc-save">💾 Salvar no site</button><select id="sc-library" aria-label="Partituras salvas"><option value="">Partituras salvas</option></select><button id="sc-open-saved">Abrir salva</button><button id="sc-delete-saved">Excluir salva</button><button id="sc-json">Exportar projeto</button><button id="sc-import-btn">Importar projeto</button><input id="sc-import" type="file" accept=".json,application/json" hidden><button id="sc-midi">Exportar MIDI</button><button id="sc-print">Imprimir / PDF</button></div><p class="score-help">O salvamento no site fica neste navegador e dispositivo. Exporte o projeto para guardar uma cópia editável. O PDF é criado pela opção “Salvar como PDF” da impressão.</p></details></div>
+</main></div>
+<script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.5/build/cjs/vexflow.js"></script>
+<script>
+(function(){
+ const $=id=>document.getElementById(id), editor=$('score-editor'), paper=$('score-canvas');
+ let notes=[], selected=-1, duration=4, dotted=false, chord=false, playing=[], renderRows=[], voice=null, cursorMap=[], cursorFrame=0, cursorLine=null, highlighted=[];
+ let pianoRoot=document.querySelector('.halves-main'), pianoParent=pianoRoot.parentNode, pianoMarker=document.createComment('posição do piano');pianoParent.insertBefore(pianoMarker,pianoRoot);
+ let recordingScore=false, recorded=[], held={}, firstTime=null, performanceTake=null;
+ const store='piano-partituras-v1', white=['c','d','e','f','g','a','b'], semis={c:0,d:2,e:4,f:5,g:7,a:9,b:11}, offsets=[0,2,4,5,7,9,11];
+ const keys={KeyA:0,KeyW:1,KeyS:2,KeyE:3,KeyD:4,KeyF:5,KeyT:6,KeyG:7,KeyY:8,KeyH:9,KeyU:10,KeyJ:11,KeyK:12,KeyO:13,KeyL:14};
+ function message(t){$('score-message').textContent=t||''}
+ function beat(n){return 4/n.d*(n.dot?1.5:1)}
+ function capacity(){let a=$('sc-time').value.split('/').map(Number);return a[0]*4/a[1]}
+ function measures(){let groups=[[]],used=0,cap=capacity();for(const n of notes){let b=beat(n);if(used+b>cap+0.00001){groups.push([]);used=0}groups[groups.length-1].push(n);used+=b;if(used>=cap-0.00001){groups.push([]);used=0}}if(groups.length>1&&!groups[groups.length-1].length)groups.pop();return groups}
+ function midiPitch(p){let m=/^([a-g])([#b]?)(\d)$/.exec(p);if(!m)return 60;return Math.max(0,Math.min(127,(+m[3]+1)*12+semis[m[1]]+(m[2]==='#'?1:m[2]==='b'?-1:0)))}
+ const sharpOrders=['f','c','g','d','a','e','b'],flatOrders=['b','e','a','d','g','c','f'];const signatures={C:0,G:1,D:2,A:3,E:4,B:5,'F#':6,'C#':7,F:-1,Bb:-2,Eb:-3,Ab:-4,Db:-5,Gb:-6,Cb:-7,Am:0,Em:1,Bm:2,'F#m':3,'C#m':4,'G#m':5,'D#m':6,'A#m':7,Dm:-1,Gm:-2,Cm:-3,Fm:-4,Bbm:-5,Ebm:-6,Abm:-7};
+ function pitch(letter,oct){let a=$('sc-acc').value;if(a==='auto'){let n=signatures[$('sc-key').value]||0;a=n>0&&sharpOrders.slice(0,n).includes(letter)?'#':n<0&&flatOrders.slice(0,-n).includes(letter)?'b':''}else if(a==='n')a='';return letter+a+oct}
+ function add(p,rest){performanceTake=null;if(chord&&!rest&&selected>=0&&!notes[selected].rest){if(!notes[selected].p.includes(p))notes[selected].p.push(p);render();return}let g=measures(), last=g[g.length-1], used=last.reduce((a,n)=>a+beat(n),0), b=4/duration*(dotted?1.5:1), cap=capacity();if(used>=cap-1e-8)used=0;if(b>cap||used+b>cap+1e-8){message('A figura não cabe no compasso. Complete-o com pausas ou escolha outra duração.');return}notes.push({p:rest?[]:[p],d:duration,dot:dotted,rest:!!rest});selected=notes.length-1;message('');render()}
+ function fromMidi(m){let oct=Math.floor(m/12)-1,pc=(m%12+12)%12,names=['c','c#','d','d#','e','f','f#','g','g#','a','a#','b'];return names[pc]+oct}
+ function sound(p){try{let api=window.SteinwayPiano, handle=api&&api.startRecordedVoice(api.isSelected()?api.instrumentId():'independent-grand',midiPitch(p),95);if(handle){setTimeout(()=>handle.stop(),Math.max(150,beat({d:duration,dot:dotted})*60000/(+$("sc-tempo").value||120)));return}}catch(e){} try{let AC=window.AudioContext||window.webkitAudioContext;let c=window.scorePreviewContext||(window.scorePreviewContext=new AC());c.resume();let o=c.createOscillator(),g=c.createGain();o.type='triangle';o.frequency.value=440*Math.pow(2,(midiPitch(p)-69)/12);g.gain.setValueAtTime(.08,c.currentTime);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.35);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.36)}catch(e){}}
+
+ function resolvedClef(){let v=$('sc-clef').value;if(v!=='auto')return v;let pitches=[];notes.forEach(n=>{if(!n.rest)n.p.forEach(p=>{if(!(n.tied||[]).includes(p))pitches.push(midiPitch(p))})});if(!pitches.length)return 'treble';pitches.sort((a,b)=>a-b);let median=pitches[Math.floor((pitches.length-1)/2)];return median<60?'bass':'treble'}
+ function render(){
+  $('sc-print-title').textContent=$('sc-title').value||'Minha partitura';
+  $('sc-print-author').textContent=($('sc-author').value||'')+'  ·  ♩ = '+$('sc-tempo').value;
+  paper.textContent='';renderRows=[];cursorMap=[];highlighted=[];
+  if(!window.Vex){message('Não foi possível carregar a biblioteca da partitura. Verifique a conexão e recarregue.');return}
+  try{
+   let V=window.Vex.Flow||window.Vex,renderer=new V.Renderer(paper,V.Renderer.Backends.SVG),groups=measures();
+   let automatic=$('sc-clef').value==='auto',grand=automatic&&notes.some(n=>!n.rest&&n.p.some(p=>midiPitch(p)<60));
+   let height=grand?270:170,layouts=[],systems=[],current=[];
+   groups.forEach((g,i)=>{let demand=Math.min(1800,Math.max(300,220+g.length*28)),sum=current.reduce((a,v)=>a+v.demand,0);if(current.length&&(current.length>=3||sum+demand>940)){systems.push(current);current=[]}current.push({index:i,demand:demand})});if(current.length)systems.push(current);
+   let canvasWidth=960;systems.forEach((row,system)=>{let sum=row.reduce((a,v)=>a+v.demand,0),scale=sum>940?1:940/sum,x=10;row.forEach((entry,col)=>{let width=scale*entry.demand;layouts[entry.index]={system,col,x,width};x+=width});canvasWidth=Math.max(canvasWidth,x+10)});
+   renderer.resize(canvasWidth,Math.max(height,systems.length*height));let ctx=renderer.getContext(),globalBeat=0,drawn=[],index=0;
+   const figures=[{u:48,d:1,dot:true},{u:32,d:1,dot:false},{u:24,d:2,dot:true},{u:16,d:2,dot:false},{u:12,d:4,dot:true},{u:8,d:4,dot:false},{u:6,d:8,dot:true},{u:4,d:8,dot:false},{u:3,d:16,dot:true},{u:2,d:16,dot:false},{u:1,d:32,dot:false}];
+   let timeline=[],t=0;notes.forEach((n,i)=>{timeline.push({start:t,end:t+beat(n),index:i});t+=beat(n)});
+   function sourceIndex(time){let lo=0,hi=timeline.length-1;while(lo<=hi){let mid=(lo+hi)>>1,n=timeline[mid];if(time<n.start-0.0001)hi=mid-1;else if(time>=n.end-0.0001)lo=mid+1;else return n.index}return Math.max(0,notes.length-1)}
+   let pitches=playbackNotes();
+   if($('sc-long').checked){let durations=[.125,.25,.375,.5,.75,1,1.5,2,3,4,6];pitches=pitches.map(n=>({...n}));pitches.forEach(n=>{let len=n.end-n.start;if(durations.some(d=>Math.abs(d-len)<.0001))return;let target=durations.find(d=>d>len&&d-len<=.12501);if(!target)return;let newEnd=n.start+target,staff=midiPitch(n.p)<60,next=pitches.reduce((at,o)=>o!==n&&(midiPitch(o.p)<60)===staff&&o.start>=n.end-.0001?Math.min(at,o.start):at,Infinity);if(newEnd<=next+.0001&&newEnd<=t+.0001)n.end=newEnd})}
+   function buildLanes(part){
+    let individual=pitches.filter(n=>part==='all'||(part==='upper'?midiPitch(n.p)>=60:midiPitch(n.p)<60));
+    individual.sort((a,b)=>a.start-b.start||a.end-b.end||midiPitch(a.p)-midiPitch(b.p));
+    let chords=[],byStart=new Map(),tolerance=0;
+    individual.forEach(n=>{let key=Math.round(n.start*10000),candidates=byStart.get(key)||[],same=candidates.find(c=>{let extended=Math.max(c.end,n.end);if(Math.abs(c.end-n.end)>tolerance+.00001)return false;return !individual.some(x=>x.start>=n.start+.00001&&x.start<extended-.00001&&(x.p===n.p||c.pitches.includes(x.p))) });
+     if(same){same.pitches.push(n.p);same.end=Math.max(same.end,n.end)}else{same={start:n.start,end:n.end,pitches:[n.p]};candidates.push(same);byStart.set(key,candidates);chords.push(same)}});
+    let lanes=[];chords.forEach(c=>{let lane=lanes.find(l=>!l.length||l[l.length-1].end<=c.start+0.00001);if(!lane){lane=[];lanes.push(lane)}lane.push(c)});return lanes.length?lanes:[[]]
+   }
+   let laneData=grand?{upper:buildLanes('upper'),lower:buildLanes('lower')}:{all:buildLanes('all')};
+   groups.forEach((group,mi)=>{
+    let layout=layouts[mi],system=layout.system,col=layout.col,x=layout.x,measureWidth=layout.width,y=system*height+25,groupStart=globalBeat,groupEnd=groupStart+group.reduce((sum,n)=>sum+beat(n),0);
+    let defs=grand?[{clef:'treble',y:y,part:'upper'},{clef:'bass',y:y+100,part:'lower'}]:[{clef:automatic?'treble':$('sc-clef').value,y:y,part:'all'}];
+    let rows=defs.map(def=>{
+     let stave=new V.Stave(x,def.y,measureWidth);if(col===0){stave.addClef(def.clef).addKeySignature($('sc-key').value);if(mi===0)stave.addTimeSignature($('sc-time').value)}stave.setContext(ctx).draw();
+     let lanes=laneData[def.part],events=lanes.flat().filter(e=>e.start<groupEnd-0.00001&&e.end>groupStart+0.00001),rendered=[],voices=[],beamsets=[],accidental={};
+     function gapPieces(a,b,laneIndex){
+      if(b<=a+0.00001)return [];let boundaries=[a,b];if(laneIndex===0)events.forEach(e=>{if(e.start>a&&e.start<b)boundaries.push(e.start);if(e.end>a&&e.end<b)boundaries.push(e.end)});boundaries=[...new Set(boundaries)].sort((x,y)=>x-y);let runs=[];
+      for(let i=0;i<boundaries.length-1;i++){let start=boundaries[i],end=boundaries[i+1],mid=(start+end)/2,ghost=laneIndex>0||events.some(e=>e.start<=mid&&e.end>mid),last=runs[runs.length-1];if(last&&last.ghost===ghost)last.end=end;else runs.push({start,end,pitches:[],ghost})}return runs
+     }
+     lanes.forEach((lane,laneIndex)=>{
+      let relevant=lane.filter(e=>e.start<groupEnd-0.00001&&e.end>groupStart+0.00001),runs=[],position=groupStart;
+      relevant.forEach(e=>{let a=Math.max(groupStart,e.start),b=Math.min(groupEnd,e.end);if(a>position)runs.push(...gapPieces(position,a,laneIndex));runs.push({start:a,end:b,pitches:e.pitches,event:e});position=b});if(position<groupEnd-0.00001)runs.push(...gapPieces(position,groupEnd,laneIndex));
+      // Opcional: esconder pequenas pausas somente na escrita, não na gravação.
+      if($('sc-simplify').checked)for(let i=1;i<runs.length-1;i++){let r=runs[i],before=runs[i-1],after=runs[i+1];if(!r.pitches.length&&!r.ghost&&r.end-r.start<=.500001&&before.pitches.length&&after.pitches.length&&figures.some(f=>Math.abs(f.u/8-(r.end-before.start))<.00001)){before.end=r.end;runs.splice(i,1);i--}}
+      let tickables=[],beamGroups=[],beamRun=[],beamBeat=null;
+      function flushBeam(){if(beamRun.length>1)beamGroups.push(beamRun);beamRun=[];beamBeat=null}
+      runs.forEach(run=>{let remaining=Math.round((run.end-run.start)*8),offset=0;while(remaining>0){let f=figures.find(c=>c.u<=remaining);if(!f)throw Error('Duração inválida');let sn,p=run.pitches,isRest=!p.length;
+       if(run.ghost)sn=new V.GhostNote({duration:String(f.d),dots:f.dot?1:0});else{let keys=isRest?[(def.clef==='bass'?'d/3':'b/4')]:p.map(q=>q.replace(/^(.*?)(\d)$/,'$1/$2'));let options={clef:def.clef,keys,duration:String(f.d)+(isRest?'r':'')};if(lanes.length>1&&!isRest)options.stem_direction=laneIndex%2===0?-1:1;sn=new V.StaveNote(options);if(f.dot)V.Dot.buildAndAttach([sn],{all:true});
+        p.forEach((pitch,i)=>{let m=/^([a-g])([#b]?)([0-8])$/.exec(pitch);if(!m)return;let letter=m[1],alter=m[2],id=letter+m[3],k=signatures[$('sc-key').value]||0,keyAlter=k>0&&sharpOrders.slice(0,k).includes(letter)?'#':k<0&&flatOrders.slice(0,-k).includes(letter)?'b':'',before=Object.prototype.hasOwnProperty.call(accidental,id)?accidental[id]:keyAlter;if(alter!==before){sn.addModifier(new V.Accidental(alter||'n'),i);accidental[id]=alter}});
+       }
+       let start=run.start+offset/8,end=run.start+(offset+f.u)/8,source=sourceIndex(start);
+       if(!run.ghost&&p.length&&lanes.length>1){let simultaneous=events.filter(e=>e.end>start+.00001&&Math.abs(Math.max(groupStart,e.start)-start)<.00001);if(simultaneous.length>1){let eventOrder=simultaneous.indexOf(run.event),close=simultaneous.some(e=>e!==run.event&&e.pitches.some(q=>p.some(note=>Math.abs(midiPitch(q)-midiPitch(note))<=2)));if(eventOrder>=0&&close)sn.setXShift(Math.max(-24,Math.min(24,(eventOrder-(simultaneous.length-1)/2)*-24)))}}
+       if(source===selected&&!run.ghost)sn.setStyle({fillStyle:'#c26400',strokeStyle:'#c26400'});tickables.push(sn);
+       // Nunca ligue barras através de pausas, notas invisíveis ou tempos diferentes.
+       let compound=['3/8','6/8','9/8','12/8'].includes($('sc-time').value),beatSize=compound?1.5:1,slot=Math.floor((start-groupStart+0.00001)/beatSize);if(run.ghost||isRest||f.d<8){flushBeam()}else{if(beamBeat!==null&&beamBeat!==slot)flushBeam();beamBeat=slot;beamRun.push(sn)}
+       if(!run.ghost)rendered.push({sn,index:source,pitches:p,start,end,tied:p.length&&(offset>0||run.start>run.event.start+0.00001)?p:[],lane:laneIndex});offset+=f.u;remaining-=f.u
+      }});
+      if(tickables.length){let voice=new V.Voice({num_beats:64,beat_value:4}).setStrict(false);voice.addTickables(tickables);voices.push(voice);flushBeam();beamGroups.forEach(group=>beamsets.push(V.Beam.generateBeams(group,{beam_rests:false,maintain_stem_directions:lanes.length>1})))}
+     });
+     return {stave,rendered,voices,beamsets,clef:def.clef,x,y:def.y,width:measureWidth,system,part:def.part};
+    });
+    if(group.length){let voices=rows.flatMap(r=>r.voices),start=Math.max(...rows.map(r=>r.stave.getNoteStartX()-x));let formatter=new V.Formatter();rows.forEach(r=>formatter.joinVoices(r.voices));formatter.format(voices,Math.max(80,measureWidth-start-30));rows.forEach(r=>{r.voices.forEach(v=>v.draw(ctx,r.stave));r.beamsets.flat().forEach(b=>b.setContext(ctx).draw())})}
+    if(grand){new V.StaveConnector(rows[0].stave,rows[1].stave).setType(V.StaveConnector.type.SINGLE_LEFT).setContext(ctx).draw();if(col===0)new V.StaveConnector(rows[0].stave,rows[1].stave).setType(V.StaveConnector.type.BRACE).setContext(ctx).draw()}
+    rows.forEach(r=>{renderRows.push(r);r.rendered.forEach(n=>drawn.push({...n,system,part:r.part,row:r}))});index+=group.length;globalBeat=groupEnd;
+   });
+   for(let part of ['all','upper','lower']){let lanes=new Set(drawn.filter(n=>n.part===part).map(n=>n.lane));for(let lane of lanes){let line=drawn.filter(n=>n.part===part&&n.lane===lane).sort((a,b)=>a.start-b.start);for(let i=1;i<line.length;i++){let cur=line[i],prev=line[i-1];if(!cur.pitches.length||!prev.pitches.length||Math.abs(cur.start-prev.end)>.00001)continue;let first=[],last=[];cur.tied.forEach(p=>{let a=prev.pitches.indexOf(p),b=cur.pitches.indexOf(p);if(a>=0&&b>=0){first.push(a);last.push(b)}});if(!first.length)continue;if(prev.system===cur.system)new V.StaveTie({first_note:prev.sn,last_note:cur.sn,first_indices:first,last_indices:last}).setContext(ctx).draw();else{new V.StaveTie({first_note:prev.sn,last_note:null,first_indices:first,last_indices:first}).setContext(ctx).draw();new V.StaveTie({first_note:null,last_note:cur.sn,first_indices:last,last_indices:last}).setContext(ctx).draw()}}}}
+   cursorMap=drawn.filter(n=>n.pitches.length).map(n=>({sn:n.sn,pitches:n.pitches,start:n.start,end:n.end,part:n.part,system:n.system,row:n.row}));
+  }catch(e){message('Erro ao desenhar a partitura: '+e.message);console.error(e)}
+ }
+
+ paper.addEventListener('click',function(e){let svg=paper.querySelector('svg');if(!svg)return;let rect=svg.getBoundingClientRect(),x=(e.clientX-rect.left)*((svg.viewBox.baseVal.width||960)/rect.width),y=(e.clientY-rect.top)*(svg.viewBox.baseVal.height/rect.height||1),row=renderRows.filter(r=>x>=r.x&&x<r.x+r.width&&Math.abs(y-(r.y+40))<85).sort((a,b)=>Math.abs(y-(a.y+40))-Math.abs(y-(b.y+40)))[0];if(!row)return;let hit=row.rendered.find(r=>Math.abs(r.sn.getAbsoluteX()-x)<11);if(hit){selected=hit.index;message('Nota selecionada.');render();return}let clef=row.clef, bottom={treble:30,bass:18,alto:24,tenor:22}[clef],steps=Math.round((row.stave.getYForLine(4)-y)/5),di=bottom+steps,oct=Math.floor(di/7),letter=white[((di%7)+7)%7];if(oct<0||oct>8)return;let p=pitch(letter,oct);sound(p);add(p,false)});
+ function state(){return {version:1,title:$('sc-title').value,author:$('sc-author').value,clef:$('sc-clef').value,time:$('sc-time').value,key:$('sc-key').value,tempo:+$('sc-tempo').value,resolution:$('sc-resolution').value,simplify:$('sc-simplify').checked,simplifyDurations:$('sc-long').checked,notes:notes,performance:performanceTake}}
+ function apply(d){if(!d||d.version!==1||!Array.isArray(d.notes)||d.notes.length>2000||!d.notes.every(n=>n&&[1,2,4,8,16,32].includes(n.d)&&typeof n.rest==='boolean'&&Array.isArray(n.p)&&n.p.length<=12&&n.p.every(p=>typeof p==='string'&&/^[a-g][#b]?[0-8]$/.test(p))&&(n.rest||n.p.length)))throw Error('Arquivo de projeto inválido.');for(let [id,v] of [['sc-title',d.title],['sc-author',d.author],['sc-clef',d.clef],['sc-time',d.time],['sc-key',d.key],['sc-tempo',d.tempo]])if(v!==undefined)$(id).value=v;if(typeof d.simplify==='boolean')$('sc-simplify').checked=d.simplify;if(typeof d.simplifyDurations==='boolean')$('sc-long').checked=d.simplifyDurations;notes=JSON.parse(JSON.stringify(d.notes));performanceTake=(d.performance&&Array.isArray(d.performance.events)&&d.performance.events.length<=4000&&d.performance.events.every(e=>Number.isInteger(e.note)&&e.note>=0&&e.note<=127&&Number.isFinite(e.start)&&Number.isFinite(e.end)&&e.start>=0&&e.end>e.start&&e.end<1800000&&(typeof e.program==='number'||['independent-grand','independent-old','independent-custom'].includes(e.program))))?d.performance:null;selected=-1;render()}
+ function library(){try{return JSON.parse(localStorage.getItem(store)||'{}')}catch(e){return {}}} function updateLib(){let box=$('sc-library'),old=box.value;box.textContent='';let blank=document.createElement('option');blank.value='';blank.textContent='Partituras salvas';box.appendChild(blank);Object.keys(library()).sort().forEach(n=>{let o=document.createElement('option');o.value=n;o.textContent=n;box.appendChild(o)});box.value=old}
+ function download(data,name,type){let url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ function varint(n){let b=[n&127];while((n>>=7))b.unshift((n&127)|128);return b}
+ function playbackNotes(){let out=[],active=new Map(),time=0;notes.forEach(n=>{let len=beat(n), next=new Map(),tied=Array.isArray(n.tied)?n.tied:(n.tie?n.p:[]);if(!n.rest)n.p.forEach(p=>{let previous=active.get(p);if(previous&&tied.includes(p)){previous.end=time+len;next.set(p,previous)}else{let item={p,start:time,end:time+len};out.push(item);next.set(p,item)}});active=next;time+=len});return out}
+ function toMidi(){let tempo=Math.max(30,Math.min(300,+$('sc-tempo').value||120)),us=Math.round(60000000/tempo),time=$('sc-time').value.split('/').map(Number),ev=[{t:0,b:[255,81,3,(us>>16)&255,(us>>8)&255,us&255]},{t:0,b:[255,88,4,time[0],Math.round(Math.log2(time[1])),24,8]}];playbackNotes().forEach(n=>{let v=midiPitch(n.p);ev.push({t:Math.round(n.start*480),b:[144,v,96]},{t:Math.round(n.end*480),b:[128,v,0]})});ev.sort((a,b)=>a.t-b.t||((a.b[0]===128?0:1)-(b.b[0]===128?0:1)));let data=[],prev=0;for(let e of ev){data.push(...varint(e.t-prev),...e.b);prev=e.t}data.push(0,255,47,0);let size=data.length;return new Uint8Array([77,84,104,100,0,0,0,6,0,0,0,1,1,224,77,84,114,107,(size>>>24)&255,(size>>>16)&255,(size>>>8)&255,size&255,...data])}
+ function stop(){if(cursorFrame)cancelAnimationFrame(cursorFrame);cursorFrame=0;clearHighlights();playing.forEach(clearTimeout);playing=[];if(voice){voice.forEach(h=>{try{h.stop()}catch(e){}});voice=null}}
+ function clearHighlights(){highlighted.forEach(e=>{e.classList.remove('score-sounding-sol','score-sounding-fa')});highlighted=[]}
+ function startCursor(totalMs,beatMs,sequence){
+  if(!cursorMap.length||!totalMs)return;let start=performance.now(),lastSystem=-1,byPitch=new Map();cursorMap.forEach(n=>n.pitches.forEach(p=>{let key=midiPitch(p),list=byPitch.get(key);if(!list){list=[];byPitch.set(key,list)}list.push(n)}));
+  function draw(now){let elapsed=Math.max(0,now-start);if(elapsed>totalMs+20){clearHighlights();cursorFrame=0;return}clearHighlights();let pos=elapsed/beatMs,active=sequence.filter(e=>e.start<=elapsed&&e.end>elapsed),chosenSystem=null;
+   active.forEach(e=>{let matches=byPitch.get(e.note)||[];if(!matches.length)return;let best=matches.reduce((a,b)=>{let dist=n=>pos<n.start?n.start-pos:pos>=n.end?pos-n.end:0;return dist(b)<dist(a)?b:a});if(chosenSystem===null)chosenSystem=best.system;
+    best.pitches.forEach((p,i)=>{if(midiPitch(p)!==e.note)return;let head=best.sn.noteHeads&&best.sn.noteHeads[i],id=head&&head.getAttribute('id'),el=id&&document.getElementById('vf-'+id);if(!el){let noteId=best.sn.getAttribute('id');el=document.getElementById('vf-'+noteId)}if(el){el.classList.add(best.part==='lower'||best.row.clef==='bass'?'score-sounding-fa':'score-sounding-sol');highlighted.push(el)}});
+   });
+   if(chosenSystem!==null&&chosenSystem!==lastSystem){lastSystem=chosenSystem;let match=cursorMap.find(n=>n.system===chosenSystem),svg=paper.querySelector('svg');if(match&&svg){let rect=svg.getBoundingClientRect(),scale=rect.height/(svg.viewBox.baseVal.height||rect.height),target=rect.top+(match.row.y+20)*scale,view=editor.getBoundingClientRect();if(target<view.top+65||target>view.bottom-120)editor.scrollBy({top:target-view.top-100,behavior:'smooth'})}}
+   cursorFrame=requestAnimationFrame(draw)
+  }cursorFrame=requestAnimationFrame(draw)
+ }
+ $('score-open').onclick=()=>{window.scoreEditorActive=true;editor.hidden=false;$('score-main-piano').appendChild(pianoRoot);updateLib();render()};$('score-close').onclick=()=>{if(recordingScore)finishCapture();stop();pianoMarker.parentNode.insertBefore(pianoRoot,pianoMarker.nextSibling);editor.hidden=true;window.scoreEditorActive=false};
+ $('sc-durations').addEventListener('click',e=>{let d=e.target.dataset.d;if(!d)return;duration=+d;document.querySelectorAll('#sc-durations [data-d]').forEach(b=>b.classList.toggle('active',+b.dataset.d===duration))});$('sc-dot').onclick=e=>{dotted=!dotted;e.currentTarget.classList.toggle('active',dotted)};$('sc-chord').onclick=e=>{chord=!chord;e.currentTarget.classList.toggle('active',chord)};$('sc-rest').onclick=()=>add(null,true);$('sc-apply').onclick=()=>{if(selected<0){message('Selecione uma nota na pauta.');return}let n=notes[selected],before={d:n.d,dot:n.dot};n.d=duration;n.dot=dotted;if(beat(n)>capacity()){n.d=before.d;n.dot=before.dot;message('A duração não cabe no compasso.');return}performanceTake=null;message('Duração atualizada.');render()};$('sc-delete').onclick=()=>{if(selected>=0){notes.splice(selected,1);performanceTake=null;selected=-1;render()}};$('sc-undo').onclick=()=>{notes.pop();performanceTake=null;selected=notes.length-1;render()};$('sc-clear').onclick=()=>{if(notes.length&&!confirm('Limpar todas as notas da partitura atual?'))return;stop();notes=[];performanceTake=null;selected=-1;render();message('Partitura limpa.')};
+ for(let id of ['sc-title','sc-author','sc-clef','sc-time','sc-key','sc-tempo','sc-simplify','sc-long'])$(id).addEventListener('input',render);
+ $('sc-save').onclick=()=>{let name=$('sc-title').value.trim()||'Minha partitura';try{let db=library();db[name]=state();localStorage.setItem(store,JSON.stringify(db));updateLib();$('sc-library').value=name;message('Partitura salva neste navegador.')}catch(e){message('Não foi possível salvar neste navegador.')}};$('sc-open-saved').onclick=()=>{let d=library()[$('sc-library').value];if(d)try{apply(d);message('Partitura carregada.')}catch(e){message(e.message)}};$('sc-delete-saved').onclick=()=>{let n=$('sc-library').value;if(!n||!confirm('Excluir a partitura salva “'+n+'”?'))return;let db=library();delete db[n];localStorage.setItem(store,JSON.stringify(db));updateLib();message('Partitura salva excluída.')};
+ $('sc-json').onclick=()=>download(JSON.stringify(state(),null,2),'partitura.json','application/json');$('sc-import-btn').onclick=()=>$('sc-import').click();$('sc-import').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;apply(JSON.parse(await f.text()));message('Projeto importado.')}catch(err){message('Não foi possível importar: '+err.message)}e.target.value=''};$('sc-midi').onclick=()=>download(toMidi(),'partitura.mid','audio/midi');$('sc-print').onclick=()=>window.print();
+ $('sc-play').onclick=()=>{stop();let ms=60000/(+$('sc-tempo').value||120),slots=[3,4,5,6,7,8,10,11].map(ch=>({ch:ch,notes:new Set(),ready:false}));voice=[];
+ let program=0,api=window.SteinwayPiano;try{program=api&&api.isSelected()?api.instrumentId():channels[currentChannelMelody].program}catch(e){program=0}let sequence=playbackNotes().map(n=>({note:midiPitch(n.p),start:n.start*ms,end:n.end*ms,velocity:96,program}));
+ let playbackEnd=sequence.reduce((end,n)=>Math.max(end,n.end),0);startCursor(playbackEnd,ms,sequence);
+ sequence.forEach(n=>{let handle=null;playing.push(setTimeout(()=>{try{if(typeof n.program==='string'){handle=window.SteinwayPiano.startRecordedVoice(n.program,n.note,n.velocity)}else{let port=window.scorePortForInstrument&&window.scorePortForInstrument(n.program),slot=slots.find(s=>!s.notes.has(n.note));if(port&&slot){if(!slot.ready){port.send(0xc0+slot.ch,n.program);slot.ready=true}port.send(0x90+slot.ch,n.note,n.velocity);slot.notes.add(n.note);let done=false;handle={stop(){if(done)return;done=true;port.send(0x80+slot.ch,n.note,0);slot.notes.delete(n.note)}}}}if(handle)voice.push(handle);else message('Instrumento indisponível ou limite de notas simultâneas atingido.')}catch(e){message('Não foi possível reproduzir uma nota.')}},n.start));playing.push(setTimeout(()=>{if(!handle)return;try{handle.stop()}catch(e){}let i=voice&&voice.indexOf(handle);if(i>=0)voice.splice(i,1);handle=null},n.end))})};$('sc-stop').onclick=stop;
+
+ function estimateRhythm(events){
+   let hits=[];events.slice().sort((a,b)=>a.start-b.start).forEach(e=>{let last=hits[hits.length-1];if(last&&e.start-last.t<55){last.velocity=Math.max(last.velocity,e.velocity||0)}else hits.push({t:e.start,velocity:e.velocity||0})});
+   let result={bpm:null,meter:null};if(hits.length<4)return result;
+   let start=hits[0].t,reference=+$('sc-tempo').value||120,best=null;
+   for(let bpm=60;bpm<=200;bpm++){let beat=60000/bpm,positions=hits.map(h=>(h.t-start)/beat*4),errors=positions.map(x=>Math.abs(x-Math.round(x))).sort((a,b)=>a-b);let count=Math.max(3,Math.ceil(errors.length*.9)),error=errors.slice(0,count).reduce((a,b)=>a+b,0)/count;let odd=positions.reduce((a,x)=>a+(Math.abs(Math.round(x)%2)===1?1:0),0)/positions.length;let prior=.035*Math.abs(Math.log2(bpm/reference));let score=error+prior+odd*.045;if(!best||score<best.score)best={bpm,score,error}}
+   if(!best||best.error>.20)return result;result.bpm=best.bpm;
+   // O compasso só é sugerido quando existe um padrão de acentos suficientemente forte.
+   let velocities=hits.map(h=>h.velocity),spread=Math.max(...velocities)-Math.min(...velocities);
+   if(hits.length>=9&&spread>=16){let beat=60000/result.bpm,bin=new Map();hits.forEach(h=>{let b=Math.round((h.t-start)/beat);if(Math.abs((h.t-start)/beat-b)<.18)bin.set(b,Math.max(bin.get(b)||0,h.velocity))});let candidates=[];[3,4].forEach(m=>{for(let phase=0;phase<m;phase++){let strong=[],weak=[];bin.forEach((v,i)=>((i-phase+m*1000)%m===0?strong:weak).push(v));if(strong.length>=3&&weak.length>=4){let avg=a=>a.reduce((x,y)=>x+y,0)/a.length;candidates.push({meter:m,score:avg(strong)-avg(weak)})}}});candidates.sort((a,b)=>b.score-a.score);if(candidates[0]&&candidates[0].score>=12&&(!candidates[1]||candidates[0].meter===candidates[1].meter||candidates[0].score-candidates[1].score>=4))result.meter=candidates[0].meter+'/4'}
+   return result;
+ }
+ function units(){let v=(+$('sc-tempo').value||120);return 60000/Math.max(30,Math.min(300,v))/(+$('sc-resolution').value||2)}
+ window.scoreCapture=function(st,n,v){if(!recordingScore)return;let kind=st&240,ch=st&15;if(ch>=3&&ch<=11)return;let t=performance.now(),key=ch+':'+n;if(kind===144&&v>0){if(firstTime===null)firstTime=t;if(held[key]){held[key].end=t;recorded.push(held[key])}let api=window.SteinwayPiano,id=api&&api.isSelected()?api.instrumentId():null;try{if(id===null)id=channels[ch].program}catch(e){id=0}held[key]={note:n,start:t,end:null,velocity:v,program:id,tail:(id==='independent-grand'||id==='independent-old')?180:0}}else if((kind===128||(kind===144&&!v))&&held[key]){held[key].end=t;recorded.push(held[key]);delete held[key]}};
+ function finishCapture(){if(!recordingScore)return;let now=performance.now();Object.keys(held).forEach(k=>{held[k].end=now;recorded.push(held[k])});held={};recordingScore=false;$('sc-record').disabled=false;$('sc-record-stop').disabled=true;$('sc-record-top-stop').hidden=true;if(!recorded.length){message('Nenhuma nota gravada.');return}let estimate=$('sc-auto-rhythm').checked?estimateRhythm(recorded):null;if(estimate&&estimate.bpm)$('sc-tempo').value=estimate.bpm;if(estimate&&estimate.meter)$('sc-time').value=estimate.meter;let step=units(),max=0,sorted=recorded.slice().sort((a,b)=>a.start-b.start),clusterTime=null,clusterNotes=new Set();let items=sorted.map((r,idx)=>{if(clusterTime===null||r.start-clusterTime>Math.min(30,step*.32)||clusterNotes.has(r.note)){clusterTime=r.start;clusterNotes=new Set()}clusterNotes.add(r.note);let adjustedEnd=r.end;for(let j=idx+1;j<sorted.length;j++){let candidate=sorted[j];if(candidate.start>=adjustedEnd)break;if(candidate.note===r.note&&candidate.start>r.start){adjustedEnd=candidate.start;break}}let start=Math.max(0,Math.round((clusterTime-firstTime)/step)),end=Math.max(start+1,Math.round((adjustedEnd-firstTime)/step));max=Math.max(max,end);return {start,end,n:r.note}});if(max>4096){message('Gravação longa demais. Tente um trecho menor.');return}let frames=Array.from({length:max},()=>[]);items.forEach(r=>{for(let i=r.start;i<r.end;i++)if(!frames[i].includes(r.n))frames[i].push(r.n)});frames.forEach(a=>a.sort((a,b)=>a-b));let subdivision=+$('sc-resolution').value||2,totalMeasure=Math.round(capacity()*subdivision), choices=[{v:6*subdivision,d:1,dot:true},{v:4*subdivision,d:1,dot:false},{v:3*subdivision,d:2,dot:true},{v:2*subdivision,d:2,dot:false},{v:1.5*subdivision,d:4,dot:true},{v:subdivision,d:4,dot:false},{v:.75*subdivision,d:8,dot:true},{v:.5*subdivision,d:8,dot:false},{v:.375*subdivision,d:16,dot:true},{v:.25*subdivision,d:16,dot:false},{v:.125*subdivision,d:32,dot:false}].filter(c=>Number.isInteger(c.v));let result=[],i=0,attacks=new Set(items.map(r=>r.start)),attackPitches=new Map();items.forEach(r=>{if(!attackPitches.has(r.start))attackPitches.set(r.start,new Set());attackPitches.get(r.start).add(fromMidi(r.n))});while(i<max){let label=frames[i].join(','),j=i+1;while(j<max&&!attacks.has(j)&&frames[j].join(',')===label)j++;let remain=j-i;while(remain>0){let room=totalMeasure-(i%totalMeasure),allowed=Math.min(remain,room),figure=choices.find(c=>c.v<=allowed);if(!figure){message('Não foi possível representar este compasso.');return}let pitches=frames[i].map(fromMidi),prior=result.length?result[result.length-1].p:[],newAttacks=attackPitches.get(i)||new Set(),tied=pitches.filter(p=>prior.includes(p)&&!newAttacks.has(p));result.push({p:pitches,d:figure.d,dot:figure.dot,rest:!pitches.length,tied:tied});i+=figure.v;remain-=figure.v}}notes=result;performanceTake={tempo:+$('sc-tempo').value||120,events:recorded.map(r=>({note:r.note,start:Math.max(0,r.start-firstTime),end:Math.max(0,r.end-firstTime+(r.tail||0)),notationEnd:Math.max(0,r.end-firstTime),velocity:r.velocity||96,program:r.program}))};selected=-1;render();message('Partitura criada. '+(estimate?(estimate.bpm?'BPM estimado: '+estimate.bpm+'. ':'BPM mantido: amostra insuficiente. ')+(estimate.meter?'Compasso sugerido: '+estimate.meter+'. ':'Compasso mantido: não foi possível identificá-lo com confiança. '):'BPM e compasso escolhidos manualmente. ')+'Confira e ajuste se necessário.')}
+ $('sc-record').onclick=()=>{if(notes.length&&!confirm('Substituir a partitura atual pela nova gravação?'))return;stop();recorded=[];held={};firstTime=null;recordingScore=true;$('sc-record').disabled=true;$('sc-record-stop').disabled=false;$('sc-record-top-stop').hidden=false;message('Gravando… toque no piano. Clique em Parar gravação e gerar (ou aperte Esc).');try{let api=window.SteinwayPiano;if(api&&api.isSelected())api.ensureReady().catch(()=>message('Instrumento não carregado. Verifique a internet. Você ainda pode parar a gravação.'))}catch(e){}};
+ $('sc-regenerate').onclick=()=>{if(!performanceTake||!performanceTake.events.length){message('Grave uma execução antes de regerar a partitura.');return}let take=performanceTake,auto=$('sc-auto-rhythm').checked;recorded=take.events.map(e=>({note:e.note,start:e.start,end:Number.isFinite(e.notationEnd)?e.notationEnd:Math.max(e.start+1,e.end-(['independent-grand','independent-old'].includes(e.program)?180:0)),velocity:e.velocity,program:e.program,tail:['independent-grand','independent-old'].includes(e.program)?180:0}));firstTime=0;held={};recordingScore=true;$('sc-auto-rhythm').checked=false;try{finishCapture()}finally{$('sc-auto-rhythm').checked=auto}};
+ $('sc-record-stop').onclick=finishCapture;$('sc-record-top-stop').onclick=finishCapture;
+ window.addEventListener('keydown',function(e){if(recordingScore&&e.code==='Escape'){e.preventDefault();e.stopImmediatePropagation();finishCapture()}},true);
+
+})();
+</script>
+
+</body>
+</html>
